@@ -6,78 +6,78 @@
       "tipico": true,
       "q": "Una URI puede estar formada por…",
       "opts": [
-        "Solo una URL",
-        "Una URL y una IP",
-        "Solo una URN",
+        "Solo una URL o solo una URN, nunca ambas",
+        "Una URL y, obligatoriamente, una URN",
+        "Una URN y una dirección IP",
         "Una URL, una URN o ambas"
       ],
       "c": 3,
-      "exp": "La URI identifica el recurso y la componen una URL, una URN o las dos."
+      "exp": "La URI identifica el recurso y la forman una URL, una URN o las dos."
     },
     {
       "id": "iii7-02",
       "tipico": true,
       "q": "Un código ISBN de un libro es un ejemplo de…",
       "opts": [
-        "URN",
-        "URL",
-        "DNS",
-        "DOM"
+        "Una URL",
+        "Un nombre de dominio DNS",
+        "Una URN",
+        "Una ruta XPath"
       ],
-      "c": 0,
-      "exp": "La URN nombra el recurso en sí (ISBN, DOI); la URL indica dónde está."
+      "c": 2,
+      "exp": "La URN nombra el recurso en sí (ISBN, DOI); la URL indica dónde está y su contenido puede cambiar."
     },
     {
       "id": "iii7-03",
       "tipico": true,
       "q": "SGML se definió en la norma…",
       "opts": [
-        "ISO 9001",
-        "ISO 27001",
         "ISO 8879",
-        "ISO 8601"
+        "ISO 8601",
+        "ISO 9075",
+        "ISO 8859"
       ],
-      "c": 2,
-      "exp": "ISO 8879 de 1986."
+      "c": 0,
+      "exp": "SGML es la ISO 8879 de 1986. ISO 8601 son fechas, ISO 9075 es SQL e ISO 8859 son juegos de caracteres."
     },
     {
       "id": "iii7-04",
       "tipico": false,
       "q": "El DOM representa un documento HTML o XML como…",
       "opts": [
-        "Una tabla relacional",
+        "Una secuencia de eventos de lectura",
+        "Un grafo de objetos sin jerarquía",
         "Un árbol jerárquico de nodos",
-        "Una lista de eventos",
-        "Un fichero binario"
+        "Una lista plana de etiquetas"
       ],
-      "c": 1,
-      "exp": "Permite navegar de un nodo a su padre, hijos o hermanos."
+      "c": 2,
+      "exp": "El DOM es un árbol jerárquico; la lectura secuencial por eventos es SAX."
     },
     {
       "id": "iii7-05",
       "tipico": true,
       "q": "¿Qué motor de renderizado usa Google Chrome desde 2013?",
       "opts": [
-        "Gecko",
         "WebKit",
-        "EdgeHTML",
-        "Blink"
+        "Gecko",
+        "Blink",
+        "EdgeHTML"
       ],
-      "c": 3,
-      "exp": "Blink es una bifurcación de WebKit; Edge lo adoptó en 2020."
+      "c": 2,
+      "exp": "Blink (2013) es una bifurcación de WebKit (2002, Safari). Gecko es de Mozilla y EdgeHTML fue sustituido por Blink en 2020."
     },
     {
       "id": "iii7-06",
       "tipico": false,
       "q": "En la técnica de hidratación…",
       "opts": [
-        "El servidor envía HTML ya renderizado y luego el JavaScript lo hace interactivo",
-        "El cliente renderiza todo desde cero",
-        "Se usan solo páginas estáticas",
-        "Se elimina JavaScript"
+        "El cliente recibe un HTML vacío y el JavaScript renderiza todo el contenido",
+        "El servidor envía el HTML ya renderizado y el cliente lo muestra sin JavaScript",
+        "El servidor envía el HTML ya renderizado y luego el JavaScript lo hace interactivo",
+        "El navegador renderiza la página y luego el servidor la vuelve interactiva"
       ],
-      "c": 0,
-      "exp": "Combina SSR con la interactividad del cliente."
+      "c": 2,
+      "exp": "Hidratación = SSR + JavaScript del navegador que hace la página interactiva. Renderizar todo en el cliente es CSR."
     },
     {
       "id": "iii7-07",
@@ -85,12 +85,12 @@
       "q": "HTTP es un protocolo…",
       "opts": [
         "Con estado",
-        "Orientado a sesión",
         "Sin estado",
-        "Solo de correo"
+        "Con estado gracias a las cookies",
+        "Sin estado salvo en HTTP/2"
       ],
-      "c": 2,
-      "exp": "No guarda nada de conexiones anteriores; para la sesión se usan cookies."
+      "c": 1,
+      "exp": "HTTP es sin estado en todas sus versiones; las cookies permiten mantener la sesión, pero el protocolo no guarda el estado."
     },
     {
       "id": "iii7-08",
@@ -100,10 +100,10 @@
         "RFC 1945",
         "RFC 2616",
         "RFC 7540",
-        "RFC 1058"
+        "RFC 2821"
       ],
       "c": 1,
-      "exp": "RFC 1945 es HTTP/1.0 y RFC 7540 es HTTP/2."
+      "exp": "RFC 1945 es HTTP/1.0, RFC 7540 es HTTP/2 y RFC 2821 es SMTP."
     },
     {
       "id": "iii7-09",
@@ -111,25 +111,25 @@
       "q": "El método HTTP que pide solo los metadatos de un recurso es…",
       "opts": [
         "GET",
-        "POST",
-        "TRACE",
-        "HEAD"
+        "HEAD",
+        "OPTIONS",
+        "TRACE"
       ],
-      "c": 3,
-      "exp": "HEAD es como GET pero sin el cuerpo del recurso."
+      "c": 1,
+      "exp": "HEAD es como GET pero solo devuelve los metadatos. OPTIONS indica los métodos admitidos y TRACE sirve para diagnóstico."
     },
     {
       "id": "iii7-10",
       "tipico": false,
       "q": "¿Cuál de estos métodos NO estaba ya en HTTP 1.0?",
       "opts": [
-        "DELETE",
         "POST",
         "HEAD",
+        "DELETE",
         "GET"
       ],
-      "c": 0,
-      "exp": "DELETE llega con HTTP 1.1, junto a OPTIONS, PUT, TRACE y CONNECT."
+      "c": 2,
+      "exp": "HTTP 1.0 tenía GET, HEAD y POST; DELETE llega con HTTP 1.1, junto a OPTIONS, PUT, TRACE y CONNECT."
     },
     {
       "id": "iii7-11",
@@ -137,12 +137,12 @@
       "q": "El patrón que garantiza una única instancia de una clase es…",
       "opts": [
         "Prototype",
-        "Facade",
-        "Singleton",
-        "Observer"
+        "Factory Method",
+        "Flyweight",
+        "Singleton"
       ],
-      "c": 2,
-      "exp": "Singleton: una instancia y acceso global."
+      "c": 3,
+      "exp": "Singleton: una única instancia con acceso global. Flyweight comparte objetos para ahorrar memoria, pero no garantiza una sola instancia."
     },
     {
       "id": "iii7-12",
@@ -152,114 +152,114 @@
         "Builder",
         "Adapter",
         "Observer",
-        "Singleton"
+        "Prototype"
       ],
       "c": 1,
-      "exp": "Builder y Singleton son de creación; Observer, de comportamiento."
+      "exp": "Adapter es estructural; Builder y Prototype son de creación y Observer, de comportamiento."
     },
     {
       "id": "iii7-13",
       "tipico": true,
       "q": "Todo documento HTML5 debe empezar por…",
       "opts": [
-        "<html>",
-        "<head>",
-        "<?xml?>",
-        "<!DOCTYPE html>"
+        "<!DOCTYPE html5>",
+        "<html lang=\"es\">",
+        "<!DOCTYPE html>",
+        "<?xml version=\"1.0\"?>"
       ],
-      "c": 3,
-      "exp": "La declaración del tipo de documento va al principio."
+      "c": 2,
+      "exp": "La declaración de HTML5 es exactamente <!DOCTYPE html>, sin número de versión."
     },
     {
       "id": "iii7-14",
       "tipico": false,
       "q": "¿Cuál de estas etiquetas está obsoleta en HTML5?",
       "opts": [
-        "<font>",
-        "<nav>",
-        "<article>",
-        "<aside>"
+        "<abbr>",
+        "<main>",
+        "<aside>",
+        "<font>"
       ],
-      "c": 0,
-      "exp": "<font>, <center> o <frame> desaparecen; las otras son semánticas nuevas."
+      "c": 3,
+      "exp": "<font> está obsoleta. <abbr> sustituye a <acronym>; <main> y <aside> son semánticas de HTML5."
     },
     {
       "id": "iii7-15",
       "tipico": true,
       "q": "La forma recomendada de añadir CSS a un sitio es…",
       "opts": [
-        "En línea con style",
-        "Interna con <style>",
-        "Un fichero externo .css",
-        "Con atributos de HTML"
+        "Hoja interna (etiqueta <style>)",
+        "Hoja externa (fichero .css)",
+        "Estilo en línea (atributo style)",
+        "Hoja interna (etiqueta <link>)"
       ],
-      "c": 2,
-      "exp": "Así se cambia el estilo de todas las páginas desde un solo sitio."
+      "c": 1,
+      "exp": "Lo recomendado es el fichero .css externo; <style> en el <head> es CSS interno y el atributo style es en línea."
     },
     {
       "id": "iii7-16",
       "tipico": true,
       "q": "En especificidad CSS, ¿qué tiene más prioridad?",
       "opts": [
-        "Un selector de clase",
+        "Un selector .clase",
+        "Una pseudoclase",
         "Un selector #id",
-        "Un selector de etiqueta",
-        "Un pseudoelemento"
+        "Un selector de atributo"
       ],
-      "c": 1,
-      "exp": "Orden: en línea > id > clase/atributo/pseudoclase > etiqueta/pseudoelemento."
+      "c": 2,
+      "exp": "Orden: en línea > #id > clase/atributo/pseudoclase > etiqueta/pseudoelemento."
     },
     {
       "id": "iii7-17",
       "tipico": false,
       "q": "La unidad CSS relativa al tamaño de fuente del elemento raíz es…",
       "opts": [
+        "rem",
         "em",
-        "vh",
-        "px",
-        "rem"
+        "vw",
+        "vh"
       ],
-      "c": 3,
-      "exp": "em es relativa al elemento padre."
+      "c": 0,
+      "exp": "rem: fuente de la raíz (<html>); em: fuente del elemento padre; vw/vh: 1 % del ancho/alto del viewport."
     },
     {
       "id": "iii7-18",
       "tipico": true,
       "q": "En JavaScript, el operador === compara…",
       "opts": [
-        "Valor y tipo, sin conversión",
-        "Solo el valor, convirtiendo tipos",
-        "Solo el tipo",
-        "Referencias de memoria siempre"
+        "Solo el valor, tras convertir tipos",
+        "Valor y tipo, tras convertir tipos",
+        "Solo el tipo, sin comparar el valor",
+        "Valor y tipo, sin convertir tipos"
       ],
-      "c": 0,
-      "exp": "=== es estricto; == convierte tipos antes de comparar."
+      "c": 3,
+      "exp": "=== es estricto (mismo tipo y valor); == compara convirtiendo tipos."
     },
     {
       "id": "iii7-19",
       "tipico": true,
       "q": "El objeto que usa AJAX para intercambiar datos asíncronamente es…",
       "opts": [
-        "DOMParser",
-        "JSON.parse",
         "XMLHttpRequest",
-        "WebSocket"
+        "XMLHttpResponse",
+        "DOMParser",
+        "HttpURLConnection"
       ],
-      "c": 2,
-      "exp": "AJAX combina HTML/CSS, DOM, XMLHttpRequest y XML."
+      "c": 0,
+      "exp": "AJAX combina HTML/CSS, DOM con JavaScript, XMLHttpRequest y XML (u otro formato como JSON)."
     },
     {
       "id": "iii7-20",
       "tipico": false,
       "q": "El primer sistema para crear páginas dinámicas en el servidor fue…",
       "opts": [
-        "PHP",
-        "CGI",
+        "ASP",
         "JSP",
-        "Node.js"
+        "PHP",
+        "CGI"
       ],
-      "c": 1,
-      "exp": "CGI, hoy obsoleto, escrito sobre todo en Perl."
+      "c": 3,
+      "exp": "CGI fue el primero; hoy está obsoleto y se escribía sobre todo en Perl."
     },
     {
       "id": "iii7-21",
@@ -267,64 +267,194 @@
       "q": "Node.js se basa en el motor de JavaScript…",
       "opts": [
         "SpiderMonkey",
-        "Gecko",
         "Chakra",
+        "JavaScriptCore",
         "V8"
       ],
       "c": 3,
-      "exp": "El motor V8 de Chrome."
+      "exp": "Node.js usa V8, el motor de Chrome. SpiderMonkey es de Firefox, Chakra del antiguo Edge y JavaScriptCore de Safari."
     },
     {
       "id": "iii7-22",
       "tipico": true,
       "q": "Un documento XML que además cumple su DTD o XSD es…",
       "opts": [
-        "Válido",
         "Bien formado",
+        "Válido",
         "Canónico",
-        "Raíz"
+        "Bien estructurado"
       ],
-      "c": 0,
-      "exp": "Bien formado = sintaxis correcta; válido = además cumple el esquema."
+      "c": 1,
+      "exp": "Bien formado = cumple la sintaxis XML; válido = además cumple su DTD o XSD."
     },
     {
       "id": "iii7-23",
       "tipico": false,
       "q": "¿Cuál NO es una de las 5 entidades predefinidas de XML?",
       "opts": [
-        "&lt;",
-        "&amp;",
         "&nbsp;",
+        "&lt;",
+        "&quot;",
         "&apos;"
       ],
-      "c": 2,
-      "exp": "Son &lt;, &gt;, &amp;, &quot; y &apos;."
+      "c": 0,
+      "exp": "Las 5 predefinidas son &lt;, &gt;, &amp;, &quot; y &apos;. &nbsp; es una entidad de HTML."
     },
     {
       "id": "iii7-24",
       "tipico": true,
       "q": "Frente a DOM, el análisis SAX de XML…",
       "opts": [
-        "Carga todo el árbol en memoria",
-        "Es secuencial y por eventos",
-        "Solo sirve para HTML",
-        "Necesita un XSD"
+        "Carga el árbol completo del documento en memoria",
+        "Lee de forma secuencial y carga el árbol en memoria",
+        "Recorre el árbol del documento con expresiones XPath",
+        "Lee el documento de forma secuencial y por eventos"
       ],
-      "c": 1,
-      "exp": "SAX es más rápido y usa menos memoria."
+      "c": 3,
+      "exp": "SAX es secuencial por eventos (más rápido y con menos memoria); DOM carga todo el árbol en memoria."
     },
     {
       "id": "iii7-25",
       "tipico": false,
       "q": "JSON.stringify() sirve para…",
       "opts": [
-        "Convertir una cadena JSON en objeto",
-        "Enviar una petición HTTP",
-        "Validar un XML",
-        "Convertir un objeto JavaScript en cadena JSON"
+        "Convertir un objeto JavaScript en una cadena JSON",
+        "Convertir una cadena JSON en un objeto JavaScript",
+        "Validar una cadena JSON contra su esquema",
+        "Convertir un objeto JavaScript en un documento XML"
+      ],
+      "c": 0,
+      "exp": "stringify(): objeto → cadena JSON. parse() hace lo contrario."
+    },
+    {
+      "id": "iii7-26",
+      "tipico": true,
+      "q": "¿Qué método HTTP permite conocer los métodos que admite el servidor para un recurso?",
+      "opts": [
+        "OPTIONS",
+        "HEAD",
+        "TRACE",
+        "CONNECT"
+      ],
+      "c": 0,
+      "exp": "OPTIONS. HEAD devuelve solo metadatos y TRACE monitoriza mensajes (diagnóstico)."
+    },
+    {
+      "id": "iii7-27",
+      "tipico": true,
+      "q": "La unidad CSS em es relativa al tamaño de fuente…",
+      "opts": [
+        "Del elemento raíz <html>",
+        "Del navegador por defecto",
+        "Del elemento padre",
+        "Del ancho del viewport"
+      ],
+      "c": 2,
+      "exp": "em: elemento padre; rem: raíz; vw: 1 % del ancho del viewport."
+    },
+    {
+      "id": "iii7-28",
+      "tipico": false,
+      "q": "En JavaScript, typeof null devuelve…",
+      "opts": [
+        "\"null\"",
+        "\"object\"",
+        "\"undefined\"",
+        "\"number\""
+      ],
+      "c": 1,
+      "exp": "Devuelve \"object\": null se considera un objeto en JavaScript."
+    },
+    {
+      "id": "iii7-29",
+      "tipico": true,
+      "q": "JavaScript lo creó…",
+      "opts": [
+        "Brendan Eich, en Netscape, en 1995",
+        "Brendan Eich, en Netscape, en 1997",
+        "Tim Berners-Lee, en el CERN, en 1991",
+        "John Resig, en Mozilla, en 2006"
+      ],
+      "c": 0,
+      "exp": "Brendan Eich, en Netscape, en 1995. 1997 es ES1; Berners-Lee usó las URL en 1991 y Resig creó jQuery en 2006."
+    },
+    {
+      "id": "iii7-30",
+      "tipico": true,
+      "q": "Frente a la DTD, el XSD…",
+      "opts": [
+        "No está escrito en XML pero admite tipos de datos",
+        "Está escrito en XML pero no admite tipos de datos",
+        "Solo comprueba que el documento esté bien formado",
+        "Está escrito en XML y admite tipos de datos y namespaces"
       ],
       "c": 3,
-      "exp": "JSON.parse() hace lo contrario."
+      "exp": "XSD (W3C, 2001) está escrito en XML y admite tipos de datos y namespaces."
+    },
+    {
+      "id": "iii7-31",
+      "tipico": true,
+      "q": "El lenguaje declarativo del W3C para localizar nodos en el árbol de un documento XML es…",
+      "opts": [
+        "XPath",
+        "XQuery",
+        "XSLT",
+        "XLink"
+      ],
+      "c": 0,
+      "exp": "XPath localiza nodos; XQuery consulta XML como una base de datos; XSLT transforma."
+    },
+    {
+      "id": "iii7-32",
+      "tipico": true,
+      "q": "El patrón GoF que define una dependencia uno a muchos para notificar los cambios de un objeto a sus dependientes es…",
+      "opts": [
+        "Mediator",
+        "Proxy",
+        "Observer",
+        "Decorator"
+      ],
+      "c": 2,
+      "exp": "Observer. Proxy controla el acceso y Decorator añade funcionalidad dinámicamente."
+    },
+    {
+      "id": "iii7-33",
+      "tipico": false,
+      "q": "Con el Android NDK se desarrollan partes de la aplicación…",
+      "opts": [
+        "En Java y Kotlin, accediendo vía JNI",
+        "En C y C++, accediendo vía JNI",
+        "En C y C++, accediendo vía JDBC",
+        "En Swift y Objective-C, vía JNI"
+      ],
+      "c": 1,
+      "exp": "NDK: C y C++ para alto rendimiento, vía JNI. El SDK es para Java y Kotlin."
+    },
+    {
+      "id": "iii7-34",
+      "tipico": false,
+      "q": "El estándar XML de OASIS para intercambiar datos de autenticación y autorización es…",
+      "opts": [
+        "SAML",
+        "OAuth",
+        "XACML",
+        "WSDL"
+      ],
+      "c": 0,
+      "exp": "SAML (Security Assertion Markup Language), de OASIS."
+    },
+    {
+      "id": "iii7-35",
+      "tipico": false,
+      "q": "El framework de apps híbridas de 2013 construido sobre AngularJS y Apache Cordova es…",
+      "opts": [
+        "Ionic",
+        "Xamarin",
+        "PhoneGap",
+        "React Native"
+      ],
+      "c": 0,
+      "exp": "Ionic. Xamarin es de Microsoft (hoy .NET MAUI) y PhoneGap, de Adobe."
     }
   ]
 }

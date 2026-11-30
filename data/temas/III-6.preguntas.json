@@ -6,26 +6,26 @@
       "tipico": true,
       "q": "Las tres vistas mínimas de cualquier arquitectura de software son…",
       "opts": [
-        "Presentación, negocio y datos",
-        "Física, lógica y conceptual",
-        "Cliente, servidor y middleware",
-        "Estática, funcional y dinámica"
+        "Estática, lógica y dinámica",
+        "Estática, funcional y dinámica",
+        "Física, funcional y dinámica",
+        "Lógica, física y de despliegue"
       ],
-      "c": 3,
-      "exp": "Estática, funcional y dinámica."
+      "c": 1,
+      "exp": "Estática (qué componentes), funcional (qué hace cada uno) y dinámica (cómo interactúan en el tiempo). Lógico/físico es la distinción entre capas y niveles, no son vistas."
     },
     {
       "id": "iii6-02",
       "tipico": false,
       "q": "La arquitectura en la que varios agentes leen y escriben en un espacio común que los coordina se denomina…",
       "opts": [
-        "Pipeline",
-        "P2P",
         "En pizarra",
-        "Basada en el espacio"
+        "Basada en el espacio",
+        "Dirigida por eventos",
+        "Peer to peer (P2P)"
       ],
-      "c": 2,
-      "exp": "Arquitectura en pizarra (sistemas expertos)."
+      "c": 0,
+      "exp": "En pizarra (sistemas expertos y multiagente). La basada en el espacio replica datos en memoria, en EDA se propagan notificaciones y en P2P los nodos son iguales sin coordinador común."
     },
     {
       "id": "iii6-03",
@@ -33,38 +33,38 @@
       "q": "CORBA es un estándar definido por…",
       "opts": [
         "W3C",
-        "OMG",
         "OASIS",
-        "IETF"
+        "WS-I",
+        "OMG"
       ],
-      "c": 1,
-      "exp": "Object Management Group."
+      "c": 3,
+      "exp": "CORBA es del OMG (Object Management Group). W3C y OASIS regulan los servicios web y WS-I vela por su interoperabilidad."
     },
     {
       "id": "iii6-04",
       "tipico": false,
       "q": "¿Qué versión de CORBA creó el protocolo IIOP?",
       "opts": [
-        "CORBA 2 (1995)",
         "CORBA 1 (1991)",
         "CORBA 3 (2002)",
-        "CORBA 4 (2010)"
+        "CORBA 2 (1998)",
+        "CORBA 2 (1995)"
       ],
-      "c": 0,
-      "exp": "CORBA 2, en 1995."
+      "c": 3,
+      "exp": "CORBA 2, en 1995, creó IIOP. CORBA 1 es de 1991 y CORBA 3 (2002) introdujo el modelo de componentes CCM."
     },
     {
       "id": "iii6-05",
       "tipico": true,
       "q": "La arquitectura que construye una aplicación como pequeños servicios desplegados de forma independiente y comunicados con mecanismos ligeros es…",
       "opts": [
-        "Monolítica",
-        "Pizarra",
-        "Pipeline",
-        "Microservicios"
+        "Orientada a servicios (SOA)",
+        "Basada en el espacio",
+        "Dirigida por eventos (EDA)",
+        "De microservicios (MSA)"
       ],
       "c": 3,
-      "exp": "Microservicios (MSA)."
+      "exp": "Microservicios: pequeños servicios en su propio proceso, con mecanismos ligeros (API HTTP) y despliegue independiente. SOA define servicios reutilizables con interfaces estándar y tres roles."
     },
     {
       "id": "iii6-06",
@@ -72,9 +72,9 @@
       "q": "En la arquitectura dirigida por eventos, lo que se propaga es…",
       "opts": [
         "El propio evento",
-        "El estado global",
+        "El cambio de estado completo",
         "La notificación del evento",
-        "Una transacción"
+        "La transacción que lo originó"
       ],
       "c": 2,
       "exp": "Los eventos no viajan: se propaga su notificación."
@@ -84,65 +84,65 @@
       "tipico": true,
       "q": "Un conjunto de ordenadores que comparten un estado y ofrecen visión de sistema único es un sistema…",
       "opts": [
-        "En red",
         "Distribuido",
+        "En red",
         "De teleproceso",
-        "Por lotes"
+        "Centralizado de tiempo compartido"
       ],
-      "c": 1,
-      "exp": "Sistema distribuido (estado global)."
+      "c": 0,
+      "exp": "Distribuido: estado global y visión de sistema único. En los sistemas en red cada equipo mantiene un estado independiente."
     },
     {
       "id": "iii6-08",
       "tipico": true,
       "q": "IIOP es…",
       "opts": [
+        "El protocolo abstracto de comunicación entre ORBs",
+        "La implementación de GIOP para UDP/IP",
         "La implementación de GIOP para TCP/IP",
-        "Un protocolo abstracto entre ORBs",
-        "Un lenguaje de descripción de servicios",
-        "Un registro de servicios web"
+        "El modelo de componentes de CORBA 3"
       ],
-      "c": 0,
-      "exp": "GIOP es el abstracto; IIOP lo implementa sobre TCP/IP."
+      "c": 2,
+      "exp": "GIOP es el protocolo abstracto entre ORBs; IIOP es su realización sobre TCP/IP. El modelo de componentes de CORBA 3 es CCM."
     },
     {
       "id": "iii6-09",
       "tipico": true,
       "q": "El objetivo principal de un sistema distribuido es la…",
       "opts": [
-        "Consistencia",
+        "Transparencia",
         "Escalabilidad",
-        "Concurrencia",
-        "Transparencia"
+        "Tolerancia a fallos",
+        "Consistencia"
       ],
-      "c": 3,
-      "exp": "La transparencia."
+      "c": 0,
+      "exp": "La transparencia: ver los recursos como si los gestionara una sola máquina. Escalabilidad, fiabilidad/tolerancia a fallos y consistencia son las otras propiedades, no el objetivo principal."
     },
     {
       "id": "iii6-10",
       "tipico": false,
       "q": "El principal parámetro para medir la disponibilidad es el…",
       "opts": [
-        "MTTR",
-        "SLA",
-        "MTBF",
-        "RPO"
+        "MTBF (tiempo medio entre fallos)",
+        "MTTR (tiempo medio de reparación)",
+        "MTTF (tiempo medio hasta el fallo)",
+        "RTO (tiempo objetivo de recuperación)"
       ],
-      "c": 2,
-      "exp": "Tiempo medio entre fallos."
+      "c": 0,
+      "exp": "Según el temario, el principal parámetro de disponibilidad es el MTBF. MTTR mide la reparación, MTTF el tiempo hasta fallar y RTO es un objetivo de continuidad."
     },
     {
       "id": "iii6-11",
       "tipico": false,
       "q": "Si un disco falla con probabilidad 1/100 y lo duplicamos, la probabilidad de que fallen los dos a la vez es…",
       "opts": [
-        "1/200",
         "1/10.000",
+        "1/200",
         "1/1.000",
-        "1/50"
+        "1/100.000"
       ],
-      "c": 1,
-      "exp": "Disminuye exponencialmente: 1/100²."
+      "c": 0,
+      "exp": "Disminuye exponencialmente: (1/100)² = 1/10.000. 1/200 sería sumar, no multiplicar."
     },
     {
       "id": "iii6-12",
@@ -155,20 +155,20 @@
         "Funcional"
       ],
       "c": 0,
-      "exp": "Horizontal; la vertical mejora el servidor."
+      "exp": "Horizontal: añadir servidores o nodos. Vertical: mejorar el servidor (CPU, RAM, disco)."
     },
     {
       "id": "iii6-13",
       "tipico": false,
       "q": "En cliente/servidor, el proceso cliente se conoce también como…",
       "opts": [
-        "Back-end",
-        "Middleware",
-        "Esclavo",
-        "Front-end"
+        "Front-end, con papel activo",
+        "Back-end, con papel activo",
+        "Front-end, con papel pasivo",
+        "Back-end, con papel pasivo"
       ],
-      "c": 3,
-      "exp": "El cliente es front-end y tiene papel activo."
+      "c": 0,
+      "exp": "El cliente es el front-end (papel activo, maestro); el servidor es el back-end (papel pasivo, esclavo)."
     },
     {
       "id": "iii6-14",
@@ -176,103 +176,103 @@
       "q": "Apache Tomcat es un ejemplo de servidor…",
       "opts": [
         "Apátrida (stateless)",
+        "De transacciones",
         "De ficheros",
-        "Stateful",
-        "De objetos"
+        "Con estado (stateful)"
       ],
-      "c": 2,
-      "exp": "Stateful: recuerda información entre peticiones."
+      "c": 3,
+      "exp": "Tomcat es stateful: recuerda información entre peticiones. El ejemplo de apátrida es un servidor HTTP de páginas estáticas."
     },
     {
       "id": "iii6-15",
       "tipico": true,
       "q": "En un esquema Fat Server (Thin Client)…",
       "opts": [
-        "Presentación y aplicación van en el cliente",
-        "El cliente solo hace de interfaz y el servidor lleva aplicación y BD",
-        "El servidor solo gestiona la base de datos",
-        "No hay servidor de base de datos"
+        "Presentación y aplicación van en el cliente; el servidor solo lleva la BD",
+        "El cliente lleva interfaz y aplicación; solo la BD va en el servidor",
+        "El cliente solo hace de interfaz; aplicación y BD van en el servidor",
+        "El cliente hace de interfaz; la aplicación va en un nivel intermedio"
       ],
-      "c": 1,
-      "exp": "Thin client: solo interfaz. Se usa en misión crítica."
+      "c": 2,
+      "exp": "Fat Server/Thin Client: el cliente solo es interfaz (misión crítica). Aplicación en el cliente es Fat Client; un nivel intermedio es el modelo de tres capas."
     },
     {
       "id": "iii6-16",
       "tipico": false,
       "q": "El esquema Fat Client (Thin Server) se suele usar en…",
       "opts": [
-        "Sistemas DSS y EIS",
         "Sistemas de misión crítica",
-        "Servidores de transacciones",
-        "Cajeros automáticos"
+        "Cajeros automáticos",
+        "Sistemas OLTP de transacciones",
+        "Sistemas DSS y EIS"
       ],
-      "c": 0,
-      "exp": "Sistemas de apoyo a la decisión y de información ejecutiva."
+      "c": 3,
+      "exp": "Fat Client se usa en sistemas de apoyo a la decisión (DSS) y de información ejecutiva (EIS), no en misión crítica (Fat Server). El cajero es el ejemplo de servidor de transacciones."
     },
     {
       "id": "iii6-17",
       "tipico": true,
       "q": "En el patrón MVC, el componente que responde a los eventos del usuario e invoca al modelo es…",
       "opts": [
+        "El controlador",
         "La vista",
-        "El middleware",
         "El modelo",
-        "El controlador"
+        "El enrutador"
       ],
-      "c": 3,
-      "exp": "El controlador hace de intermediario."
+      "c": 0,
+      "exp": "El controlador responde a los eventos e invoca al modelo; la vista presenta y el modelo contiene datos y lógica de negocio."
     },
     {
       "id": "iii6-18",
       "tipico": true,
       "q": "Señale la afirmación correcta sobre capas (layer) y niveles (tier):",
       "opts": [
-        "Una aplicación de 3 capas siempre tiene 3 niveles",
-        "La capa es una división física y el nivel lógica",
-        "La capa es una división lógica y el nivel física",
-        "Son sinónimos"
+        "La capa es una división lógica y el nivel una división física",
+        "La capa es una división física y el nivel una división lógica",
+        "Ambos son divisiones lógicas; solo el despliegue es físico",
+        "Una aplicación de tres capas tiene siempre tres niveles"
       ],
-      "c": 2,
-      "exp": "Capa = lógica, nivel = físico."
+      "c": 0,
+      "exp": "Capa (layer) = lógica; nivel (tier) = físico. Tres capas no implica tres niveles."
     },
     {
       "id": "iii6-19",
       "tipico": false,
       "q": "Los sistemas de dos capas no se ajustan bien a partir de aproximadamente…",
       "opts": [
-        "10 usuarios",
+        "50 usuarios",
+        "500 usuarios",
         "100 usuarios",
-        "1.000 usuarios",
-        "10.000 usuarios"
+        "1.000 usuarios"
       ],
-      "c": 1,
-      "exp": "Unos 100 usuarios."
+      "c": 2,
+      "exp": "Los sistemas de dos capas no escalan bien a partir de unos 100 usuarios."
     },
     {
       "id": "iii6-20",
       "tipico": true,
       "q": "En la pila de protocolos de servicios web, WSDL pertenece al área de…",
       "opts": [
-        "Descripción del servicio",
         "Mensajería XML",
-        "Transporte",
-        "Descubrimiento de servicios"
+        "Descripción del servicio",
+        "Descubrimiento de servicios",
+        "Transporte del servicio"
       ],
-      "c": 0,
-      "exp": "WSDL describe la interfaz pública."
+      "c": 1,
+      "exp": "Transporte (HTTP, SMTP, FTP, BEEP), mensajería XML (SOAP, XML-RPC, REST), descripción (WSDL) y descubrimiento (UDDI)."
     },
     {
       "id": "iii6-21",
       "tipico": true,
       "q": "¿Qué partes de un mensaje SOAP son obligatorias?",
       "opts": [
+        "Envelope, Header y Body",
+        "Envelope y Body",
         "Header y Body",
-        "Body y Fault",
-        "Envelope y Header",
-        "Envelope y Body"
+        "Envelope, Body y Fault"
       ],
-      "c": 3,
-      "exp": "Envelope y Body; Header es opcional."
+      "c": 1,
+      "exp": "Envelope y Body son obligatorios; Header es opcional y Fault solo aparece si hay errores."
     },
     {
       "id": "iii6-22",
@@ -280,12 +280,12 @@
       "q": "En UDDI, la información técnica sobre los servicios ofrecidos está en las páginas…",
       "opts": [
         "Blancas",
-        "Amarillas",
         "Verdes",
+        "Amarillas",
         "Azules"
       ],
-      "c": 2,
-      "exp": "Verdes."
+      "c": 1,
+      "exp": "Blancas: datos de la organización; amarillas: clasificación; verdes: información técnica de los servicios."
     },
     {
       "id": "iii6-23",
@@ -293,38 +293,155 @@
       "q": "Mecanismo de descubrimiento de servicios más ligero que UDDI y sin registro centralizado:",
       "opts": [
         "WSDL",
-        "WSIL",
+        "WS-I",
         "XOP",
-        "BEEP"
+        "WSIL"
       ],
-      "c": 1,
-      "exp": "WSIL."
+      "c": 3,
+      "exp": "WSIL (Web Services Inspection Language). WSDL describe la interfaz, WS-I es el organismo de interoperabilidad y XOP envía binarios adjuntos en SOAP 1.2."
     },
     {
       "id": "iii6-24",
       "tipico": true,
       "q": "En una API REST, el método HTTP usado para editar un recurso es…",
       "opts": [
-        "PUT",
         "POST",
+        "PUT",
         "GET",
         "DELETE"
       ],
-      "c": 0,
-      "exp": "POST crea, GET lee, PUT edita, DELETE elimina."
+      "c": 1,
+      "exp": "POST crea, GET lee, PUT edita y DELETE elimina."
     },
     {
       "id": "iii6-25",
       "tipico": false,
       "q": "Los tres roles de la arquitectura SOA son…",
       "opts": [
-        "Front-end, back-end y middleware",
-        "Modelo, vista y controlador",
-        "Emisor, consumidor y canal",
-        "Cliente, proveedor y registro del servicio"
+        "Consumidor, intermediario y orquestador del servicio",
+        "Cliente, proveedor y registro del servicio",
+        "Cliente, proveedor y bus de servicios (ESB)",
+        "Productor, consumidor y canal de eventos"
+      ],
+      "c": 1,
+      "exp": "SOA: cliente, proveedor y registro del servicio. Productor/consumidor/canal es vocabulario de arquitecturas por eventos."
+    },
+    {
+      "id": "iii6-26",
+      "tipico": true,
+      "q": "Las tres características de los sistemas distribuidos son…",
+      "opts": [
+        "Concurrencia, reloj global sincronizado y fallos independientes",
+        "Concurrencia, carencia de reloj global y fallos independientes",
+        "Transparencia, escalabilidad y tolerancia a fallos",
+        "Concurrencia, carencia de reloj global y fallos dependientes"
+      ],
+      "c": 1,
+      "exp": "Concurrencia, carencia de reloj global y fallos independientes. Transparencia, escalabilidad, fiabilidad y consistencia son sus propiedades."
+    },
+    {
+      "id": "iii6-27",
+      "tipico": false,
+      "q": "Dentro de los tres niveles del middleware, son ejemplos del sistema operativo de red (NOS)…",
+      "opts": [
+        "TCP/IP",
+        "HTTP y ORB",
+        "RPC y Samba",
+        "SOAP y WSDL"
+      ],
+      "c": 2,
+      "exp": "Transporte: TCP/IP. NOS: RPC, Samba. Protocolo del servicio: HTTP, ORB."
+    },
+    {
+      "id": "iii6-28",
+      "tipico": true,
+      "q": "El servidor en el que todas las operaciones viajan en un único mensaje de solicitud/respuesta como unidad lógica (todo o nada) es el servidor…",
+      "opts": [
+        "De bases de datos",
+        "De transacciones",
+        "De objetos",
+        "De ficheros"
+      ],
+      "c": 1,
+      "exp": "Servidor de transacciones (ej. cajero automático). Los objetos de un servidor de objetos se comunican mediante un ORB."
+    },
+    {
+      "id": "iii6-29",
+      "tipico": false,
+      "q": "En un documento WSDL, la parte concreta (cómo y dónde) la forman los elementos…",
+      "opts": [
+        "types y message",
+        "portType y message",
+        "binding y service",
+        "portType y binding"
+      ],
+      "c": 2,
+      "exp": "Abstracta (qué): types, message y portType. Concreta (cómo y dónde): binding y service."
+    },
+    {
+      "id": "iii6-30",
+      "tipico": true,
+      "q": "SOAP deriva del protocolo…",
+      "opts": [
+        "JSON-RPC",
+        "XML-RPC",
+        "DCOM",
+        "Java RMI"
+      ],
+      "c": 1,
+      "exp": "XML-RPC, de Dave Winer (1998). SOAP lo crearon Microsoft, IBM y otros."
+    },
+    {
+      "id": "iii6-31",
+      "tipico": false,
+      "q": "La especificación de SOAP 1.2 que envía los binarios adjuntos aparte (vía MIME) y los referencia en el Body es…",
+      "opts": [
+        "WSIL",
+        "WS-Security",
+        "WS-ReliableMessaging",
+        "XOP"
       ],
       "c": 3,
-      "exp": "Cliente, proveedor y registro."
+      "exp": "XOP. WS-Security aporta autenticación, firma y cifrado; WS-ReliableMessaging, entrega fiable y ordenada."
+    },
+    {
+      "id": "iii6-32",
+      "tipico": true,
+      "q": "La especificación que garantiza la entrega fiable y en orden de los mensajes SOAP es…",
+      "opts": [
+        "WS-Security",
+        "WS-Addressing",
+        "WS-Policy",
+        "WS-ReliableMessaging"
+      ],
+      "c": 3,
+      "exp": "WS-ReliableMessaging. WS-Security se ocupa de autenticación, firma digital y cifrado."
+    },
+    {
+      "id": "iii6-33",
+      "tipico": true,
+      "q": "En REST, el principio por el que cada respuesta incluye enlaces a otros recursos relacionados es…",
+      "opts": [
+        "CORS",
+        "HATEOAS",
+        "CRUD",
+        "JAX-RS"
+      ],
+      "c": 1,
+      "exp": "HATEOAS: Hypermedia As The Engine Of Application State. JAX-RS es la API de Java para servicios REST."
+    },
+    {
+      "id": "iii6-34",
+      "tipico": false,
+      "q": "Las dos transparencias más importantes de un sistema distribuido son la de…",
+      "opts": [
+        "Identificación y ubicación física",
+        "Replicación y concurrencia",
+        "Ubicación física y migración",
+        "Identificación y fallos"
+      ],
+      "c": 0,
+      "exp": "Identificación (nombres independientes de la topología) y ubicación física (no se sabe si el recurso es local o remoto)."
     }
   ]
 }
