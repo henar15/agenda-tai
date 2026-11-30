@@ -171,6 +171,7 @@
     "id": "II-4",
     "bloque": "II",
     "codigo": "II.4",
+    "dificil": true,
     "orden": 4,
     "titulo": "Sistemas operativos: Windows, Unix/Linux y sistemas móviles",
     "semana": "2027-02-08",

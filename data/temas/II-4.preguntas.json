@@ -6,26 +6,26 @@
       "tipico": true,
       "q": "El núcleo del sistema operativo, que se carga al arrancar y permanece en memoria hasta apagar, es el…",
       "opts": [
-        "Kernel",
         "Shell",
-        "Driver",
-        "Scheduler"
+        "Kernel",
+        "Dispatcher",
+        "Gestor de arranque"
       ],
-      "c": 0,
-      "exp": "El kernel es el núcleo."
+      "c": 1,
+      "exp": "El kernel es el núcleo. El shell interpreta comandos, el dispatcher es el planificador a corto plazo y el gestor de arranque solo elige qué SO arrancar."
     },
     {
       "id": "ii4-02",
       "tipico": true,
       "q": "¿Cuál de estas afirmaciones es correcta?",
       "opts": [
-        "Un sistema operativo es una máquina virtual",
-        "El driver es el núcleo del SO",
-        "El kernel es un programa de usuario",
-        "Una máquina virtual se instala sobre un SO y carga otro SO"
+        "Un sistema operativo es una máquina virtual que se carga sobre el hardware",
+        "Un driver es el núcleo del SO y permanece en memoria hasta apagar",
+        "Una máquina virtual se instala sobre un SO y carga otro SO dentro",
+        "El kernel es un programa de usuario que se carga solo cuando hace falta"
       ],
-      "c": 3,
-      "exp": "Un SO NO es una máquina virtual."
+      "c": 2,
+      "exp": "Un SO NO es una máquina virtual; el núcleo es el kernel (no el driver) y permanece en memoria desde el arranque."
     },
     {
       "id": "ii4-03",
@@ -33,38 +33,38 @@
       "q": "El planificador a corto plazo también se llama…",
       "opts": [
         "Swapper",
-        "Dispatcher",
         "Spooler",
-        "Daemon"
+        "Dispatcher",
+        "Pager"
       ],
-      "c": 1,
-      "exp": "Decide qué proceso entra en la CPU."
+      "c": 2,
+      "exp": "El dispatcher (corto plazo) decide qué proceso entra en la CPU; el swapping es del planificador a medio plazo."
     },
     {
       "id": "ii4-04",
       "tipico": false,
       "q": "El planificador encargado del swapping es el de…",
       "opts": [
-        "Corto plazo",
         "Largo plazo",
-        "Medio plazo",
-        "Tiempo real"
+        "Corto plazo",
+        "Muy largo plazo",
+        "Medio plazo"
       ],
-      "c": 2,
-      "exp": "Mueve procesos entre memoria y disco."
+      "c": 3,
+      "exp": "Medio plazo: mueve procesos entre memoria y disco. Corto plazo (dispatcher): CPU. Largo plazo: admite y finaliza procesos."
     },
     {
       "id": "ii4-05",
       "tipico": true,
       "q": "En el multiproceso simétrico…",
       "opts": [
-        "La carga se reparte por igual entre los procesadores",
-        "La carga se reparte según la prioridad",
-        "Solo trabaja un procesador",
-        "Cada procesador tiene un SO distinto"
+        "La carga se reparte según la prioridad de los procesos",
+        "Un procesador maestro ejecuta el SO y reparte el resto",
+        "La carga de procesamiento se reparte por igual entre todos",
+        "Cada procesador ejecuta su propia copia de un SO distinto"
       ],
-      "c": 0,
-      "exp": "El asimétrico reparte por prioridad."
+      "c": 2,
+      "exp": "Simétrico: por igual. Asimétrico: según la prioridad de los procesos."
     },
     {
       "id": "ii4-06",
@@ -72,12 +72,12 @@
       "q": "Un sistema distribuido cuyos procesadores comparten memoria y reloj es…",
       "opts": [
         "Débilmente acoplado",
-        "Centralizado",
-        "En red",
-        "Fuertemente acoplado"
+        "Fuertemente acoplado",
+        "Sistema en red",
+        "Sistema centralizado"
       ],
-      "c": 3,
-      "exp": "En el débilmente acoplado cada uno tiene su memoria."
+      "c": 1,
+      "exp": "Fuertemente acoplado: comparten memoria y reloj. Débilmente: cada uno tiene su memoria. En red: cada equipo tiene su propio SO."
     },
     {
       "id": "ii4-07",
@@ -85,38 +85,38 @@
       "q": "La fragmentación que aparece al reservar más memoria de la que el proceso usa es la…",
       "opts": [
         "Externa",
+        "Por segmentación",
         "Interna",
-        "Lógica",
-        "Segmentada"
+        "Por compactación"
       ],
-      "c": 1,
-      "exp": "Típica de la paginación."
+      "c": 2,
+      "exp": "Interna: se reserva más memoria de la que se usa (típica de la paginación). Externa: huecos entre procesos, se arregla compactando."
     },
     {
       "id": "ii4-08",
       "tipico": true,
       "q": "En la paginación, la memoria física se divide en…",
       "opts": [
-        "Segmentos",
-        "Páginas lógicas",
         "Marcos",
-        "Bloques variables"
+        "Páginas lógicas",
+        "Segmentos",
+        "Bloques de swap"
       ],
-      "c": 2,
-      "exp": "Los procesos se dividen en páginas y la RAM en marcos."
+      "c": 0,
+      "exp": "Los procesos se dividen en páginas (lógicas) y la RAM en marcos (páginas físicas) del mismo tamaño. Los segmentos son de tamaño variable."
     },
     {
       "id": "ii4-09",
       "tipico": true,
       "q": "El primer Windows basado en NT para usuarios domésticos fue…",
       "opts": [
-        "Windows XP",
         "Windows 2000",
         "Windows Me",
-        "Windows 98"
+        "Windows XP",
+        "Windows Vista"
       ],
-      "c": 0,
-      "exp": "Windows XP (2001)."
+      "c": 2,
+      "exp": "Windows XP (2001). Windows 2000 se basaba en NT pero era profesional; Windows Me seguía la línea 9x."
     },
     {
       "id": "ii4-10",
@@ -124,35 +124,35 @@
       "q": "El sistema de ficheros FAT32 llegó con…",
       "opts": [
         "Windows 95",
+        "Windows 98",
         "Windows NT",
-        "Windows XP",
-        "Windows 98"
+        "Windows 2000"
       ],
-      "c": 3,
-      "exp": "Windows 98 trajo FAT32, USB y ACPI."
+      "c": 1,
+      "exp": "Según el temario, Windows 98 trajo FAT32, USB, ACPI y msconfig. NTFS llegó con Windows NT."
     },
     {
       "id": "ii4-11",
       "tipico": true,
       "q": "¿Cuál NO es un requisito mínimo de Windows 11?",
       "opts": [
-        "TPM 2.0",
-        "Procesador de 32 bits",
+        "Chip TPM 2.0",
         "4 GB de RAM",
-        "UEFI con Secure Boot"
+        "64 GB de almacenamiento",
+        "Procesador de 32 bits"
       ],
-      "c": 1,
-      "exp": "Windows 11 solo tiene versión de 64 bits."
+      "c": 3,
+      "exp": "Windows 11 solo existe en 64 bits (2 núcleos a 1 GHz); pide 4 GB de RAM, 64 GB, UEFI con Secure Boot y TPM 2.0."
     },
     {
       "id": "ii4-12",
       "tipico": true,
       "q": "Los comandos de PowerShell se llaman…",
       "opts": [
-        "Scripts",
         "Applets",
+        "Scriptlets",
         "Cmdlets",
-        "Batch"
+        "Snap-ins"
       ],
       "c": 2,
       "exp": "Cmdlet en singular."
@@ -163,12 +163,12 @@
       "q": "La herramienta de Windows para controlar qué usuarios pueden ejecutar qué aplicaciones es…",
       "opts": [
         "AppLocker",
-        "ActiveSync",
         "BitLocker",
-        "msconfig"
+        "ActiveSync",
+        "SmartScreen"
       ],
       "c": 0,
-      "exp": "AppLocker."
+      "exp": "AppLocker. BitLocker cifra discos; ActiveSync sincroniza con dispositivos móviles."
     },
     {
       "id": "ii4-14",
@@ -176,64 +176,64 @@
       "q": "Linux se distribuye bajo la licencia…",
       "opts": [
         "BSD",
-        "Propietaria",
-        "Creative Commons",
-        "GPL"
+        "LGPL",
+        "GPL",
+        "MIT"
       ],
-      "c": 3,
-      "exp": "Licencia GPL: software libre."
+      "c": 2,
+      "exp": "Linux se distribuye con licencia GPL. BSD es la de FreeBSD y la de tipo BSD la usa PostgreSQL."
     },
     {
       "id": "ii4-15",
       "tipico": true,
       "q": "La estructura que guarda las características de un archivo en Linux (permisos, propietario, fechas…) es el…",
       "opts": [
-        "Daemon",
-        "Inodo",
         "Superbloque",
-        "Shell"
+        "Inodo",
+        "Descriptor de fichero",
+        "Bloque de datos"
       ],
       "c": 1,
-      "exp": "Cada archivo tiene un único inodo."
+      "exp": "Cada archivo tiene un único inodo, aunque puede tener varios nombres (enlaces)."
     },
     {
       "id": "ii4-16",
       "tipico": true,
       "q": "El comando chmod 720 da al grupo permiso de…",
       "opts": [
-        "Lectura",
-        "Ejecución",
-        "Escritura",
-        "Ninguno"
+        "Lectura y escritura",
+        "Solo escritura",
+        "Lectura, escritura y ejecución",
+        "Ningún permiso"
       ],
-      "c": 2,
-      "exp": "7 usuario (rwx), 2 grupo (w), 0 resto."
+      "c": 1,
+      "exp": "7 usuario (rwx), 2 grupo (solo w), 0 resto (nada). Lectura y escritura sería un 6."
     },
     {
       "id": "ii4-17",
       "tipico": false,
       "q": "En Linux, los archivos de configuración del sistema se guardan en…",
       "opts": [
-        "/etc",
+        "/var",
         "/bin",
-        "/home",
-        "/var"
+        "/proc",
+        "/etc"
       ],
-      "c": 0,
-      "exp": "/etc: configuración."
+      "c": 3,
+      "exp": "/etc: configuración. /var: archivos variables (logs). /bin: binarios. /proc: estado del sistema y procesos."
     },
     {
       "id": "ii4-18",
       "tipico": true,
       "q": "El sticky bit en un directorio hace que…",
       "opts": [
-        "Nadie pueda leer los archivos",
-        "Los archivos se compriman",
-        "El directorio se monte automáticamente",
-        "Solo el propietario o root puedan borrar o renombrar sus archivos"
+        "Solo el propietario o root puedan borrar o renombrar sus archivos",
+        "Solo el propietario o root puedan leer o modificar sus archivos",
+        "Los archivos se ejecuten con los permisos de su propietario",
+        "Los archivos nuevos hereden el grupo del directorio padre"
       ],
-      "c": 3,
-      "exp": "El resto puede leer y modificar, pero no borrar."
+      "c": 0,
+      "exp": "El resto puede leer y modificar, pero no borrar ni renombrar. Ejecutar con permisos del propietario es SUID; heredar el grupo, SGID."
     },
     {
       "id": "ii4-19",
@@ -241,38 +241,38 @@
       "q": "Al ejecutar fork(), el proceso hijo recibe…",
       "opts": [
         "El PID del padre",
-        "0",
         "El PID del hijo",
+        "0",
         "-1"
       ],
-      "c": 1,
-      "exp": "El padre recibe el PID del hijo; -1 si hay error."
+      "c": 2,
+      "exp": "El hijo recibe 0; el padre recibe el PID del hijo; -1 si hay error."
     },
     {
       "id": "ii4-20",
       "tipico": false,
       "q": "El rango de prioridades de nice va de…",
       "opts": [
-        "0 a 100",
-        "+20 (máxima) a -19 (mínima)",
-        "-20 (máxima) a +19 (mínima)",
-        "1 a 10"
+        "De -19 (máxima) a +20 (mínima)",
+        "De -20 (máxima) a +19 (mínima)",
+        "De +19 (máxima) a -20 (mínima)",
+        "De -20 (mínima) a +19 (máxima)"
       ],
-      "c": 2,
-      "exp": "Por defecto, 0."
+      "c": 1,
+      "exp": "Cuanto más negativo, más prioridad. Por defecto, 0."
     },
     {
       "id": "ii4-21",
       "tipico": true,
       "q": "El comando que busca texto dentro de los archivos es…",
       "opts": [
-        "grep",
         "find",
         "locate",
-        "which"
+        "which",
+        "grep"
       ],
-      "c": 0,
-      "exp": "find y locate buscan archivos."
+      "c": 3,
+      "exp": "grep busca texto dentro de archivos; find y locate buscan archivos; which da la ruta de un comando en el PATH."
     },
     {
       "id": "ii4-22",
@@ -280,25 +280,25 @@
       "q": "El operador que añade la salida de un comando al final de un archivo es…",
       "opts": [
         ">",
-        "|",
-        "<",
-        ">>"
+        "2>",
+        ">>",
+        "|"
       ],
-      "c": 3,
-      "exp": "> sobrescribe."
+      "c": 2,
+      "exp": "> sobrescribe, 2> redirige errores y | es una tubería."
     },
     {
       "id": "ii4-23",
       "tipico": false,
       "q": "¿Qué hace el comando tar por sí solo?",
       "opts": [
-        "Comprime con gzip",
-        "Agrupa archivos en uno sin comprimir",
-        "Cifra archivos",
-        "Borra archivos"
+        "Agrupa archivos en uno y los comprime con gzip",
+        "Agrupa varios archivos en uno sin comprimirlos",
+        "Comprime cada archivo por separado sin agruparlos",
+        "Agrupa varios archivos en uno y los cifra"
       ],
       "c": 1,
-      "exp": "Para comprimir se usa la opción z (gzip)."
+      "exp": "tar (Tape Archive) solo agrupa; para comprimir con gzip se añade la opción z."
     },
     {
       "id": "ii4-24",
@@ -306,12 +306,12 @@
       "q": "Las aplicaciones de Android usan la extensión…",
       "opts": [
         ".ipa",
-        ".exe",
+        ".dex",
         ".apk",
-        ".app"
+        ".jar"
       ],
       "c": 2,
-      "exp": ".ipa es de iOS."
+      "exp": ".apk (Android Application Package). .ipa es de iOS."
     },
     {
       "id": "ii4-25",
@@ -319,12 +319,116 @@
       "q": "Desde Android 4.4 (KitKat), la máquina virtual es…",
       "opts": [
         "ART (Android Runtime)",
-        "Dalvik",
-        "JVM",
-        "Darwin"
+        "Dalvik Virtual Machine",
+        "Java Virtual Machine",
+        "Kernel-based VM"
       ],
       "c": 0,
-      "exp": "Dalvik hasta la 4.3."
+      "exp": "Dalvik hasta la 4.3 (Jelly Bean); ART desde la 4.4 (KitKat)."
+    },
+    {
+      "id": "ii4-26",
+      "tipico": true,
+      "q": "Según el temario, ¿qué versión de Windows introdujo el sistema de ficheros NTFS?",
+      "opts": [
+        "Windows 95",
+        "Windows NT",
+        "Windows 98",
+        "Windows 2000"
+      ],
+      "c": 1,
+      "exp": "Windows NT (1993), orientado a servidores. Windows 98 trajo FAT32."
+    },
+    {
+      "id": "ii4-27",
+      "tipico": true,
+      "q": "¿Qué comando de Linux muestra el espacio libre y ocupado de las unidades?",
+      "opts": [
+        "du",
+        "free",
+        "fdisk",
+        "df"
+      ],
+      "c": 3,
+      "exp": "df: espacio de las unidades. du: lo que ocupa un archivo o directorio."
+    },
+    {
+      "id": "ii4-28",
+      "tipico": true,
+      "q": "En la línea «cmd1 || cmd2», cmd2 se ejecuta…",
+      "opts": [
+        "Solo si cmd1 termina sin errores",
+        "Siempre, después de cmd1",
+        "Solo si cmd1 falla",
+        "En paralelo con cmd1"
+      ],
+      "c": 2,
+      "exp": "|| ejecuta el segundo solo si el primero falla; && solo si no falla."
+    },
+    {
+      "id": "ii4-29",
+      "tipico": false,
+      "q": "En Linux, el directorio donde se montan automáticamente los dispositivos extraíbles es…",
+      "opts": [
+        "/mnt",
+        "/media",
+        "/dev",
+        "/proc"
+      ],
+      "c": 1,
+      "exp": "/media: montaje automático. /mnt: montaje manual. /dev: ficheros de dispositivo."
+    },
+    {
+      "id": "ii4-30",
+      "tipico": false,
+      "q": "El metacarácter ? en la shell de Linux sustituye a…",
+      "opts": [
+        "Un solo carácter",
+        "Cualquier cadena, incluso vacía",
+        "Uno o más caracteres",
+        "Cero o un carácter"
+      ],
+      "c": 0,
+      "exp": "? = un solo carácter; * = cualquier cadena, incluso vacía."
+    },
+    {
+      "id": "ii4-31",
+      "tipico": false,
+      "q": "¿Qué comando muestra, sin opciones, las columnas PID, TTY, TIME y CMD?",
+      "opts": [
+        "top",
+        "jobs",
+        "ps",
+        "pstree"
+      ],
+      "c": 2,
+      "exp": "ps sin opciones muestra PID, TTY, TIME y CMD."
+    },
+    {
+      "id": "ii4-32",
+      "tipico": true,
+      "q": "¿Cómo es el kernel de Linux?",
+      "opts": [
+        "Microkernel con servidores en espacio de usuario",
+        "Híbrido, igual que el de Windows NT",
+        "Monolítico y sin carga de módulos en ejecución",
+        "Monolítico, con módulos cargables en ejecución"
+      ],
+      "c": 3,
+      "exp": "Monolítico, pero con módulos que se cargan en ejecución (como los drivers)."
+    },
+    {
+      "id": "ii4-33",
+      "tipico": false,
+      "q": "En «kill -9 PID», la opción -9…",
+      "opts": [
+        "Reinicia el proceso",
+        "Fuerza la terminación del proceso",
+        "Suspende el proceso",
+        "Baja su prioridad a +19"
+      ],
+      "c": 1,
+      "exp": "-9 obliga al SO a cerrar el proceso; killall termina procesos por nombre."
     }
   ]
 }
