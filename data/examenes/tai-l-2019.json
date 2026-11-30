@@ -13,14 +13,14 @@
     {
      "id": "p1-1",
      "n": 1,
-     "q": "No abra este cuestionario hasta que se le indique. 2. Este ejercicio consta de dos partes siendo ambas obligatorias y eliminatorias. En la primera parte, deberá contestar a un cuestionario de OCHENTA preguntas de respuesta múltiple y a CINCO preguntas adicionales de reserva, que serán valoradas en el caso de que se anule alguna de las ochenta anteriores. La segunda parte consiste en la resolución de un supuesto de carácter práctico a elegir entre dos propuestos correspondientes a los bloques III y IV del programa (SUPUESTO I y SUPUESTO II). Marque la opción elegida en el cuestionario y conteste a las preguntas que lo componen. Cada supuesto consta de VEINTE preguntas y de CINCO preguntas adicionales de reserva, que se valorarán en caso de que se anule alguna de las veinte anteriores. MUY IMPORTANTE: DEBERÁ MARCAR EN LA \"HOJA DE EXAMEN\" EL SUPUESTO ELEGIDO (I o II) PARA QUE PUEDAN SER CORREGIDAS LAS PREGUNTAS. Si encuentra dificultad en alguna de las preguntas no se detenga y continúe contestando las restantes. 3. Recuerde que el tiempo de realización de este ejercicio es de CIENTO VEINTE MINUTOS. 4. Todas las preguntas del cuestionario tienen el mismo valor y contienen una sola respuesta correcta. Las respuestas erróneas serán penalizadas con 1/3 del valor de cada respuesta correcta. Las respuestas en blanco no penalizan. 5. LAS RESPUESTAS DEBERÁN SER MARCADAS en la \"Hoja de Examen\" siguiendo estas INSTRUCCIONES y las contenidas en la propia \"Hoja de Examen\". Marque las respuestas con bolígrafo negro o azul y compruebe siempre que la marca que va a señalar en la “Hoja de Examen” corresponde al número de pregunta del cuestionario. En la \"Hoja de Examen\" no deberá anotar ninguna otra marca o señal distinta de las necesarias para contestar el ejercicio. 6. No serán valoradas las contestaciones en las que las marcas o correcciones efectuadas ofrezcan la conclusión de que \"no hay opción de respuesta\" válida. En el supuesto de que hubiera dos o más marcas la pregunta se considerará errónea de acuerdo con las instrucciones facilitadas en la \"Hoja de Examen\". 7. NO SEPARE EL \"EJEMPLAR PARA EL INTERESADO\" DE LA HOJA DE EXAMEN. EL \"EJEMPLAR PARA EL INTERESADO\" LE SERÁ ENTREGADO POR EL RESPONSABLE UNA VEZ FINALICE EL EJERCICIO. PRIMERA PARTE 1. En relación a los derechos y deberes de los ciudadanos, el artículo 30 de la Constitución Española indica que:",
+     "q": "En relación a los derechos y deberes de los ciudadanos, el artículo 30 de la Constitución Española indica que:",
      "opts": [
       "Mediante ley podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
       "Mediante Real Decreto podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
       "Mediante ley podrán eliminarse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
       "Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública."
      ],
-     "c": 1,
+     "c": 3,
      "tema": "I-1",
      "bloque": "I"
     },
@@ -48,7 +48,7 @@
       "Dieciséis miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
       "Dieciséis miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros."
      ],
-     "c": 2,
+     "c": 1,
      "tema": "I-2",
      "bloque": "I"
     },
@@ -62,7 +62,7 @@
       "De un mínimo de 300 y de un máximo de 350.",
       "De un mínimo de 350 y de un máximo de 400."
      ],
-     "c": 3,
+     "c": 1,
      "tema": "I-2",
      "bloque": "I"
     },
@@ -76,7 +76,7 @@
       "Al menos la décima parte de cada una de las Cámaras.",
       "Al menos 20 Diputados y 20 Senadores."
      ],
-     "c": 1,
+     "c": 0,
      "tema": "I-2",
      "bloque": "I"
     },
@@ -133,7 +133,7 @@
       "Eficacia, jerarquía, descentralización, desconcentración y cooperación, con sometimiento pleno a la Ley y al Derecho."
      ],
      "c": 1,
-     "tema": "I-1",
+     "tema": "I-3",
      "bloque": "I"
     },
     {
