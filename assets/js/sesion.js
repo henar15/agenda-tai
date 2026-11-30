@@ -94,6 +94,36 @@ function variantesNum(m) {
   out.delete(m);
   return [...out];
 }
+// Arregla la concordancia tras cambiar un número o una palabra («2 año» → «2 años», «del Cortes» → «de las Cortes»)
+const UNIDADES = {
+  año: 'años',
+  mes: 'meses',
+  día: 'días',
+  hora: 'horas',
+  vez: 'veces',
+  semana: 'semanas',
+  diputado: 'diputados',
+  senador: 'senadores',
+  miembro: 'miembros',
+};
+function concordar(t) {
+  Object.entries(UNIDADES).forEach(([sg, pl]) => {
+    t = t.replace(
+      new RegExp('(^|[^\\d.,/])(\\d+)(\\**\\s+)(' + sg + '|' + pl + ')\\b', 'g'),
+      (all, pre, n, sp) => pre + n + sp + (n === '1' ? sg : pl),
+    );
+  });
+  return t
+    .replace(/\bdel (\**)(Cortes|Comunidades|comunidades|entidades)/g, 'de las $1$2')
+    .replace(
+      /\bdel (\**)(Unión|Administración|Comisión|Delegación|Agencia|ley|capa|firma|cola|pila|lista|primera|segunda|tercera|forma|función)/g,
+      'de la $1$2',
+    )
+    .replace(/\bel (\**)(Cortes|Comunidades)/g, 'las $1$2')
+    .replace(/\bla (\**)(Congreso|Senado|Rey|Gobierno|Tribunal|Consejo|Defensor|Ministerio)/g, 'el $1$2')
+    .replace(/\b([Ll])a (\**)(decreto)/g, (m, l, b, d) => (l === 'L' ? 'El ' : 'el ') + b + d)
+    .replace(/\b([Ee])l (\**)(ley)\b/g, (m, l, b, d) => (l === 'E' ? 'La ' : 'la ') + b + d);
+}
 function mutaciones(a) {
   const re = /\d+(?:[.,/]\d+)?/g;
   const ms = [...String(a).matchAll(re)];
@@ -110,10 +140,78 @@ function mutaciones(a) {
     const vs = esDia
       ? [+m[0] + 1, +m[0] - 1, +m[0] + 7, +m[0] - 7].filter((v) => v >= 1 && v <= 28).map(String)
       : variantesNum(m[0]);
-    vs.forEach((v) => res.add(a.slice(0, m.index) + v + tras));
+    vs.filter((v) => v !== '0').forEach((v) => res.add(concordar(a.slice(0, m.index) + v + tras)));
   });
   res.delete(a);
   return shuffle([...res]);
+}
+// Parejas que se confunden en el examen: cambiar una por otra da una respuesta falsa muy creíble
+const CONFUSIONES = [
+  ['Congreso', 'Senado', 'Cortes Generales'],
+  ['ley orgánica', 'ley ordinaria', 'decreto-ley', 'decreto legislativo'],
+  ['Rey', 'Presidente del Gobierno', 'Presidente del Congreso', 'Gobierno'],
+  ['Tribunal Constitucional', 'Tribunal Supremo', 'Consejo General del Poder Judicial', 'Consejo de Estado'],
+  ['Defensor del Pueblo', 'Ministerio Fiscal', 'Tribunal de Cuentas'],
+  ['mayoría absoluta', 'mayoría simple', 'mayoría de tres quintos', 'mayoría de dos tercios'],
+  ['judicial', 'administrativa', 'gubernativa', 'parlamentaria'],
+  [
+    'Consejo de Ministros',
+    'Comisión General de Secretarios de Estado y Subsecretarios',
+    'Comisiones Delegadas del Gobierno',
+  ],
+  ['estado de alarma', 'estado de excepción', 'estado de sitio'],
+  ['inviolable', 'inmune', 'irresponsable'],
+  ['días', 'meses', 'años', 'horas'],
+  ['hábiles', 'naturales'],
+  ['nulidad', 'anulabilidad'],
+  ['recurso de alzada', 'recurso potestativo de reposición', 'recurso extraordinario de revisión'],
+  ['funcionario de carrera', 'funcionario interino', 'personal laboral', 'personal eventual'],
+  ['comunidades autónomas', 'entidades locales', 'Administración General del Estado'],
+  ['Unión Europea', 'Consejo de Europa', 'Naciones Unidas'],
+  ['firma electrónica avanzada', 'firma electrónica cualificada', 'firma electrónica simple'],
+  ['sello electrónico', 'firma electrónica', 'sello de tiempo'],
+  ['CAdES', 'XAdES', 'PAdES'],
+  ['RGPD', 'LOPDGDD', 'LSSI'],
+  ['responsable del tratamiento', 'encargado del tratamiento', 'delegado de protección de datos'],
+  ['TCP', 'UDP', 'IP', 'ICMP'],
+  [
+    'capa de red',
+    'capa de transporte',
+    'capa de enlace',
+    'capa de aplicación',
+    'capa de sesión',
+    'capa de presentación',
+  ],
+  ['RAM', 'ROM', 'caché', 'registro'],
+  ['pila', 'cola', 'lista', 'árbol'],
+  ['primera forma normal', 'segunda forma normal', 'tercera forma normal', 'forma normal de Boyce-Codd'],
+  ['DDL', 'DML', 'DCL', 'TCL'],
+  ['herencia', 'polimorfismo', 'encapsulación', 'abstracción'],
+  ['cifrado simétrico', 'cifrado asimétrico', 'función hash'],
+  ['RAID 0', 'RAID 1', 'RAID 5', 'RAID 10'],
+  ['switch', 'router', 'hub', 'bridge'],
+  ['kernel', 'shell', 'BIOS', 'firmware'],
+];
+const escRe = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+// Cambia UNA expresión de la respuesta por otra del mismo grupo de confusión
+function cambiosConfusion(a) {
+  const out = [];
+  CONFUSIONES.forEach((g) =>
+    g.forEach((w) => {
+      const re = new RegExp('(^|[^\\p{L}])(' + escRe(w) + ')(?=$|[^\\p{L}])', 'iu');
+      const m = a.match(re);
+      if (!m) return;
+      g.filter((o) => o.toLowerCase() !== w.toLowerCase()).forEach((o) => {
+        const orig = m[2];
+        const rep =
+          orig[0] === orig[0].toUpperCase()
+            ? o[0].toUpperCase() + o.slice(1)
+            : o[0].toLowerCase() + o.slice(1);
+        out.push(concordar(a.replace(re, (all, pre) => pre + rep)));
+      });
+    }),
+  );
+  return shuffle(out);
 }
 function opcionesTarjeta(c, tema) {
   const base = plain(c.a);
@@ -121,9 +219,16 @@ function opcionesTarjeta(c, tema) {
   const add = (a) => {
     if (dist.length < 3 && plain(a) !== base && !dist.some((d) => plain(d) === plain(a))) dist.push(a);
   };
-  // 1) si hay números (artículos, años, plazos, %), cambio solo el número
-  mutaciones(c.a).forEach(add);
-  // 2) si no, respuestas de tarjetas del mismo tema que se parecen (palabras y longitud)
+  // 1) números cambiados (art. 13.2 → 13.1), 2) conceptos que se confunden (Congreso ↔ Senado),
+  // así las falsas tienen la misma forma que la buena.
+  // (se descartan los «1 meses», «1 días»… que delatan la falsa)
+  const bien = (x) => !/(^|\D)1 (meses|días|años|horas|veces|semanas)\b/.test(plain(x));
+  const mut = mutaciones(c.a).filter(bien),
+    conf = cambiosConfusion(c.a);
+  // se mezclan los tipos para que no se note un patrón
+  [mut[0], conf[0], mut[1], conf[1], mut[2], conf[2]].filter(Boolean).forEach(add);
+  mut.concat(conf).forEach(add);
+  // 3) solo si no hay nada mejor: respuestas de tarjetas del tema que se parecen
   if (dist.length < 3) {
     const mio = new Set(toks(c.q + ' ' + c.a).filter((w) => w.length > 3 && !STOP.has(w)));
     const len = base.length;
