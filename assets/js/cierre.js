@@ -11,8 +11,9 @@ const lunesDe = (ref) => {
   d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
   return dkey(d);
 };
-const cerrado = (tid) => (S.estados || {})[tid] === 'estudiado';
 const cierreRes = (tid) => S.res.filter((r) => r.testId === 'cierre-' + tid);
+// Cerrado = examen de cierre aprobado (marcarlo a mano como «Estudiado» no basta)
+const cerrado = (tid) => cierreRes(tid).some((r) => nota(r) >= CIERRE_NOTA && r.total >= CIERRE_MIN);
 const errTema = (tid) => errList().filter((e) => e.tema === tid);
 const puedeCierre = (tid) => bank(tid).length >= CIERRE_MIN;
 
