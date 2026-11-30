@@ -59,6 +59,7 @@
     "id": "I-5",
     "bloque": "I",
     "codigo": "I.5",
+    "dificil": true,
     "orden": 5,
     "titulo": "Políticas de igualdad, violencia de género, LGTBI, discapacidad y dependencia",
     "semana": "2026-12-14",
