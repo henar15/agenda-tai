@@ -4,210 +4,210 @@
     {
       "id": "ii2-01",
       "tipico": true,
-      "q": "Una pantalla táctil es un periférico de…",
+      "q": "Según su función, una pantalla táctil es un periférico de…",
       "opts": [
-        "Almacenamiento",
-        "Salida",
         "Entrada",
-        "Entrada/salida"
+        "Salida",
+        "Entrada/salida",
+        "Almacenamiento"
       ],
-      "c": 3,
-      "exp": "Recibe pulsaciones y muestra información."
+      "c": 2,
+      "exp": "Recoge pulsaciones (entrada) y muestra información (salida). El pendrive sería de almacenamiento."
     },
     {
       "id": "ii2-02",
       "tipico": true,
-      "q": "¿Qué puerto NO admite conexión en caliente según el tema?",
+      "q": "¿Cuál de estos puertos NO admite conexión en caliente?",
       "opts": [
-        "FireWire",
+        "FireWire (IEEE 1394)",
         "SATA",
         "PS/2",
-        "USB"
+        "SAS"
       ],
       "c": 2,
-      "exp": "El PS/2 debe conectarse con el equipo apagado."
+      "exp": "El PS/2 debe conectarse con el equipo apagado; FireWire, SATA y SAS sí admiten conexión en caliente."
     },
     {
       "id": "ii2-03",
       "tipico": true,
-      "q": "¿Cuántos dispositivos se pueden encadenar como máximo con hubs USB?",
+      "q": "¿Cuántos dispositivos se pueden conectar como máximo a un bus USB mediante hubs?",
       "opts": [
-        "16",
-        "32",
+        "63",
         "127",
+        "128",
         "255"
       ],
-      "c": 2,
+      "c": 1,
       "exp": "Hasta 127 dispositivos."
     },
     {
       "id": "ii2-04",
       "tipico": true,
-      "q": "La potencia máxima de USB Power Delivery es…",
+      "q": "Según el tema, la potencia máxima de USB Power Delivery es…",
       "opts": [
-        "7,5 W",
-        "60 W",
-        "100 W",
-        "240 W"
+        "100 W (20 V y 5 A)",
+        "60 W (20 V y 3 A)",
+        "7,5 W (5 V y 1,5 A)",
+        "45 W (15 V y 3 A)"
       ],
-      "c": 2,
-      "exp": "Máximo 100 W (20 V y 5 A); mínimo 7,5 W."
+      "c": 0,
+      "exp": "Máximo 100 W (20 V y 5 A); 7,5 W (5 V y 1,5 A) es el mínimo."
     },
     {
       "id": "ii2-05",
       "tipico": true,
-      "q": "USB4 se basa en la tecnología…",
+      "q": "USB4, publicado por el USB-IF en 2019, se basa en la tecnología…",
       "opts": [
-        "Thunderbolt 3",
-        "SATA Express",
-        "FireWire 800",
-        "Lightning"
+        "Thunderbolt 4",
+        "PCI Express 4.0",
+        "DisplayPort 2.0",
+        "Thunderbolt 3"
       ],
-      "c": 0,
-      "exp": "USB4 se basa en Thunderbolt 3 y alcanza 40 Gbit/s."
+      "c": 3,
+      "exp": "USB4 se basa en Thunderbolt 3 y alcanza 40 Gbit/s; Thunderbolt 4 es posterior."
     },
     {
       "id": "ii2-06",
       "tipico": true,
       "q": "En la E/S controlada por programa, la CPU…",
       "opts": [
-        "Usa un procesador de E/S",
-        "Recibe una interrupción al terminar",
-        "Delega en un controlador DMA",
-        "Espera en un bucle de espera activa"
+        "Sigue con otras tareas hasta recibir una interrupción",
+        "Comprueba el estado del periférico en espera activa",
+        "Delega la transferencia en un controlador de DMA",
+        "Cede el control a un procesador de E/S"
       ],
-      "c": 3,
-      "exp": "La CPU comprueba continuamente el estado del periférico."
+      "c": 1,
+      "exp": "Bucle de espera activa. Seguir con otras tareas es la E/S por interrupciones; delegar es DMA o procesador de E/S."
     },
     {
       "id": "ii2-07",
       "tipico": true,
       "q": "Con DMA, la CPU interviene…",
       "opts": [
-        "Nunca",
         "En cada palabra transferida",
-        "Solo si hay error",
-        "Solo al comienzo y al final de la transferencia"
+        "Solo al final, mediante una interrupción por palabra",
+        "Solo al principio y al final de la transferencia",
+        "Durante toda la transferencia, en espera activa"
       ],
-      "c": 3,
-      "exp": "El controlador de DMA hace la transferencia."
+      "c": 2,
+      "exp": "El controlador de DMA hace la transferencia; la CPU solo la programa y atiende el final."
     },
     {
       "id": "ii2-08",
       "tipico": false,
-      "q": "En el controlador de DMA, el registro que se autodecrementa es el…",
+      "q": "En el controlador de DMA, ¿qué registro se autodecrementa cada vez que se transmite una palabra?",
       "opts": [
         "Registro de dirección",
         "Registro contador",
         "Registro de datos",
-        "Contador de programa"
+        "Registro de estado"
       ],
       "c": 1,
-      "exp": "El registro contador lleva las palabras que faltan; el de dirección se autoincrementa."
+      "exp": "El registro contador lleva las palabras que faltan y se autodecrementa; el de dirección se autoincrementa."
     },
     {
       "id": "ii2-09",
       "tipico": true,
-      "q": "El conjunto de pistas alineadas verticalmente en todos los platos es el…",
+      "q": "El conjunto de pistas alineadas verticalmente en todos los platos de un disco es el…",
       "opts": [
-        "Cilindro",
+        "Sector",
         "Clúster",
-        "MBR",
-        "Sector"
+        "Pista",
+        "Cilindro"
       ],
-      "c": 0,
-      "exp": "Un cilindro agrupa las pistas alineadas."
+      "c": 3,
+      "exp": "Pista: anillo de una cara; sector: trozo de pista; clúster: unidad mínima que asigna el SO."
     },
     {
       "id": "ii2-10",
       "tipico": true,
       "q": "El tiempo de acceso de un disco duro es la suma de…",
       "opts": [
-        "Latencia + MTBF",
-        "Tiempo de lectura + escritura",
         "Tiempo de búsqueda + tiempo de espera",
-        "Tiempo de búsqueda + transferencia"
+        "Tiempo de búsqueda + tiempo de transferencia",
+        "Tiempo de espera + tiempo de transferencia",
+        "Tiempo de búsqueda + tiempo de giro completo"
       ],
-      "c": 2,
-      "exp": "Búsqueda (llegar a la pista) + espera (latencia rotacional)."
+      "c": 0,
+      "exp": "Búsqueda (llegar a la pista) + espera o latencia rotacional (que llegue el sector)."
     },
     {
       "id": "ii2-11",
       "tipico": true,
-      "q": "SATA 3 alcanza una velocidad efectiva de…",
+      "q": "SATA 3 alcanza una velocidad de…",
       "opts": [
-        "150 MB/s",
-        "300 MB/s",
-        "600 MB/s",
-        "750 MB/s"
+        "6 Gb/s, es decir, 600 MB/s",
+        "3 Gb/s, es decir, 300 MB/s",
+        "6 Gb/s, es decir, 750 MB/s",
+        "1,5 Gb/s, es decir, 150 MB/s"
       ],
-      "c": 2,
-      "exp": "6 Gb/s → 600 MB/s por la codificación 8b/10b."
+      "c": 0,
+      "exp": "6 Gb/s → 600 MB/s por la codificación 8b/10b. 3 Gb/s es SATA 2 y 1,5 Gb/s, SATA 1."
     },
     {
       "id": "ii2-12",
       "tipico": true,
-      "q": "¿Qué protocolo se diseñó específicamente para unidades SSD?",
+      "q": "¿Qué protocolo se diseñó específicamente para SSD y supera el millón de IOPS?",
       "opts": [
-        "NVMe",
         "AHCI",
-        "IDE",
+        "SAS",
+        "NVMe",
         "ATAPI"
       ],
-      "c": 0,
-      "exp": "NVMe supera el millón de IOPS; AHCI se queda en unas 100.000."
+      "c": 2,
+      "exp": "AHCI es el protocolo veterano de SATA (unas 100.000 IOPS)."
     },
     {
       "id": "ii2-13",
       "tipico": false,
-      "q": "¿Qué tipo de celda NAND es la más rápida y duradera?",
+      "q": "¿Qué tipo de celda NAND es la más rápida y duradera, pero también la más cara?",
       "opts": [
-        "TLC",
-        "QLC",
         "SLC",
-        "MLC"
+        "MLC",
+        "TLC",
+        "QLC"
       ],
-      "c": 2,
-      "exp": "SLC: 1 bit por celda; también la más cara."
+      "c": 0,
+      "exp": "SLC: 1 bit por celda. QLC (4 bits) es la más barata y lenta."
     },
     {
       "id": "ii2-14",
       "tipico": true,
-      "q": "FAT32 no puede almacenar archivos de más de…",
+      "q": "Según el tema, los límites de FAT32 son…",
       "opts": [
-        "2 GB",
-        "4 GB",
-        "8 GB",
-        "16 GB"
+        "2 GB por archivo y 2 TB por partición",
+        "4 GB por archivo y 2 TB por partición",
+        "8 GB por archivo y 4 TB por partición",
+        "4 GB por archivo y 8 TB por partición"
       ],
-      "c": 1,
-      "exp": "Límite de 4 GB por archivo y 8 TB por partición."
+      "c": 3,
+      "exp": "Límite de 4 GB por archivo y 8 TB por partición; 2 GB es el límite de FAT16."
     },
     {
       "id": "ii2-15",
       "tipico": false,
-      "q": "¿Qué sistema de archivos se recomienda para un USB con archivos de más de 4 GB compatible con Windows y Mac?",
+      "q": "¿Qué sistema de archivos se recomienda para un USB con archivos de más de 4 GB que se use en Windows y Mac con lectura y escritura?",
       "opts": [
-        "FAT32",
-        "FAT16",
         "NTFS",
-        "exFAT"
+        "exFAT",
+        "FAT32",
+        "ext4"
       ],
-      "c": 3,
-      "exp": "exFAT: sin los límites de FAT32 y multiplataforma."
+      "c": 1,
+      "exp": "exFAT no tiene los límites de FAT32 y es multiplataforma; Mac solo lee NTFS."
     },
     {
       "id": "ii2-16",
       "tipico": true,
-      "q": "¿Qué tipo de almacenamiento es un servidor de archivos en la LAN que usa NFS o SMB?",
+      "q": "Un servidor de archivos en la LAN al que se accede por NFS o SMB es un…",
       "opts": [
         "DAS",
         "SAN",
-        "JBOD",
-        "NAS"
+        "NAS",
+        "JBOD"
       ],
-      "c": 3,
-      "exp": "NAS: Network-Attached Storage."
+      "c": 2,
+      "exp": "NAS: Network-Attached Storage. La SAN da acceso a bloques (FC, iSCSI) como si fuera local."
     },
     {
       "id": "ii2-17",
@@ -215,7 +215,7 @@
       "q": "¿Qué nivel RAID mejora el rendimiento pero no ofrece redundancia?",
       "opts": [
         "RAID 1",
-        "RAID 6",
+        "RAID 4",
         "RAID 5",
         "RAID 0"
       ],
@@ -230,10 +230,10 @@
         "3 TB",
         "2,5 TB",
         "2 TB",
-        "500 GB"
+        "1,5 TB"
       ],
       "c": 1,
-      "exp": "(N − 1) × S = 5 × 0,5 TB = 2,5 TB."
+      "exp": "(N − 1) × S = 5 × 0,5 TB = 2,5 TB. 3 TB sería RAID 0, 2 TB RAID 6 y 1,5 TB RAID 10."
     },
     {
       "id": "ii2-19",
@@ -246,85 +246,215 @@
         "5"
       ],
       "c": 2,
-      "exp": "Dos para datos y dos para la doble paridad."
+      "exp": "Doble paridad distribuida: mínimo 4 discos, aguanta 2 fallos."
     },
     {
       "id": "ii2-20",
       "tipico": false,
       "q": "¿Qué nivel RAID es una «división de espejos» y es más robusto que RAID 0+1?",
       "opts": [
+        "RAID 0+1",
         "RAID 1+0",
         "RAID 50",
-        "RAID 3",
-        "RAID 4"
+        "RAID 51"
       ],
-      "c": 0,
-      "exp": "RAID 1+0 (RAID 10): primero espejos y luego striping."
+      "c": 1,
+      "exp": "RAID 1+0 (RAID 10): primero espejos y luego striping. RAID 0+1 es un «espejo de divisiones»."
     },
     {
       "id": "ii2-21",
       "tipico": true,
-      "q": "La impresora láser funde el tóner sobre el papel mediante…",
+      "q": "En la impresora láser, ¿qué elemento funde el tóner sobre el papel con calor y presión?",
       "opts": [
-        "El fusor",
+        "El tambor fotoconductor",
+        "El rodillo de transferencia",
         "El cabezal piezoeléctrico",
-        "El tambor de margarita",
-        "La cinta entintada"
+        "El fusor"
       ],
-      "c": 0,
-      "exp": "El fusor aplica calor y presión."
+      "c": 3,
+      "exp": "El láser carga el tambor, que atrae el tóner; el fusor lo funde."
     },
     {
       "id": "ii2-22",
       "tipico": true,
       "q": "¿Qué modelo de color es sustractivo y se usa en impresión?",
       "opts": [
+        "RGB",
         "CMYK",
         "HSV",
-        "RGB",
         "HSB"
       ],
-      "c": 0,
-      "exp": "CMYK: cian, magenta, amarillo y Key (negro)."
+      "c": 1,
+      "exp": "CMYK: síntesis sustractiva de pigmentos. RGB es aditivo (luz); HSV/HSB definen matiz, saturación y valor."
     },
     {
       "id": "ii2-23",
       "tipico": true,
       "q": "Una pantalla capacitiva, a diferencia de una resistiva…",
       "opts": [
-        "Funciona con guantes",
-        "Pierde un 25 % de brillo",
-        "Se activa por presión",
-        "Es multitouch"
+        "Es multitouch y no pierde brillo, pero no sirve con guantes",
+        "Se activa por presión y sirve con guantes y punteros",
+        "Pierde en torno a un 25 % de brillo y no es multitouch",
+        "Es multitouch y sirve también con guantes normales"
       ],
-      "c": 3,
-      "exp": "La capacitiva es multitouch y no pierde brillo, pero no sirve con guantes."
+      "c": 0,
+      "exp": "La resistiva funciona por presión, pierde ~25 % de brillo y no es multitouch."
     },
     {
       "id": "ii2-24",
       "tipico": false,
-      "q": "En un programa CNC, el código G describe…",
+      "q": "En un programa CNC (ISO 6983), el código G describe…",
       "opts": [
-        "La herramienta elegida",
         "Los movimientos de la máquina",
-        "Las funciones misceláneas",
-        "La velocidad del husillo"
+        "Las funciones misceláneas del husillo",
+        "El cambio de herramienta",
+        "La activación del refrigerante"
       ],
-      "c": 1,
-      "exp": "G = movimientos; M = misceláneas."
+      "c": 0,
+      "exp": "G = movimientos; M = funciones misceláneas (husillo, herramienta, refrigerante)."
     },
     {
       "id": "ii2-25",
       "tipico": false,
-      "q": "¿Qué interfaz de vídeo transmite una señal analógica?",
+      "q": "¿Qué interfaz de vídeo transmite una señal analógica con un conector de 15 pines?",
       "opts": [
-        "VGA",
-        "DisplayPort",
         "HDMI",
-        "DVI"
+        "DisplayPort",
+        "VGA",
+        "Thunderbolt 3"
+      ],
+      "c": 2,
+      "exp": "VGA es analógica; HDMI y DisplayPort son digitales."
+    },
+    {
+      "id": "ii2-26",
+      "tipico": true,
+      "q": "El cable de datos SATA tiene…",
+      "opts": [
+        "40 hilos y conexión maestro/esclavo",
+        "7 hilos y conexión maestro/esclavo",
+        "80 hilos y un único dispositivo por cable",
+        "7 hilos y un único dispositivo por cable"
+      ],
+      "c": 3,
+      "exp": "SATA es punto a punto con 7 hilos; 40 u 80 hilos y maestro/esclavo son de ATA/IDE."
+    },
+    {
+      "id": "ii2-27",
+      "tipico": true,
+      "q": "SAS (Serial Attached SCSI) permite conectar hasta…",
+      "opts": [
+        "32 dispositivos",
+        "127 dispositivos",
+        "16.384 dispositivos",
+        "65.535 dispositivos"
+      ],
+      "c": 2,
+      "exp": "SCSI-3 llega a 32 y USB a 127; SAS hasta 16.384."
+    },
+    {
+      "id": "ii2-28",
+      "tipico": true,
+      "q": "En un SSD…",
+      "opts": [
+        "Se lee y escribe por bloques y se borra por páginas",
+        "Se lee y escribe por páginas y se borra por bloques",
+        "Se lee, escribe y borra siempre por páginas",
+        "Se lee por páginas y se escribe y borra por bloques"
+      ],
+      "c": 1,
+      "exp": "Lectura y escritura por páginas; borrado por bloques."
+    },
+    {
+      "id": "ii2-29",
+      "tipico": true,
+      "q": "Con ATA/IDE (PATA), el número máximo de dispositivos es…",
+      "opts": [
+        "2",
+        "4",
+        "8",
+        "32"
+      ],
+      "c": 1,
+      "exp": "2 canales × (maestro + esclavo) = 4 dispositivos."
+    },
+    {
+      "id": "ii2-30",
+      "tipico": true,
+      "q": "RAID 5 necesita como mínimo… y soporta el fallo de…",
+      "opts": [
+        "3 discos; 1 disco",
+        "3 discos; 2 discos",
+        "4 discos; 1 disco",
+        "4 discos; 2 discos"
       ],
       "c": 0,
-      "exp": "VGA convierte la señal digital en analógica."
+      "exp": "RAID 5: mínimo 3 discos y 1 fallo. 4 discos y 2 fallos es RAID 6."
+    },
+    {
+      "id": "ii2-31",
+      "tipico": true,
+      "q": "¿Cuál de estos protocolos NO es propio de una SAN?",
+      "opts": [
+        "Fibre Channel",
+        "FCoE",
+        "iSCSI",
+        "SMB/CIFS"
+      ],
+      "c": 3,
+      "exp": "SMB/CIFS es de NAS; la SAN usa FC, FCoE, iSCSI y NVMeoF."
+    },
+    {
+      "id": "ii2-32",
+      "tipico": true,
+      "q": "El estándar de interfaz de escáneres orientado a entornos empresariales es…",
+      "opts": [
+        "TWAIN",
+        "WIA",
+        "ISIS",
+        "SANE"
+      ],
+      "c": 2,
+      "exp": "TWAIN es de uso general y WIA es el de Windows."
+    },
+    {
+      "id": "ii2-33",
+      "tipico": true,
+      "q": "Con una profundidad de color de 8 bits por píxel se pueden representar…",
+      "opts": [
+        "256 colores",
+        "16 colores",
+        "65.536 colores",
+        "16,7 millones de colores"
+      ],
+      "c": 0,
+      "exp": "2⁸ = 256. 16 bits = 65.536; 24 bits = 16,7 millones."
+    },
+    {
+      "id": "ii2-34",
+      "tipico": true,
+      "q": "En 1080i, la «i» indica que…",
+      "opts": [
+        "Se muestra la imagen completa cada vez",
+        "Se alternan las líneas impares y pares",
+        "La imagen se interpola desde 720 líneas",
+        "La señal sale de la gráfica integrada"
+      ],
+      "c": 1,
+      "exp": "i = entrelazado; p = progresivo (imagen completa)."
+    },
+    {
+      "id": "ii2-35",
+      "tipico": true,
+      "q": "CIFS es…",
+      "opts": [
+        "La versión 1.0 de SMB",
+        "La versión 2.0 de SMB",
+        "La versión 3.0 de NFS",
+        "Una variante de iSCSI"
+      ],
+      "c": 0,
+      "exp": "CIFS = SMB 1.0, protocolo cliente-servidor de Windows."
     }
   ]
 }

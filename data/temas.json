@@ -143,6 +143,7 @@
     "id": "II-2",
     "bloque": "II",
     "codigo": "II.2",
+    "dificil": true,
     "orden": 2,
     "titulo": "Periféricos: conectividad, impresión, almacenamiento, visualización y videoconferencia",
     "semana": "2027-01-25",
