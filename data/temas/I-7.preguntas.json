@@ -6,26 +6,26 @@
       "tipico": true,
       "q": "La Ley Orgánica de Protección de Datos Personales y garantía de los derechos digitales es la…",
       "opts": [
-        "LO 15/1999, de 13 de diciembre",
+        "LO 3/2018, de 7 de diciembre",
+        "LO 15/2018, de 5 de diciembre",
         "LO 3/2018, de 5 de diciembre",
-        "Ley 25/2007, de 18 de octubre",
-        "LO 2/2018, de 5 de diciembre"
+        "LO 3/2018, de 13 de diciembre"
       ],
-      "c": 1,
-      "exp": "LO 3/2018, de 5 de diciembre (LOPDGDD). La LO 15/1999 es la anterior."
+      "c": 2,
+      "exp": "LO 3/2018, de 5 de diciembre (LOPDGDD); entró en vigor el 7 de diciembre de 2018. La LO 15/1999, de 13 de diciembre, es la anterior."
     },
     {
       "id": "i7-02",
       "tipico": true,
       "q": "El Reglamento General de Protección de Datos es aplicable desde el…",
       "opts": [
-        "24 de mayo de 2016",
-        "4 de mayo de 2016",
+        "24 de mayo de 2018",
         "25 de mayo de 2018",
-        "7 de diciembre de 2018"
+        "25 de mayo de 2016",
+        "27 de abril de 2018"
       ],
-      "c": 2,
-      "exp": "Entró en vigor el 24/05/2016 pero se aplica desde el 25 de mayo de 2018."
+      "c": 1,
+      "exp": "Se aprobó el 27/04/2016, entró en vigor el 24/05/2016 y se aplica desde el 25 de mayo de 2018 (art. 99)."
     },
     {
       "id": "i7-03",
@@ -33,25 +33,25 @@
       "q": "Según la LO 3/2018, un menor puede consentir el tratamiento de sus datos cuando sea mayor de…",
       "opts": [
         "13 años",
-        "14 años",
+        "15 años",
         "16 años",
-        "18 años"
+        "14 años"
       ],
-      "c": 1,
-      "exp": "Art. 7 LOPDGDD: mayor de 14 años. El RGPD fija 16 con mínimo de 13."
+      "c": 3,
+      "exp": "Art. 7 LOPDGDD: mayor de 14 años. El RGPD fija 16 como regla general y 13 como mínimo."
     },
     {
       "id": "i7-04",
       "tipico": false,
       "q": "Según el RGPD, los Estados pueden rebajar la edad de consentimiento del menor, pero no por debajo de…",
       "opts": [
-        "12 años",
         "13 años",
+        "12 años",
         "14 años",
-        "15 años"
+        "16 años"
       ],
-      "c": 1,
-      "exp": "Regla general 16 años; mínimo que pueden fijar los Estados: 13."
+      "c": 0,
+      "exp": "Regla general 16 años; los Estados pueden bajarla, pero nunca por debajo de 13. España la fija en 14."
     },
     {
       "id": "i7-05",
@@ -59,51 +59,51 @@
       "q": "¿Cuál NO es un principio del art. 5 del RGPD?",
       "opts": [
         "Minimización de datos",
-        "Exactitud",
-        "Limitación del plazo de conservación",
-        "Gratuidad del tratamiento"
+        "Integridad y confidencialidad",
+        "Seudonimización de los datos",
+        "Limitación de la finalidad"
       ],
-      "c": 3,
-      "exp": "La gratuidad se refiere al ejercicio de derechos, no es un principio del art. 5."
+      "c": 2,
+      "exp": "La seudonimización es una medida (art. 25, protección desde el diseño), no un principio del art. 5. Los otros tres sí lo son."
     },
     {
       "id": "i7-06",
       "tipico": true,
       "q": "El principio por el que el responsable debe cumplir y además poder demostrarlo es el de…",
       "opts": [
+        "Protección de datos por defecto",
         "Responsabilidad proactiva",
-        "Limitación de la finalidad",
-        "Lealtad",
-        "Transparencia"
+        "Enfoque basado en el riesgo",
+        "Integridad y confidencialidad"
       ],
-      "c": 0,
-      "exp": "Responsabilidad proactiva (accountability)."
+      "c": 1,
+      "exp": "Responsabilidad proactiva (accountability): cumplir y poder demostrarlo. La protección por defecto es el art. 25 y el enfoque de riesgo adapta las medidas."
     },
     {
       "id": "i7-07",
       "tipico": false,
       "q": "¿Cuál NO es una base de licitud del art. 6 RGPD?",
       "opts": [
-        "Interés legítimo",
-        "Protección de intereses vitales",
-        "Ejecución de un contrato",
-        "Interés comercial del encargado"
+        "Cumplimiento de una obligación legal del responsable",
+        "Protección de intereses vitales del interesado",
+        "Ejecución de un contrato del que el interesado es parte",
+        "Interés legítimo de una autoridad pública en sus funciones"
       ],
       "c": 3,
-      "exp": "Las bases son consentimiento, contrato, obligación legal, intereses vitales, interés público e interés legítimo."
+      "exp": "El interés legítimo (art. 6.1.f) no se aplica a las autoridades públicas en el ejercicio de sus funciones. Las otras tres sí son bases de licitud."
     },
     {
       "id": "i7-08",
       "tipico": true,
       "q": "El plazo general para responder a una solicitud de ejercicio de derechos es de…",
       "opts": [
-        "10 días",
-        "15 días hábiles",
-        "1 mes, prorrogable 2 meses más",
-        "3 meses, prorrogable 1 mes más"
+        "1 mes, prorrogable otros 2 meses",
+        "1 mes, prorrogable otro mes",
+        "2 meses, prorrogable otro mes",
+        "1 mes, prorrogable otros 3 meses"
       ],
-      "c": 2,
-      "exp": "1 mes desde la recepción, prorrogable otros 2 meses si es complejo."
+      "c": 0,
+      "exp": "1 mes desde la recepción, prorrogable otros 2 meses si es complejo, avisando dentro del primer mes."
     },
     {
       "id": "i7-09",
@@ -113,23 +113,23 @@
         "24 horas",
         "48 horas",
         "72 horas",
-        "7 días naturales"
+        "96 horas"
       ],
       "c": 2,
-      "exp": "Sin dilación indebida y, a ser posible, en 72 horas."
+      "exp": "Sin dilación indebida y, a ser posible, en 72 horas desde que se tiene constancia."
     },
     {
       "id": "i7-10",
       "tipico": true,
       "q": "El derecho a recibir los datos en formato estructurado, de uso común y lectura mecánica es el derecho de…",
       "opts": [
-        "Portabilidad",
         "Acceso",
+        "Portabilidad",
         "Limitación",
-        "Rectificación"
+        "Oposición"
       ],
-      "c": 0,
-      "exp": "Portabilidad, art. 20 RGPD."
+      "c": 1,
+      "exp": "Portabilidad, art. 20 RGPD. El de acceso (art. 15) da copia de los datos, pero no exige formato estructurado para pasarlos a otro responsable."
     },
     {
       "id": "i7-11",
@@ -138,10 +138,10 @@
       "opts": [
         "1 mes",
         "3 meses",
-        "6 meses",
-        "1 año"
+        "12 meses",
+        "6 meses"
       ],
-      "c": 2,
+      "c": 3,
       "exp": "Más de una vez en 6 meses sin causa legítima."
     },
     {
@@ -149,26 +149,26 @@
       "tipico": true,
       "q": "Las multas máximas del RGPD pueden llegar a…",
       "opts": [
-        "600.000 € o el 2 % del volumen de negocio",
-        "10 millones de € o el 1 %",
         "20 millones de € o el 4 % del volumen de negocio",
-        "50 millones de € o el 10 %"
+        "10 millones de € o el 2 % del volumen de negocio",
+        "20 millones de € o el 2 % del volumen de negocio",
+        "10 millones de € o el 4 % del volumen de negocio"
       ],
-      "c": 2,
-      "exp": "Hasta 20 millones de euros o el 4 % del volumen de negocio."
+      "c": 0,
+      "exp": "Máximo: 20 millones o el 4 % del volumen de negocio anual global. El tramo de 10 millones o el 2 % es el de las infracciones menos graves."
     },
     {
       "id": "i7-13",
       "tipico": true,
       "q": "La Agencia Española de Protección de Datos se relaciona con el Gobierno a través del Ministerio de…",
       "opts": [
-        "Hacienda",
         "Interior",
-        "Transformación Digital",
-        "Justicia"
+        "Presidencia",
+        "Justicia",
+        "Transformación Digital"
       ],
-      "c": 3,
-      "exp": "Se relaciona con el Gobierno a través del Ministerio de Justicia."
+      "c": 2,
+      "exp": "La AEPD se relaciona con el Gobierno a través del Ministerio de Justicia."
     },
     {
       "id": "i7-14",
@@ -176,77 +176,77 @@
       "q": "Están exentas de llevar el registro de actividades de tratamiento, salvo excepciones, las organizaciones con menos de…",
       "opts": [
         "50 empleados",
-        "100 empleados",
         "250 empleados",
+        "100 empleados",
         "500 empleados"
       ],
-      "c": 2,
-      "exp": "Menos de 250 empleados, salvo riesgo, tratamiento no ocasional o datos especiales o penales."
+      "c": 1,
+      "exp": "Menos de 250 empleados, salvo riesgo, tratamiento no ocasional o datos especiales o penales. (500 es el máximo de tratamientos de Gestiona RGPD.)"
     },
     {
       "id": "i7-15",
       "tipico": true,
       "q": "El artículo de la Carta de Derechos Fundamentales de la UE dedicado a la protección de datos es el…",
       "opts": [
-        "Art. 8",
         "Art. 7",
         "Art. 16",
-        "Art. 18"
+        "Art. 18",
+        "Art. 8"
       ],
-      "c": 0,
-      "exp": "Art. 8. El art. 7 trata la vida privada y familiar."
+      "c": 3,
+      "exp": "Art. 8 de la Carta. El art. 7 es la vida privada y familiar, el art. 16 TFUE trata la protección de datos y el 18.4 es el de la CE."
     },
     {
       "id": "i7-16",
       "tipico": false,
       "q": "El Convenio 108 del Consejo de Europa sobre tratamiento automatizado de datos es del año…",
       "opts": [
-        "1950",
         "1981",
+        "1950",
         "1995",
-        "2001"
+        "2000"
       ],
-      "c": 1,
-      "exp": "Convenio 108, de 1981. 1950 es el CEDH y 2001 la creación del SEPD."
+      "c": 0,
+      "exp": "Convenio 108, de 1981. 1950 es el CEDH, 1995 la Directiva 95/46/CE y 2000 la Carta de Niza."
     },
     {
       "id": "i7-17",
       "tipico": false,
       "q": "En el Comité Europeo de Protección de Datos, la Comisión Europea…",
       "opts": [
-        "Participa sin derecho a voto",
+        "Participa con voz y voto",
         "Ostenta la presidencia",
-        "Lleva la secretaría",
-        "No puede asistir"
+        "Participa sin derecho a voto",
+        "Ejerce la secretaría"
       ],
-      "c": 0,
-      "exp": "La Comisión participa sin voto; la secretaría la lleva el SEPD."
+      "c": 2,
+      "exp": "La Comisión participa sin voto; la secretaría la lleva el SEPD. Lo forman el director de cada autoridad nacional y el SEPD."
     },
     {
       "id": "i7-18",
       "tipico": true,
       "q": "Los derechos digitales se regulan en la LO 3/2018 en su…",
       "opts": [
-        "Título III",
-        "Título VII",
+        "Título VIII",
+        "Título X",
         "Título IX",
-        "Título X"
+        "Título VI"
       ],
-      "c": 3,
-      "exp": "Título X: garantía de los derechos digitales."
+      "c": 1,
+      "exp": "Título X: garantía de los derechos digitales (el último de la ley)."
     },
     {
       "id": "i7-19",
       "tipico": true,
       "q": "¿En cuál de estos lugares de trabajo NUNCA se admite la videovigilancia?",
       "opts": [
-        "Pasillos",
-        "Vestuarios",
-        "Recepción",
-        "Aparcamiento"
+        "Accesos al centro",
+        "Zonas de trabajo",
+        "Aparcamiento",
+        "Vestuarios"
       ],
-      "c": 1,
-      "exp": "Nunca en lugares de descanso o esparcimiento: vestuarios, aseos, comedores…"
+      "c": 3,
+      "exp": "Nunca en lugares de descanso o esparcimiento: vestuarios, aseos, comedores y análogos."
     },
     {
       "id": "i7-20",
@@ -255,23 +255,23 @@
       "opts": [
         "Asesora Brecha",
         "Comunica-Brecha RGPD",
-        "Facilita RGPD",
+        "Evalúa-Riesgo RGPD",
         "Gestiona RGPD"
       ],
       "c": 0,
-      "exp": "Asesora Brecha (art. 33). Comunica-Brecha es para informar a los afectados (art. 34)."
+      "exp": "Asesora Brecha (art. 33). Comunica-Brecha es para decidir si informar a los afectados (art. 34); Evalúa-Riesgo analiza el riesgo y la necesidad de EIPD."
     },
     {
       "id": "i7-21",
       "tipico": false,
       "q": "Según la Ley 25/2007, si el juez no fija otro plazo, los operadores deben ceder los datos en…",
       "opts": [
-        "72 horas",
+        "7 días hábiles",
+        "10 días naturales",
         "7 días naturales",
-        "10 días hábiles",
-        "1 mes"
+        "72 horas"
       ],
-      "c": 1,
+      "c": 2,
       "exp": "7 días naturales desde las 8:00 del día siguiente a recibir la orden."
     },
     {
@@ -279,12 +279,12 @@
       "tipico": true,
       "q": "¿Cuál de estos rasgos NO debe tener el consentimiento según el art. 4.11 RGPD?",
       "opts": [
-        "Libre",
         "Específico",
-        "Inequívoco",
-        "Tácito"
+        "Tácito",
+        "Informado",
+        "Inequívoco"
       ],
-      "c": 3,
+      "c": 1,
       "exp": "Debe ser libre, específico, informado e inequívoco, por declaración o clara acción afirmativa: nunca tácito."
     },
     {
@@ -292,13 +292,117 @@
       "tipico": false,
       "q": "Para tratar datos de ideología, religión u orientación sexual cuya finalidad principal sea identificarlos, el solo consentimiento del afectado…",
       "opts": [
-        "Basta siempre",
-        "Basta si es por escrito",
-        "No basta",
-        "Basta si es mayor de 18 años"
+        "No basta por sí solo",
+        "Basta si es explícito",
+        "Basta si consta por escrito",
+        "Basta si es mayor de 14 años"
+      ],
+      "c": 0,
+      "exp": "Art. 9 LOPDGDD: el solo consentimiento no basta cuando la finalidad principal es identificar esas categorías, para evitar discriminaciones."
+    },
+    {
+      "id": "i7-24",
+      "tipico": true,
+      "q": "La Constitución establece que «la ley limitará el uso de la informática» para garantizar el honor y la intimidad en su…",
+      "opts": [
+        "Art. 18.1",
+        "Art. 20.4",
+        "Art. 105 b)",
+        "Art. 18.4"
+      ],
+      "c": 3,
+      "exp": "Art. 18.4 CE. El 18.1 garantiza honor e intimidad en general, el 20.4 fija límites a la libertad de expresión y el 105 b) el acceso a archivos y registros."
+    },
+    {
+      "id": "i7-25",
+      "tipico": false,
+      "q": "El tratamiento de datos por las autoridades competentes con fines de prevención e investigación penal se regula en la…",
+      "opts": [
+        "Directiva (UE) 2016/680",
+        "Directiva 95/46/CE",
+        "Reglamento (UE) 2016/679",
+        "Directiva (UE) 2019/1024"
+      ],
+      "c": 0,
+      "exp": "Directiva (UE) 2016/680, de 27 de abril de 2016. La 95/46/CE fue derogada por el RGPD (2016/679) y la 2019/1024 trata los datos abiertos."
+    },
+    {
+      "id": "i7-26",
+      "tipico": false,
+      "q": "Las funciones de las autoridades de control se enumeran en el RGPD en el…",
+      "opts": [
+        "Art. 58",
+        "Art. 57",
+        "Art. 51",
+        "Art. 83"
+      ],
+      "c": 1,
+      "exp": "Funciones: art. 57. Poderes de investigación, corrección y autorización: art. 58. El 83 regula las multas."
+    },
+    {
+      "id": "i7-27",
+      "tipico": true,
+      "q": "Según el art. 28 RGPD, el encargado del tratamiento puede recurrir a otro encargado…",
+      "opts": [
+        "Con autorización previa verbal del responsable",
+        "Dando cuenta por escrito al responsable después",
+        "Con autorización previa por escrito del responsable",
+        "Con autorización previa por escrito de la AEPD"
       ],
       "c": 2,
-      "exp": "Art. 9 LOPDGDD: el solo consentimiento no basta, para evitar discriminaciones."
+      "exp": "Solo con autorización previa por escrito, específica o general, del responsable."
+    },
+    {
+      "id": "i7-28",
+      "tipico": false,
+      "q": "La herramienta Gestiona RGPD de la AEPD permite gestionar un registro de actividades de hasta…",
+      "opts": [
+        "500 tratamientos",
+        "100 tratamientos",
+        "250 tratamientos",
+        "1.000 tratamientos"
+      ],
+      "c": 0,
+      "exp": "Hasta 500 tratamientos, además del análisis de riesgos y la necesidad de EIPD."
+    },
+    {
+      "id": "i7-29",
+      "tipico": true,
+      "q": "El Reglamento europeo de Inteligencia Artificial es el…",
+      "opts": [
+        "Reglamento (UE) 2024/1869",
+        "Reglamento (UE) 2022/2065",
+        "Reglamento (UE) 2016/679",
+        "Reglamento (UE) 2024/1689"
+      ],
+      "c": 3,
+      "exp": "Reglamento (UE) 2024/1689 (RIA o AI Act), con enfoque basado en el riesgo. El 2022/2065 es el de Servicios Digitales y el 2016/679 el RGPD."
+    },
+    {
+      "id": "i7-30",
+      "tipico": true,
+      "q": "Según el RGPD, la base de licitud del interés legítimo…",
+      "opts": [
+        "Solo se aplica a las autoridades públicas en el ejercicio de sus funciones",
+        "No se aplica a las autoridades públicas en el ejercicio de sus funciones",
+        "Se aplica a las autoridades públicas previa autorización de la AEPD",
+        "Se aplica a las autoridades públicas si lo prevé una ley orgánica"
+      ],
+      "c": 1,
+      "exp": "Art. 6.1.f in fine: el interés legítimo no se aplica a las autoridades públicas en el ejercicio de sus funciones."
+    },
+    {
+      "id": "i7-31",
+      "tipico": true,
+      "q": "El derecho de supresión («derecho al olvido») se regula en el RGPD en el…",
+      "opts": [
+        "Art. 15",
+        "Art. 16",
+        "Art. 17",
+        "Art. 18"
+      ],
+      "c": 2,
+      "exp": "Art. 17. El 15 es acceso, el 16 rectificación y el 18 limitación."
     }
   ]
 }
