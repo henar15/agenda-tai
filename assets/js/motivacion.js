@@ -471,7 +471,7 @@ function retos() {
   const tests = S.res.filter((r) => (r.fecha || '').slice(0, 10) >= lun).length;
   const metas = dias.filter((d) => d <= today() && dayOk(d)).length;
   const R = [
-    { id: 'cards', t: 'Clasifica 150 tarjetas', v: sum('c'), m: 150, ic: '🃏' },
+    { id: 'cards', t: 'Repasa 150 tarjetas', v: sum('c'), m: 150, ic: '🃏' },
     { id: 'tests', t: 'Haz 3 tests o exámenes', v: tests, m: 3, ic: '📝' },
     { id: 'metas', t: 'Cumple la meta 5 días', v: metas, m: 5, ic: '🎯' },
     { id: 'pomo', t: 'Haz 8 pomodoros', v: sum('m'), m: 8, ic: '🍅' },

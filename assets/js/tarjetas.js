@@ -10,16 +10,15 @@ function srsDue(tema, c) {
   if (p === 1 || p === 2) return today();
   return null;
 }
+// Tarjetas que tocan hoy: las mismas que en «A tu ritmo» (un solo sistema de repaso)
+const tocaHoy = (c) => {
+  const it = memItems()[c.id];
+  return !!(it && it.due <= Date.now());
+};
 function cardsDueHoy(tema) {
-  const t = today();
   const ts = tema ? [tema] : Object.keys(S.cards);
   let n = 0;
-  ts.forEach((tm) =>
-    (S.cards[tm] || []).forEach((c) => {
-      const d = srsDue(tm, c);
-      if (d && d <= t) n++;
-    }),
-  );
+  ts.forEach((tm) => (S.cards[tm] || []).forEach((c) => tocaHoy(c) && n++));
   return n;
 }
 function srsMark(tema, id, pile) {
@@ -45,7 +44,7 @@ function deckCards() {
   return temaCards(ui.mazo).filter(
     (c) =>
       ui.filtro === 'todas' ||
-      (ui.filtro === 'hoy' && (srsDue(ui.mazo, c) || '9') <= t) ||
+      (ui.filtro === 'hoy' && tocaHoy(c)) ||
       (ui.filtro === 'nueva' && !c.pile) ||
       (ui.filtro === 'tipica' && c.t) ||
       String(c.pile) === ui.filtro,
