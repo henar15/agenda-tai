@@ -161,6 +161,10 @@ function startExam(cfg) {
     }
     secs.push({ titulo: cfg.titulo || 'Simulacro', qs: pool });
   }
+  // se baraja el orden de las opciones de cada pregunta para no aprenderte la posición
+  secs.forEach((s) => {
+    s.qs = s.qs.map(barajarOpts);
+  });
   const items = [];
   secs.forEach((s, si) => s.qs.forEach((q) => items.push({ q, s: si })));
   if (!items.length) return;

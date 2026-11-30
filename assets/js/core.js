@@ -89,6 +89,16 @@ const shuffle = (a) => {
   }
   return a;
 };
+// Baraja el orden de las opciones de una pregunta (y recoloca cuál es la correcta),
+// para que la respuesta no se quede siempre en el mismo sitio de tanto repetirla.
+const barajarOpts = (q) => {
+  if (!q || !q.opts || q.c == null) return q;
+  const idx = shuffle(q.opts.map((_, i) => i));
+  return Object.assign({}, q, {
+    opts: idx.map((i) => q.opts[i]),
+    c: idx.indexOf(q.c),
+  });
+};
 const hash = (s) => {
   let h = 0;
   for (const ch of String(s)) h = (h * 31 + ch.codePointAt(0)) | 0;

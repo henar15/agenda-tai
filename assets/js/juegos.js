@@ -88,6 +88,7 @@ function buildLin() {
 function mcqItems(n, pool) {
   return shuffle(pool)
     .slice(0, n)
+    .map(barajarOpts)
     .map((q) => ({ q: rich(q.q), opts: q.opts.map((o) => rich(o)), c: q.c, raw: q }));
 }
 function startGame(kind, mazo) {
@@ -127,6 +128,7 @@ function startGame(kind, mazo) {
         tip
           .concat(rest)
           .slice(0, 300)
+          .map(barajarOpts)
           .map((q) => ({ q: rich(q.q), opts: q.opts.map((o) => rich(o)), c: q.c, raw: q })),
       ),
       i: 0,

@@ -4,6 +4,7 @@
 /* ---------- tests ---------- */
 function startRun(titulo, tema, preguntas, kind) {
   if (!preguntas.length) return;
+  preguntas = preguntas.map(barajarOpts);
   ui.test = { t: { id: kind, titulo, tema, preguntas }, kind, i: 0, ans: {}, shown: {}, t0: Date.now() };
   location.hash = 'tests';
   render();
