@@ -185,6 +185,7 @@
     "id": "II-5",
     "bloque": "II",
     "codigo": "II.5",
+    "dificil": true,
     "orden": 5,
     "titulo": "Bases de datos relacionales, orientadas a objetos y NoSQL",
     "semana": "2027-02-15",

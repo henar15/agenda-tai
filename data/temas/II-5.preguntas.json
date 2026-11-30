@@ -6,13 +6,13 @@
       "tipico": true,
       "q": "¿Cuál de los siguientes es el nivel de abstracción más cercano al almacenamiento físico?",
       "opts": [
-        "Interno",
         "Externo",
         "Conceptual",
-        "De vistas"
+        "Interno",
+        "Lógico"
       ],
-      "c": 0,
-      "exp": "El nivel interno describe la estructura física."
+      "c": 2,
+      "exp": "El interno describe la estructura física; el externo (de vistas) es el más cercano al usuario y el conceptual media entre ambos."
     },
     {
       "id": "ii5-02",
@@ -20,25 +20,25 @@
       "q": "En ACID, la 'I' corresponde a…",
       "opts": [
         "Integridad",
-        "Independencia",
         "Aislamiento",
-        "Inmediatez"
+        "Independencia",
+        "Inmutabilidad"
       ],
-      "c": 2,
-      "exp": "Isolation = Aislamiento."
+      "c": 1,
+      "exp": "Isolation = Aislamiento. ACID: Atomicidad, Consistencia, Aislamiento y Durabilidad."
     },
     {
       "id": "ii5-03",
       "tipico": true,
       "q": "La propiedad que garantiza que una transacción se ejecuta entera o no se ejecuta es la…",
       "opts": [
-        "Durabilidad",
         "Consistencia",
-        "Concurrencia",
+        "Durabilidad",
+        "Aislamiento",
         "Atomicidad"
       ],
       "c": 3,
-      "exp": "Atomicidad: todo o nada."
+      "exp": "Atomicidad: todo o nada. Consistencia: de un estado válido a otro. Durabilidad: los cambios persisten."
     },
     {
       "id": "ii5-04",
@@ -47,23 +47,23 @@
       "opts": [
         "Jerárquico",
         "En red",
-        "Documental",
-        "Clave-valor"
+        "Relacional",
+        "Multidimensional"
       ],
       "c": 1,
-      "exp": "El modelo en red (plex) admite varios padres."
+      "exp": "El modelo en red (plex) admite varios padres; el jerárquico, solo uno."
     },
     {
       "id": "ii5-05",
       "tipico": true,
       "q": "El modelo relacional fue propuesto por Codd en…",
       "opts": [
-        "1970",
-        "1965",
         "1972",
-        "1982"
+        "1974",
+        "1970",
+        "1968"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "1970. El álgebra relacional es de 1972."
     },
     {
@@ -71,39 +71,39 @@
       "tipico": true,
       "q": "El grado de una relación es…",
       "opts": [
-        "El número de tuplas",
-        "El número de claves",
         "El número de atributos",
-        "El número de tablas relacionadas"
+        "El número de tuplas",
+        "El número de dominios",
+        "El número de claves candidatas"
       ],
-      "c": 2,
-      "exp": "Grado = número de columnas (atributos)."
+      "c": 0,
+      "exp": "Grado = número de atributos (columnas), también paridad; no varía con el tiempo. El número de tuplas es la cardinalidad."
     },
     {
       "id": "ii5-07",
       "tipico": false,
       "q": "Una tupla es…",
       "opts": [
-        "Una columna",
+        "Un atributo",
         "Un dominio",
-        "Una vista",
+        "Una columna",
         "Una fila"
       ],
       "c": 3,
-      "exp": "Tupla = fila, instancia o registro."
+      "exp": "Tupla = fila, instancia o registro. Atributo = columna."
     },
     {
       "id": "ii5-08",
       "tipico": true,
       "q": "Las propiedades de una clave candidata son…",
       "opts": [
-        "Unicidad y nulidad",
+        "Unicidad y no nulidad",
+        "Minimalidad y no nulidad",
         "Unicidad y minimalidad",
-        "Atomicidad y minimalidad",
-        "Integridad y unicidad"
+        "Atomicidad y unicidad"
       ],
-      "c": 1,
-      "exp": "No hay dos tuplas iguales y no sobra ningún atributo."
+      "c": 2,
+      "exp": "No hay dos tuplas iguales (unicidad) y no sobra ningún atributo (minimalidad). La no nulidad es la regla de integridad de entidad de la clave primaria."
     },
     {
       "id": "ii5-09",
@@ -111,12 +111,12 @@
       "q": "La regla de integridad de entidad dice que…",
       "opts": [
         "Ningún atributo de la clave primaria puede ser nulo",
-        "Toda clave ajena debe existir en otra tabla",
-        "Toda columna toma valores de su dominio",
-        "Las vistas deben poder actualizarse"
+        "Todo valor de clave ajena debe existir en la clave primaria referenciada",
+        "Ningún atributo de una clave ajena puede ser nulo",
+        "Ningún valor de una clave alternativa puede repetirse"
       ],
       "c": 0,
-      "exp": "La primera opción es la integridad referencial."
+      "exp": "La segunda opción es la integridad referencial; las claves ajenas sí pueden ser nulas."
     },
     {
       "id": "ii5-10",
@@ -124,25 +124,25 @@
       "q": "¿Qué regla de Codd establece que cada dato es accesible con tabla, clave primaria y columna?",
       "opts": [
         "Regla 1",
-        "Regla 4",
         "Regla 2",
-        "Regla 9"
+        "Regla 4",
+        "Regla 0"
       ],
-      "c": 2,
-      "exp": "Regla 2: acceso garantizado."
+      "c": 1,
+      "exp": "Regla 2: acceso garantizado (tabla + clave primaria + columna). Regla 1: información; regla 4: catálogo dinámico."
     },
     {
       "id": "ii5-11",
       "tipico": true,
       "q": "La regla de Codd sobre la independencia física de los datos es la…",
       "opts": [
-        "Regla 6",
-        "Regla 7",
         "Regla 9",
+        "Regla 10",
+        "Regla 11",
         "Regla 8"
       ],
       "c": 3,
-      "exp": "Regla 8 física; regla 9 lógica."
+      "exp": "Regla 8: física; 9: lógica; 10: integridad; 11: distribución."
     },
     {
       "id": "ii5-12",
@@ -150,25 +150,25 @@
       "q": "La 'Regla 0' de Codd indica que…",
       "opts": [
         "Los nulos se tratan de forma sistemática",
+        "Los metadatos se guardan con el mismo modelo relacional",
         "El SGBD debe gestionar la BD solo con sus capacidades relacionales",
-        "Los metadatos se guardan en tablas",
-        "La distribución es invisible al usuario"
+        "Un lenguaje de bajo nivel no puede saltarse la integridad"
       ],
-      "c": 1,
-      "exp": "La Regla 0 define cuándo un SGBD es relacional."
+      "c": 2,
+      "exp": "La Regla 0 define cuándo un SGBD es relacional. Las otras son las reglas 3, 4 y 12."
     },
     {
       "id": "ii5-13",
       "tipico": false,
       "q": "Según la regla de la no subversión…",
       "opts": [
+        "Las restricciones de integridad se guardan en la BD, separadas de los programas",
         "Un lenguaje de bajo nivel no puede saltarse las reglas de integridad",
-        "Las vistas actualizables deben actualizarse",
-        "El catálogo es dinámico",
-        "Se trabaja igual en BD distribuidas"
+        "Las vistas teóricamente actualizables deben poder actualizarse",
+        "Se trabaja igual con una BD centralizada que con una distribuida"
       ],
-      "c": 0,
-      "exp": "Es la regla 12."
+      "c": 1,
+      "exp": "Es la regla 12. Las otras son las reglas 10, 6 y 11."
     },
     {
       "id": "ii5-14",
@@ -176,12 +176,12 @@
       "q": "¿Qué operación del álgebra relacional selecciona columnas y elimina duplicados?",
       "opts": [
         "Selección",
-        "Producto cartesiano",
-        "Proyección",
-        "División"
+        "Restricción",
+        "División",
+        "Proyección"
       ],
-      "c": 2,
-      "exp": "La selección escoge filas; la proyección, columnas."
+      "c": 3,
+      "exp": "La selección (o restricción) escoge filas; la proyección, columnas eliminando duplicados."
     },
     {
       "id": "ii5-15",
@@ -190,37 +190,37 @@
       "opts": [
         "Unión",
         "Diferencia",
-        "Producto cartesiano",
-        "Intersección"
+        "Intersección",
+        "Producto cartesiano"
       ],
-      "c": 3,
-      "exp": "La intersección es derivada."
+      "c": 2,
+      "exp": "Básicas: selección, proyección, producto cartesiano, unión y diferencia. La intersección es derivada."
     },
     {
       "id": "ii5-16",
       "tipico": false,
       "q": "El cálculo relacional es de tipo…",
       "opts": [
-        "Procedimental",
         "Declarativo",
+        "Procedimental",
         "Imperativo",
-        "Jerárquico"
+        "Navegacional"
       ],
-      "c": 1,
-      "exp": "El álgebra es procedimental; el cálculo, declarativo."
+      "c": 0,
+      "exp": "El álgebra es procedimental (cómo); el cálculo, declarativo (qué)."
     },
     {
       "id": "ii5-17",
       "tipico": false,
       "q": "¿Qué SGBDR usa el lenguaje Transact-SQL?",
       "opts": [
-        "Microsoft SQL Server",
         "Oracle",
         "MySQL",
+        "Microsoft SQL Server",
         "PostgreSQL"
       ],
-      "c": 0,
-      "exp": "T-SQL es de SQL Server."
+      "c": 2,
+      "exp": "Transact-SQL es de SQL Server."
     },
     {
       "id": "ii5-18",
@@ -228,12 +228,12 @@
       "q": "El SGBDR libre y orientado a objetos cuya comunidad se llama PGDG es…",
       "opts": [
         "MySQL",
-        "Access",
         "PostgreSQL",
-        "Oracle XE"
+        "MariaDB",
+        "SQLite"
       ],
-      "c": 2,
-      "exp": "PostgreSQL, licencia tipo BSD."
+      "c": 1,
+      "exp": "PostgreSQL, licencia tipo BSD. MySQL es de Oracle con licencia GPL."
     },
     {
       "id": "ii5-19",
@@ -241,8 +241,8 @@
       "q": "NoSQL significa…",
       "opts": [
         "No SQL",
-        "New Object SQL",
-        "Non Standard Query Language",
+        "Non-relational SQL",
+        "New SQL",
         "Not Only SQL"
       ],
       "c": 3,
@@ -253,13 +253,13 @@
       "tipico": true,
       "q": "MongoDB almacena la información en formato…",
       "opts": [
+        "JSON",
         "XML",
         "BSON",
-        "CSV",
-        "YAML"
+        "CSV"
       ],
-      "c": 1,
-      "exp": "BSON = Binary JSON."
+      "c": 2,
+      "exp": "BSON = Binary JSON. CouchDB sí guarda en JSON."
     },
     {
       "id": "ii5-21",
@@ -267,12 +267,12 @@
       "q": "Neo4j es una base de datos…",
       "opts": [
         "De grafos",
-        "Clave-valor",
         "Documental",
-        "Orientada a objetos"
+        "Clave-valor",
+        "Multimodelo"
       ],
       "c": 0,
-      "exp": "De grafos; su lenguaje es Cypher."
+      "exp": "De grafos; su lenguaje es Cypher. Multimodelo es, por ejemplo, ArangoDB."
     },
     {
       "id": "ii5-22",
@@ -281,11 +281,11 @@
       "opts": [
         "Neo4j",
         "CouchDB",
-        "Redis",
-        "ObjectDB"
+        "MongoDB",
+        "Redis"
       ],
-      "c": 2,
-      "exp": "Redis es clave-valor; CouchDB documental; Neo4j grafos."
+      "c": 3,
+      "exp": "Redis es clave-valor; CouchDB y MongoDB, documentales; Neo4j, de grafos."
     },
     {
       "id": "ii5-23",
@@ -293,11 +293,11 @@
       "q": "En el Manifiesto de BDOO, la herencia múltiple es una característica…",
       "opts": [
         "Obligatoria",
+        "Optativa",
         "Abierta",
-        "Prohibida",
-        "Optativa"
+        "No contemplada"
       ],
-      "c": 3,
+      "c": 1,
       "exp": "La herencia simple es obligatoria; la múltiple, optativa."
     },
     {
@@ -305,26 +305,130 @@
       "tipico": false,
       "q": "En una BDOO, cada objeto se identifica mediante…",
       "opts": [
-        "Una clave primaria visible",
         "Un OID",
-        "Una clave foránea",
-        "Un índice"
+        "Una clave primaria",
+        "Un ROWID",
+        "Un índice único"
       ],
-      "c": 1,
-      "exp": "El OID es único y no visible para el usuario."
+      "c": 0,
+      "exp": "El OID es único, no visible para el usuario e independiente del contenido."
     },
     {
       "id": "ii5-25",
       "tipico": true,
       "q": "¿Cuál es una ventaja típica de NoSQL frente a las relacionales?",
       "opts": [
-        "Escalabilidad horizontal",
+        "Escalabilidad vertical",
         "Uso intensivo de JOIN",
-        "Lenguaje estándar SQL",
-        "Estructura rígida en tablas"
+        "Escalabilidad horizontal",
+        "Lenguaje SQL estandarizado"
+      ],
+      "c": 2,
+      "exp": "Mejora añadiendo nodos (horizontal); NoSQL normalmente no usa JOIN ni está estandarizado."
+    },
+    {
+      "id": "ii5-26",
+      "tipico": true,
+      "q": "La regla de Codd que exige guardar las restricciones de integridad en la BD, separadas de los programas, es la…",
+      "opts": [
+        "Regla 10",
+        "Regla 12",
+        "Regla 5",
+        "Regla 9"
       ],
       "c": 0,
-      "exp": "Mejora añadiendo nodos."
+      "exp": "Regla 10: independencia de la integridad. La 12 es la de no subversión."
+    },
+    {
+      "id": "ii5-27",
+      "tipico": true,
+      "q": "¿Cuál de estas operaciones del álgebra relacional es derivada?",
+      "opts": [
+        "Proyección",
+        "Diferencia",
+        "Producto cartesiano",
+        "División"
+      ],
+      "c": 3,
+      "exp": "Derivadas: intersección, join, división y agrupación."
+    },
+    {
+      "id": "ii5-28",
+      "tipico": true,
+      "q": "Según el Manifiesto de BDOO, ¿cuál es una característica obligatoria?",
+      "opts": [
+        "Herencia múltiple",
+        "Versiones",
+        "Encapsulamiento",
+        "Distribución"
+      ],
+      "c": 2,
+      "exp": "Herencia múltiple, versiones y distribución son optativas."
+    },
+    {
+      "id": "ii5-29",
+      "tipico": false,
+      "q": "Las bases de datos deductivas usan normalmente el lenguaje…",
+      "opts": [
+        "Prolog",
+        "Datalog",
+        "Cypher",
+        "AQL"
+      ],
+      "c": 1,
+      "exp": "Datalog, subconjunto de Prolog. Cypher es de Neo4j y AQL de ArangoDB."
+    },
+    {
+      "id": "ii5-30",
+      "tipico": true,
+      "q": "¿Qué nivel de abstracción describe entidades, vínculos y restricciones ocultando los detalles físicos?",
+      "opts": [
+        "Externo",
+        "Interno",
+        "Conceptual",
+        "De vistas"
+      ],
+      "c": 2,
+      "exp": "El conceptual media entre el interno (físico) y el externo (de vistas)."
+    },
+    {
+      "id": "ii5-31",
+      "tipico": false,
+      "q": "Un join cuya condición es una igualdad entre atributos se denomina…",
+      "opts": [
+        "Theta-join",
+        "Semijoin",
+        "Equijoin",
+        "Outer join"
+      ],
+      "c": 2,
+      "exp": "Con condición libre es theta-join; con igualdad, equijoin."
+    },
+    {
+      "id": "ii5-32",
+      "tipico": true,
+      "q": "La propiedad ACID que garantiza que los cambios confirmados persisten aunque falle el sistema es la…",
+      "opts": [
+        "Durabilidad",
+        "Consistencia",
+        "Atomicidad",
+        "Aislamiento"
+      ],
+      "c": 0,
+      "exp": "Durabilidad."
+    },
+    {
+      "id": "ii5-33",
+      "tipico": false,
+      "q": "CouchDB es una base de datos NoSQL…",
+      "opts": [
+        "Clave-valor de Amazon",
+        "Documental de Apache",
+        "De grafos con Cypher",
+        "Multimodelo con AQL"
+      ],
+      "c": 1,
+      "exp": "Documental de Apache: JSON y consultas en JavaScript. DynamoDB es la clave-valor de Amazon."
     }
   ]
 }
