@@ -7,12 +7,12 @@
       "q": "El modelo Entidad-Relación fue propuesto por…",
       "opts": [
         "Edgar F. Codd en 1970",
+        "Peter Chen en 1970",
         "Peter Chen en 1976",
-        "Niklaus Wirth en 1970",
-        "Thomas H. Grayson en 1976"
+        "Edgar F. Codd en 1976"
       ],
-      "c": 1,
-      "exp": "Peter Chen, 1976. Codd definió el modelo relacional y las formas normales."
+      "c": 2,
+      "exp": "Peter Chen, 1976. Codd definió el modelo relacional (1970) y las formas normales."
     },
     {
       "id": "iii1-02",
@@ -22,7 +22,7 @@
         "Conceptual, lógico, físico",
         "Conceptual, físico, lógico",
         "Lógico, conceptual, físico",
-        "Físico, lógico, conceptual"
+        "Lógico, físico, conceptual"
       ],
       "c": 0,
       "exp": "Conceptual → lógico → físico."
@@ -34,11 +34,11 @@
       "opts": [
         "Depende del SGBD concreto",
         "Depende del tipo de SGBD pero no del producto",
-        "Se escribe con sentencias CREATE TABLE",
+        "Depende del modelo lógico elegido",
         "Es independiente del SGBD"
       ],
       "c": 3,
-      "exp": "Es independiente del SGBD; el lógico depende del tipo y el físico del SGBD concreto."
+      "exp": "El conceptual es independiente del SGBD; el lógico depende del tipo de SGBD y el físico del SGBD concreto."
     },
     {
       "id": "iii1-04",
@@ -46,51 +46,51 @@
       "q": "En el diagrama E/R, una relación se representa con…",
       "opts": [
         "Un rectángulo",
-        "Un círculo",
         "Un rombo",
+        "Un círculo",
         "Un rectángulo doble"
       ],
-      "c": 2,
-      "exp": "Rombo para relaciones, rectángulo para entidades, círculo para atributos."
+      "c": 1,
+      "exp": "Rombo para relaciones, rectángulo para entidades (doble si es débil), círculo para atributos."
     },
     {
       "id": "iii1-05",
       "tipico": true,
       "q": "Una entidad débil…",
       "opts": [
-        "Siempre tiene una relación N:M",
+        "Tiene participación parcial en su relación",
         "Necesita la existencia de una entidad fuerte",
-        "No puede tener atributos",
-        "Se representa con un rombo doble"
+        "Se representa con un rombo doble",
+        "Tiene una clave propia que la identifica sola"
       ],
       "c": 1,
-      "exp": "Depende de la fuerte; se dibuja con un rectángulo dentro de otro."
+      "exp": "Depende de la fuerte (su clave combina un atributo propio con la de la fuerte) y se dibuja con un rectángulo doble."
     },
     {
       "id": "iii1-06",
       "tipico": false,
       "q": "Una relación reflexiva o recursiva tiene grado…",
       "opts": [
-        "1",
         "2",
         "3",
-        "0"
+        "Depende de la cardinalidad",
+        "1"
       ],
-      "c": 0,
-      "exp": "Binaria = 2, ternaria = 3, reflexiva = 1."
+      "c": 3,
+      "exp": "Binaria = 2, ternaria = 3, reflexiva o recursiva = 1."
     },
     {
       "id": "iii1-07",
       "tipico": true,
       "q": "La clave foránea de una tabla…",
       "opts": [
-        "Nunca puede ser nula",
-        "Es sinónimo de superclave",
-        "Es siempre la clave primaria de su propia tabla",
-        "Contiene la clave primaria de otra tabla"
+        "Contiene la clave primaria de otra tabla",
+        "Nunca puede tomar el valor nulo",
+        "Debe ser también clave primaria de su tabla",
+        "Contiene una clave alternativa de su tabla"
       ],
-      "c": 3,
-      "exp": "Referencia la clave primaria de otra tabla para la integridad referencial."
+      "c": 0,
+      "exp": "Referencia la clave primaria de otra tabla; admite nulos si la participación del hijo es parcial."
     },
     {
       "id": "iii1-08",
@@ -100,7 +100,7 @@
         "Grado",
         "Cardinalidad",
         "Dominio",
-        "Superclave"
+        "Extensión"
       ],
       "c": 2,
       "exp": "Dominio. Grado = nº de atributos; cardinalidad = nº de tuplas."
@@ -111,11 +111,11 @@
       "q": "En el modelo relacional, el número de atributos de una tabla se llama…",
       "opts": [
         "Cardinalidad",
-        "Grado",
         "Dominio",
-        "Aridad de tuplas"
+        "Extensión",
+        "Grado"
       ],
-      "c": 1,
+      "c": 3,
       "exp": "Grado = nº de atributos (columnas); cardinalidad = nº de tuplas (filas)."
     },
     {
@@ -123,26 +123,26 @@
       "tipico": true,
       "q": "Al pasar una relación N:M al modelo relacional…",
       "opts": [
-        "Se crea una entidad intermedia con dos relaciones 1:N",
-        "Se añade la clave de una entidad en la otra",
-        "Se elimina",
-        "Se fusionan las dos entidades"
+        "Se crea una tabla intermedia con una relación 1:1",
+        "Se propaga la clave de un lado como foránea al otro",
+        "Se crea una tabla intermedia con dos relaciones 1:N",
+        "Se fusionan las dos entidades en una sola tabla"
       ],
-      "c": 0,
-      "exp": "Nueva entidad intermedia (débil) y dos relaciones 1:N."
+      "c": 2,
+      "exp": "Nueva entidad intermedia (débil) con dos relaciones 1:N."
     },
     {
       "id": "iii1-11",
       "tipico": false,
       "q": "En una relación 1:N, la clave primaria del lado 1 (padre)…",
       "opts": [
-        "Se convierte en atributo multivaluado",
-        "Pasa como clave primaria del hijo",
-        "Desaparece",
-        "Pasa como clave foránea a la tabla del hijo"
+        "Pasa como clave foránea a la tabla del hijo",
+        "Pasa como clave primaria a la tabla del hijo",
+        "Recibe como foránea la clave del hijo",
+        "Genera una tabla intermedia con ambas claves"
       ],
-      "c": 3,
-      "exp": "Se propaga como foránea al lado N."
+      "c": 0,
+      "exp": "La clave del padre (lado 1) se propaga como foránea al lado N. La tabla intermedia es para N:M."
     },
     {
       "id": "iii1-12",
@@ -150,51 +150,51 @@
       "q": "La regla de integridad de entidad establece que…",
       "opts": [
         "La clave foránea no admite nulos",
-        "Todos los atributos deben tener valor",
         "La clave primaria no admite nulos",
-        "Los valores deben estar en su dominio"
+        "La clave alternativa no admite nulos",
+        "Ningún atributo admite nulos"
       ],
-      "c": 2,
-      "exp": "Los atributos de la clave primaria no pueden ser nulos."
+      "c": 1,
+      "exp": "Integridad de entidad: los atributos de la clave primaria no pueden ser nulos."
     },
     {
       "id": "iii1-13",
       "tipico": false,
       "q": "Si se borra un padre y sus hijos se borran automáticamente, se aplica…",
       "opts": [
-        "Restricción",
         "Propagación en cascada",
+        "Restricción",
         "Anulación",
         "Valor por defecto"
       ],
-      "c": 1,
-      "exp": "Propagar (cascada): el borrado se extiende a las tuplas que lo referencian."
+      "c": 0,
+      "exp": "Cascada: el borrado se extiende a las tuplas que lo referencian. Anulación las pone a nulo y valor por defecto les da ese valor."
     },
     {
       "id": "iii1-14",
       "tipico": true,
       "q": "Una tabla está en 2FN si está en 1FN y…",
       "opts": [
-        "Cada atributo no clave depende de toda la clave primaria",
-        "No hay dependencias multivaluadas",
+        "Ningún atributo no clave depende de otro no clave",
         "Todo determinante es clave candidata",
-        "Ningún atributo no clave depende de otro no clave"
+        "Cada atributo no clave depende de toda la clave primaria",
+        "No hay dependencias multivaluadas no triviales"
       ],
-      "c": 0,
-      "exp": "2FN: dependencia completa de la clave. La última opción es la 3FN."
+      "c": 2,
+      "exp": "2FN: dependencia completa de la clave. Las otras son 3FN, FNBC y 4FN."
     },
     {
       "id": "iii1-15",
       "tipico": true,
       "q": "Una tabla con clave primaria simple (un solo atributo) en 1FN…",
       "opts": [
-        "Está siempre en FNBC",
         "Está siempre en 3FN",
-        "Nunca está en 2FN",
-        "Está siempre en 2FN"
+        "Está siempre en 2FN",
+        "Está siempre en FNBC",
+        "Puede tener dependencias parciales"
       ],
-      "c": 3,
-      "exp": "Con clave simple no puede haber dependencias parciales."
+      "c": 1,
+      "exp": "Con clave simple no puede haber dependencias parciales, pero sí transitivas (por eso no está siempre en 3FN)."
     },
     {
       "id": "iii1-16",
@@ -203,10 +203,10 @@
       "opts": [
         "3FN",
         "4FN",
-        "FNBC",
-        "5FN"
+        "5FN",
+        "FNBC"
       ],
-      "c": 2,
+      "c": 3,
       "exp": "Boyce-Codd, una versión más restrictiva de la 3FN."
     },
     {
@@ -214,13 +214,13 @@
       "tipico": false,
       "q": "La 4FN elimina…",
       "opts": [
-        "Las dependencias parciales",
-        "Las dependencias multivaluadas no triviales",
+        "Las dependencias de unión",
         "Las dependencias transitivas",
-        "Los valores no atómicos"
+        "Las dependencias multivaluadas no triviales",
+        "Las dependencias parciales"
       ],
-      "c": 1,
-      "exp": "4FN: sin dependencias multivaluadas."
+      "c": 2,
+      "exp": "4FN: sin dependencias multivaluadas. 2FN quita parciales, 3FN transitivas y 5FN las de unión."
     },
     {
       "id": "iii1-18",
@@ -228,25 +228,25 @@
       "q": "La forma normal de proyección-unión (PJ/NF) es la…",
       "opts": [
         "5FN",
-        "FNBC",
         "4FN",
-        "3FN"
+        "FNBC",
+        "DK/NF"
       ],
       "c": 0,
-      "exp": "5FN = PJ/NF, basada en dependencias de unión."
+      "exp": "5FN = PJ/NF, basada en dependencias de unión (join)."
     },
     {
       "id": "iii1-19",
       "tipico": true,
       "q": "Fundir varias tablas en una para evitar JOIN frecuentes es…",
       "opts": [
-        "Normalización",
-        "Generalización",
         "Partición vertical",
+        "Partición horizontal",
+        "Generalización",
         "Desnormalización"
       ],
       "c": 3,
-      "exp": "Desnormalizar introduce redundancia controlada para ganar rendimiento."
+      "exp": "Desnormalizar introduce redundancia controlada. Las particiones reparten filas (horizontal) o columnas (vertical)."
     },
     {
       "id": "iii1-20",
@@ -254,37 +254,37 @@
       "q": "En un DFD, ¿qué conexión NO está permitida?",
       "opts": [
         "Entidad externa – proceso",
-        "Proceso – proceso",
         "Entidad externa – almacén",
+        "Proceso – proceso",
         "Proceso – almacén"
       ],
-      "c": 2,
-      "exp": "Entidad y almacén solo se relacionan a través de un proceso."
+      "c": 1,
+      "exp": "Entidad externa y almacén solo se relacionan a través de un proceso."
     },
     {
       "id": "iii1-21",
       "tipico": false,
       "q": "El DFD de nivel 0 se llama…",
       "opts": [
-        "Proceso primitivo",
-        "Diagrama de contexto",
         "Diagrama de subsistemas",
-        "Flujograma lineal"
+        "Diagrama de contexto",
+        "Diagrama de procesos primitivos",
+        "Diagrama de flujo lógico"
       ],
       "c": 1,
-      "exp": "Diagrama de contexto, con un único proceso que es el sistema."
+      "exp": "Nivel 0 = diagrama de contexto (un único proceso); nivel 1 = subsistemas; al final, procesos primitivos."
     },
     {
       "id": "iii1-22",
       "tipico": false,
       "q": "¿Cuál de estas NO es una notación habitual de DFD?",
       "opts": [
-        "Boyce & Codd",
         "Gane & Sarson",
         "Yourdon & DeMarco",
-        "Yourdon & Coad"
+        "Yourdon & Coad",
+        "Boyce & Codd"
       ],
-      "c": 0,
+      "c": 3,
       "exp": "Boyce-Codd es una forma normal, no una notación de DFD."
     },
     {
@@ -292,12 +292,12 @@
       "tipico": true,
       "q": "«Qué se guarda» frente a «cómo se guarda» diferencia, respectivamente, al…",
       "opts": [
+        "Diseño lógico y físico",
         "Diseño conceptual y lógico",
-        "Esquema y modelo conceptual",
         "Diseño físico y lógico",
-        "Diseño lógico y físico"
+        "Esquema y modelo conceptual"
       ],
-      "c": 3,
+      "c": 0,
       "exp": "Lógico = qué; físico = cómo (estructuras de almacenamiento)."
     },
     {
@@ -311,20 +311,124 @@
         "Monitorización y optimización"
       ],
       "c": 2,
-      "exp": "Identificar entidades débiles es un paso del diseño conceptual."
+      "exp": "Identificar entidades es del diseño conceptual. Fases del físico: traducir, representación física, seguridad y monitorización."
     },
     {
       "id": "iii1-25",
       "tipico": false,
       "q": "MongoDB almacena los documentos en formato…",
       "opts": [
+        "JSON",
         "XML",
-        "BSON",
-        "CSV",
-        "YAML"
+        "YAML",
+        "BSON"
+      ],
+      "c": 3,
+      "exp": "BSON (Binary JSON), no JSON en texto plano."
+    },
+    {
+      "id": "iii1-26",
+      "tipico": false,
+      "q": "Las propiedades de una clave candidata son…",
+      "opts": [
+        "Unicidad y atomicidad",
+        "Minimalidad y atomicidad",
+        "Unicidad y minimalidad",
+        "Unicidad y totalidad"
+      ],
+      "c": 2,
+      "exp": "Unicidad y minimalidad. La atomicidad es requisito de la 1FN."
+    },
+    {
+      "id": "iii1-27",
+      "tipico": false,
+      "q": "En el modelo relacional, la cardinalidad de una tabla es…",
+      "opts": [
+        "El número de tuplas",
+        "El número de atributos",
+        "El número de claves candidatas",
+        "El número de dominios"
+      ],
+      "c": 0,
+      "exp": "Cardinalidad = nº de tuplas (filas); grado = nº de atributos."
+    },
+    {
+      "id": "iii1-28",
+      "tipico": false,
+      "q": "En un DFD, los flujos entre un proceso y un almacén pueden ser de…",
+      "opts": [
+        "Consulta, inserción y borrado",
+        "Consulta, actualización y diálogo",
+        "Lectura, escritura y control",
+        "Entrada, salida y diálogo"
       ],
       "c": 1,
-      "exp": "BSON (Binary JSON)."
+      "exp": "Consulta, actualización y diálogo (en ambos sentidos)."
+    },
+    {
+      "id": "iii1-29",
+      "tipico": false,
+      "q": "Un subconjunto (generalización con una sola subentidad) es siempre…",
+      "opts": [
+        "Parcial y exclusivo",
+        "Total y exclusivo",
+        "Parcial y superpuesto",
+        "Total y superpuesto"
+      ],
+      "c": 0,
+      "exp": "Con una sola subentidad, siempre es parcial y exclusivo."
+    },
+    {
+      "id": "iii1-30",
+      "tipico": false,
+      "q": "Una tabla está en 3FN si…",
+      "opts": [
+        "Está en 2FN y todo determinante es clave candidata",
+        "Está en 1FN y no tiene dependencias parciales",
+        "Está en 2FN y no tiene dependencias transitivas",
+        "Está en FNBC y no tiene dependencias multivaluadas"
+      ],
+      "c": 2,
+      "exp": "3FN: 2FN sin dependencias transitivas. Las demás describen FNBC, 2FN y 4FN."
+    },
+    {
+      "id": "iii1-31",
+      "tipico": false,
+      "q": "Una clave foránea admite nulos cuando…",
+      "opts": [
+        "La participación del hijo es total",
+        "La participación del hijo es parcial",
+        "La relación es de tipo N:M",
+        "La relación es reflexiva"
+      ],
+      "c": 1,
+      "exp": "Si la participación es total, la foránea no admite nulos."
+    },
+    {
+      "id": "iii1-32",
+      "tipico": false,
+      "q": "Las propiedades que debe tener el modelo conceptual son…",
+      "opts": [
+        "Expresividad, simplicidad, redundancia y formalidad",
+        "Expresividad, complejidad, minimalidad y formalidad",
+        "Independencia, simplicidad, minimalidad y eficiencia",
+        "Expresividad, simplicidad, minimalidad y formalidad"
+      ],
+      "c": 3,
+      "exp": "Expresividad, simplicidad, minimalidad y formalidad."
+    },
+    {
+      "id": "iii1-33",
+      "tipico": false,
+      "q": "El método de pasar una jerarquía a tablas creando solo las de los hijos solo es válido si la jerarquía es…",
+      "opts": [
+        "Parcial y exclusiva",
+        "Total y superpuesta",
+        "Total y exclusiva",
+        "Parcial y superpuesta"
+      ],
+      "c": 2,
+      "exp": "Solo hijos: únicamente en jerarquías totales y exclusivas (si no, se perderían o duplicarían ocurrencias)."
     }
   ]
 }

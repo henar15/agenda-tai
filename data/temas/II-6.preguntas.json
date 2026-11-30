@@ -6,26 +6,26 @@
       "tipico": true,
       "q": "El término 'inteligencia artificial' surge en…",
       "opts": [
+        "La conferencia de Dartmouth de 1950",
+        "La conferencia de Princeton de 1956",
         "La conferencia de Dartmouth de 1956",
-        "El test de Turing de 1950",
-        "El Reglamento europeo de 2024",
-        "La creación de los transformers en 2017"
+        "El artículo de Turing de 1950"
       ],
-      "c": 0,
-      "exp": "Dartmouth, 1956, con John McCarthy."
+      "c": 2,
+      "exp": "Dartmouth, 1956, con John McCarthy. En 1950 Turing propuso su test, pero no acuñó el término."
     },
     {
       "id": "ii6-02",
       "tipico": false,
       "q": "La IA que resuelve una sola tarea concreta se llama…",
       "opts": [
-        "IA fuerte",
-        "IA general",
         "IA débil o estrecha",
-        "IA simbólica"
+        "IA fuerte o general",
+        "IA simbólica o clásica",
+        "IA generativa o creativa"
       ],
-      "c": 2,
-      "exp": "Es la IA que existe hoy."
+      "c": 0,
+      "exp": "La IA débil resuelve una tarea concreta y es la que existe hoy; la fuerte o general aún no existe."
     },
     {
       "id": "ii6-03",
@@ -34,11 +34,11 @@
       "opts": [
         "No supervisado",
         "Por refuerzo",
-        "Profundo",
+        "Por transferencia",
         "Supervisado"
       ],
       "c": 3,
-      "exp": "Supervisado: se conoce la respuesta correcta."
+      "exp": "Supervisado: se conoce la respuesta correcta (etiqueta). El no supervisado trabaja sin etiquetas y el de refuerzo con recompensas."
     },
     {
       "id": "ii6-04",
@@ -48,23 +48,23 @@
         "Supervisado",
         "No supervisado",
         "Por refuerzo",
-        "Simbólico"
+        "Por transferencia"
       ],
       "c": 1,
-      "exp": "Agrupa datos sin etiquetar."
+      "exp": "El clustering agrupa datos sin etiquetar: aprendizaje no supervisado."
     },
     {
       "id": "ii6-05",
       "tipico": true,
       "q": "Un agente que aprende por prueba y error con recompensas usa aprendizaje…",
       "opts": [
-        "Por refuerzo",
         "Supervisado",
+        "Por refuerzo",
         "No supervisado",
-        "Deductivo"
+        "Por transferencia"
       ],
-      "c": 0,
-      "exp": "Aprendizaje por refuerzo."
+      "c": 1,
+      "exp": "Aprendizaje por refuerzo: prueba y error con recompensas o castigos."
     },
     {
       "id": "ii6-06",
@@ -73,24 +73,24 @@
       "opts": [
         "Clasificación",
         "Clustering",
-        "Regresión",
-        "Pivotado"
+        "Asociación",
+        "Regresión"
       ],
-      "c": 2,
-      "exp": "La regresión predice un valor numérico."
+      "c": 3,
+      "exp": "La regresión predice un valor numérico; la clasificación, una categoría."
     },
     {
       "id": "ii6-07",
       "tipico": true,
       "q": "El deep learning se caracteriza por usar…",
       "opts": [
-        "Reglas escritas por expertos",
-        "Bases de datos relacionales",
-        "Cubos OLAP",
-        "Redes neuronales con muchas capas ocultas"
+        "Redes neuronales con muchas capas ocultas",
+        "Redes neuronales con una única capa oculta",
+        "Reglas de inferencia escritas por expertos",
+        "Árboles de decisión con muchos niveles"
       ],
-      "c": 3,
-      "exp": "Deep learning ⊂ machine learning ⊂ IA."
+      "c": 0,
+      "exp": "Deep learning = redes con muchas capas ocultas. Deep learning ⊂ machine learning ⊂ IA."
     },
     {
       "id": "ii6-08",
@@ -98,25 +98,25 @@
       "q": "Los LLM como GPT se basan en la arquitectura…",
       "opts": [
         "Convolucional (CNN)",
+        "Recurrente (RNN)",
         "Transformer",
-        "Sistema experto",
-        "Árbol de decisión"
+        "Perceptrón multicapa"
       ],
-      "c": 1,
-      "exp": "Transformer, basada en atención."
+      "c": 2,
+      "exp": "Transformer (2017), basada en atención. Las CNN se usan en imágenes y las RNN en secuencias."
     },
     {
       "id": "ii6-09",
       "tipico": false,
       "q": "Cuando un modelo memoriza los datos de entrenamiento y generaliza mal se produce…",
       "opts": [
-        "Sobreajuste",
-        "Sesgo",
+        "Subajuste (underfitting)",
+        "Sesgo algorítmico",
         "Alucinación",
-        "Drill-down"
+        "Sobreajuste (overfitting)"
       ],
-      "c": 0,
-      "exp": "Overfitting o sobreajuste."
+      "c": 3,
+      "exp": "Sobreajuste: memoriza y generaliza mal. El subajuste es lo contrario (el modelo no aprende ni los datos de entrenamiento)."
     },
     {
       "id": "ii6-10",
@@ -124,25 +124,25 @@
       "q": "El Reglamento europeo de Inteligencia Artificial es el…",
       "opts": [
         "Reglamento (UE) 2016/679",
-        "Reglamento (UE) 910/2014",
+        "Reglamento (UE) 2024/1183",
         "Reglamento (UE) 2024/1689",
-        "Directiva (UE) 2022/2555"
+        "Reglamento (UE) 2022/2065"
       ],
       "c": 2,
-      "exp": "El 2016/679 es el RGPD y el 910/2014 el eIDAS."
+      "exp": "2024/1689 es el AI Act. 2016/679 es el RGPD, 2024/1183 modifica el eIDAS (eIDAS2) y 2022/2065 es la Ley de Servicios Digitales."
     },
     {
       "id": "ii6-11",
       "tipico": true,
       "q": "En el Reglamento de IA, la puntuación social de personas se considera de riesgo…",
       "opts": [
-        "Mínimo",
-        "Limitado",
+        "Inaceptable",
         "Alto",
-        "Inaceptable"
+        "Limitado",
+        "Sistémico"
       ],
-      "c": 3,
-      "exp": "Está prohibida."
+      "c": 0,
+      "exp": "La puntuación social está prohibida (riesgo inaceptable). El «riesgo sistémico» se aplica a modelos de IA de uso general."
     },
     {
       "id": "ii6-12",
@@ -152,10 +152,10 @@
         "Madrid",
         "A Coruña",
         "Barcelona",
-        "Sevilla"
+        "Granada"
       ],
       "c": 1,
-      "exp": "Agencia Española de Supervisión de la IA."
+      "exp": "La AESIA (Agencia Española de Supervisión de la IA) tiene su sede en A Coruña."
     },
     {
       "id": "ii6-13",
@@ -163,9 +163,9 @@
       "q": "¿Qué significan las siglas ETL?",
       "opts": [
         "Extracción, Transformación y Carga",
-        "Evaluación, Tratamiento y Lectura",
-        "Entrada, Transacción y Log",
-        "Extracción, Transferencia y Lectura"
+        "Extracción, Transferencia y Carga",
+        "Extracción, Transformación y Lectura",
+        "Evaluación, Transformación y Carga"
       ],
       "c": 0,
       "exp": "Extract, Transform, Load."
@@ -181,7 +181,7 @@
         "Variable en el tiempo"
       ],
       "c": 2,
-      "exp": "Es NO volátil."
+      "exp": "Según Inmon es orientado a temas, integrado, variable en el tiempo y NO volátil."
     },
     {
       "id": "ii6-15",
@@ -189,12 +189,12 @@
       "q": "Un almacén de datos de un solo departamento es un…",
       "opts": [
         "Data lake",
-        "Cubo OLTP",
-        "Sistema experto",
-        "Data mart"
+        "Data mart",
+        "Cubo OLAP",
+        "Almacén operacional (ODS)"
       ],
-      "c": 3,
-      "exp": "Data mart."
+      "c": 1,
+      "exp": "El data mart es un almacén más pequeño de un departamento; el data lake guarda datos en bruto."
     },
     {
       "id": "ii6-16",
@@ -202,38 +202,38 @@
       "q": "El enfoque bottom-up (primero los data marts) es propio de…",
       "opts": [
         "Inmon",
-        "Kimball",
         "Codd",
-        "Turing"
+        "Linstedt",
+        "Kimball"
       ],
-      "c": 1,
-      "exp": "Inmon es top-down."
+      "c": 3,
+      "exp": "Kimball es bottom-up (primero data marts); Inmon es top-down (primero el data warehouse corporativo)."
     },
     {
       "id": "ii6-17",
       "tipico": true,
       "q": "Los sistemas operacionales del día a día con muchas transacciones cortas son…",
       "opts": [
-        "OLTP",
         "OLAP",
-        "MOLAP",
-        "Data warehouse"
+        "ROLAP",
+        "OLTP",
+        "MOLAP"
       ],
-      "c": 0,
-      "exp": "OLTP: OnLine Transaction Processing."
+      "c": 2,
+      "exp": "OLTP: OnLine Transaction Processing. OLAP, ROLAP y MOLAP son analíticos."
     },
     {
       "id": "ii6-18",
       "tipico": true,
-      "q": "Señala la característica propia de OLAP:",
+      "q": "Señala la característica propia de los datos en OLAP:",
       "opts": [
-        "Datos actuales y normalizados",
-        "Muchas escrituras cortas",
-        "Datos históricos y análisis multidimensional",
-        "Usuarios operativos"
+        "Históricos y desnormalizados",
+        "Actuales y normalizados",
+        "Históricos y normalizados",
+        "Actuales y desnormalizados"
       ],
-      "c": 2,
-      "exp": "El resto son rasgos de OLTP."
+      "c": 0,
+      "exp": "OLAP: datos históricos y desnormalizados. OLTP: datos actuales y normalizados."
     },
     {
       "id": "ii6-19",
@@ -241,12 +241,12 @@
       "q": "En un modelo dimensional, las medidas numéricas (importe de ventas) están en…",
       "opts": [
         "Las tablas de dimensiones",
-        "El data lake",
-        "El diccionario de datos",
+        "La dimensión tiempo",
+        "La tabla de jerarquías",
         "La tabla de hechos"
       ],
       "c": 3,
-      "exp": "Las dimensiones dan el contexto."
+      "exp": "La tabla de hechos guarda las medidas; las dimensiones dan el contexto (cuándo, dónde, qué)."
     },
     {
       "id": "ii6-20",
@@ -256,23 +256,23 @@
         "Estrella",
         "Copo de nieve",
         "Constelación",
-        "Árbol"
+        "Estrella múltiple"
       ],
       "c": 1,
-      "exp": "En estrella están desnormalizadas."
+      "exp": "En estrella las dimensiones están desnormalizadas; la constelación tiene varias tablas de hechos."
     },
     {
       "id": "ii6-21",
       "tipico": true,
       "q": "Pasar de ver las ventas por meses a verlas por días es un…",
       "opts": [
-        "Drill-down",
         "Roll-up",
-        "Slice",
-        "Pivot"
+        "Drill-down",
+        "Drill-across",
+        "Slice"
       ],
-      "c": 0,
-      "exp": "Drill-down: más detalle."
+      "c": 1,
+      "exp": "Drill-down: más detalle. Roll-up es lo contrario (agregar)."
     },
     {
       "id": "ii6-22",
@@ -281,24 +281,154 @@
       "opts": [
         "Dice",
         "Pivot",
-        "Slice",
-        "Roll-up"
+        "Drill-through",
+        "Slice"
       ],
-      "c": 2,
-      "exp": "Dice fija varias dimensiones."
+      "c": 3,
+      "exp": "Slice fija un valor de una dimensión; dice fija valores de varias."
     },
     {
       "id": "ii6-23",
       "tipico": true,
       "q": "OLAP implementado sobre una base de datos relacional se llama…",
       "opts": [
+        "ROLAP",
         "MOLAP",
         "HOLAP",
-        "DOLAP",
-        "ROLAP"
+        "DOLAP"
+      ],
+      "c": 0,
+      "exp": "ROLAP: relacional. MOLAP: BD multidimensional. HOLAP: híbrido. DOLAP: de escritorio."
+    },
+    {
+      "id": "ii6-24",
+      "tipico": false,
+      "q": "¿Qué significan las siglas OLAP?",
+      "opts": [
+        "OnLine Application Processing",
+        "OnLine Aggregated Processing",
+        "OnLine Analytical Processing",
+        "OffLine Analytical Processing"
+      ],
+      "c": 2,
+      "exp": "OLAP: OnLine Analytical Processing, análisis multidimensional."
+    },
+    {
+      "id": "ii6-25",
+      "tipico": false,
+      "q": "La operación OLAP roll-up consiste en…",
+      "opts": [
+        "Desagregar bajando de nivel (de mes a día)",
+        "Fijar un valor de una sola dimensión",
+        "Girar el cubo para cambiar la perspectiva",
+        "Agregar datos subiendo de nivel (de día a mes)"
       ],
       "c": 3,
-      "exp": "MOLAP usa BD multidimensional; HOLAP es híbrido."
+      "exp": "Roll-up agrega; drill-down desagrega; slice fija un valor; pivot gira el cubo."
+    },
+    {
+      "id": "ii6-26",
+      "tipico": false,
+      "q": "El esquema con varias tablas de hechos que comparten dimensiones es el esquema en…",
+      "opts": [
+        "Estrella",
+        "Copo de nieve",
+        "Constelación",
+        "Estrella múltiple"
+      ],
+      "c": 2,
+      "exp": "Constelación: varias tablas de hechos con dimensiones compartidas."
+    },
+    {
+      "id": "ii6-27",
+      "tipico": false,
+      "q": "MOLAP se caracteriza por…",
+      "opts": [
+        "Cubos precalculados en una BD multidimensional",
+        "Consultas SQL sobre una BD relacional",
+        "Combinar almacenamiento relacional y multidimensional",
+        "Análisis local en el equipo del usuario"
+      ],
+      "c": 0,
+      "exp": "MOLAP: cubos precalculados, consultas muy rápidas. ROLAP es relacional y HOLAP híbrido."
+    },
+    {
+      "id": "ii6-28",
+      "tipico": false,
+      "q": "El test de Turing fue propuesto en…",
+      "opts": [
+        "1956",
+        "1950",
+        "1943",
+        "1966"
+      ],
+      "c": 1,
+      "exp": "Alan Turing, 1950. 1956 es la conferencia de Dartmouth."
+    },
+    {
+      "id": "ii6-29",
+      "tipico": false,
+      "q": "Los dos componentes principales de un sistema experto son…",
+      "opts": [
+        "Base de conocimiento y motor de inferencia",
+        "Base de datos y motor de búsqueda",
+        "Red neuronal y función de activación",
+        "Base de conocimiento y red neuronal"
+      ],
+      "c": 0,
+      "exp": "Imita a un experto humano con una base de conocimiento y un motor de inferencia (IA simbólica)."
+    },
+    {
+      "id": "ii6-30",
+      "tipico": false,
+      "q": "Los niveles de riesgo del Reglamento europeo de IA son…",
+      "opts": [
+        "Prohibido, alto, medio y bajo",
+        "Inaceptable, alto, medio y mínimo",
+        "Inaceptable, alto, limitado y mínimo",
+        "Inaceptable, sistémico, limitado y mínimo"
+      ],
+      "c": 2,
+      "exp": "Inaceptable (prohibido), alto, limitado (transparencia) y mínimo."
+    },
+    {
+      "id": "ii6-31",
+      "tipico": false,
+      "q": "Las 3 V clásicas del Big Data son…",
+      "opts": [
+        "Volumen, veracidad y valor",
+        "Volumen, velocidad y variedad",
+        "Velocidad, variedad y veracidad",
+        "Volumen, variedad y valor"
+      ],
+      "c": 1,
+      "exp": "Volumen, velocidad y variedad; después se añadieron veracidad y valor."
+    },
+    {
+      "id": "ii6-32",
+      "tipico": false,
+      "q": "El repositorio que guarda datos en bruto de todo tipo en su formato original es un…",
+      "opts": [
+        "Data mart",
+        "Data warehouse",
+        "Cubo MOLAP",
+        "Data lake"
+      ],
+      "c": 3,
+      "exp": "Data lake. El data warehouse guarda datos integrados y transformados para análisis."
+    },
+    {
+      "id": "ii6-33",
+      "tipico": false,
+      "q": "Las redes neuronales especializadas en visión artificial (imágenes) son las…",
+      "opts": [
+        "Recurrentes (RNN)",
+        "Transformers",
+        "Convolucionales (CNN)",
+        "Generativas adversarias (GAN)"
+      ],
+      "c": 2,
+      "exp": "CNN para imágenes; RNN para secuencias; transformers para lenguaje (LLM)."
     }
   ]
 }
