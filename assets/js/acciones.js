@@ -487,6 +487,9 @@ document.addEventListener('click', (e) => {
   } else if (a === 'mascCfg') {
     ui.mcfg = !ui.mcfg;
     render();
+  } else if (a === 'resmas') {
+    ui.resN = (ui.resN || 20) + 20;
+    render();
   } else if (a === 'setAcc') {
     S.config = Object.assign({}, S.config, { accEquip: el.dataset.id });
     kvSet('config');

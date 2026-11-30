@@ -137,17 +137,19 @@ function vResultados() {
       vProgreso() + '<p class="empty">Cuando hagas tests, tus notas aparecerán aquí.</p>' + vResetStats()
     );
   const rs = S.res.slice().sort((a, b) => (a.fecha || '').localeCompare(b.fecha || ''));
+  const PASO = 20;
+  const n = Math.min(rs.length, ui.resN || PASO);
+  const porVer = rs.slice().reverse().slice(0, n);
+  const quedan = rs.length - n;
   return (
     vProgreso() +
     `<h2>Tus notas</h2><p class="sub">Nota sobre 10 de cada test, con la penalización del examen.</p><div class="card"><div class="fig" id="chart"><svg id="chs"></svg></div></div>
-  <div class="scroll" style="margin-top:20px"><table class="stack"><thead><tr><th>Fecha</th><th>Test</th><th class="n">Aciertos</th><th class="n">Fallos</th><th class="n">Blanco</th><th class="n">Nota</th></tr></thead><tbody>${rs
-    .slice()
-    .reverse()
+  <div class="scroll" style="margin-top:20px"><table class="stack"><thead><tr><th>Fecha</th><th>Test</th><th class="n">Aciertos</th><th class="n">Fallos</th><th class="n">Blanco</th><th class="n">Nota</th></tr></thead><tbody>${porVer
     .map(
       (r) =>
         `<tr><td>${esc(fmtD((r.fecha || '').slice(0, 10)))}</td><td>${esc(r.titulo)}</td><td class="n">${r.aciertos}</td><td class="n">${r.fallos}</td><td class="n">${r.blanco || 0}</td><td class="n"><b>${n1(nota(r))}</b></td></tr>`,
     )
-    .join('')}</tbody></table></div>${vResetStats()}`
+    .join('')}</tbody></table></div>${quedan > 0 ? `<button class="mini ghost" style="margin-top:10px" data-act="resmas">Ver ${Math.min(quedan, PASO)} más (quedan ${quedan})</button>` : ''}${vResetStats()}`
   );
 }
 function drawChart() {
@@ -155,8 +157,24 @@ function drawChart() {
   if (!s) return;
   const W = s.clientWidth,
     H = s.clientHeight;
-  const rs = S.res.slice().sort((a, b) => (a.fecha || '').localeCompare(b.fecha || ''));
+  let rs = S.res.slice().sort((a, b) => (a.fecha || '').localeCompare(b.fecha || ''));
   if (!W || !rs.length) return;
+  // con muchos tests, un punto por cada uno se amontona: se agrupan en bloques
+  // (la media de cada bloque) para que la gráfica se siga leyendo bien.
+  const MAXP = 40;
+  let agr = false;
+  if (rs.length > MAXP) {
+    agr = true;
+    const porGrupo = Math.ceil(rs.length / MAXP);
+    const grupos = [];
+    for (let i = 0; i < rs.length; i += porGrupo) grupos.push(rs.slice(i, i + porGrupo));
+    rs = grupos.map((g) => ({
+      fecha: g[g.length - 1].fecha,
+      _media: g.reduce((a, r) => a + nota(r), 0) / g.length,
+      _n: g.length,
+    }));
+  }
+  const notaDe = (r) => (agr ? r._media : nota(r));
   const L = 40,
     R = 34,
     T = 24,
@@ -169,19 +187,22 @@ function drawChart() {
   [0, 5, 10].forEach((v) => {
     g += `<line x1="${L}" x2="${W - R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/><text x="${L - 8}" y="${y(v) + 5}" text-anchor="end" font-size="13" fill="var(--muted)">${v}</text>`;
   });
-  const pts = rs.map((r, i) => [x(i), y(nota(r))]);
+  const pts = rs.map((r, i) => [x(i), y(notaDe(r))]);
   g += `<polyline points="${pts.map((p) => p.join(',')).join(' ')}" fill="none" stroke="var(--acc)" stroke-width="3" stroke-linejoin="round"/>`;
   const lab = W > 520 || rs.length < 6;
+  const rad = agr ? 4 : 6;
   pts.forEach((p, i) => {
-    const v = nota(rs[i]);
-    g += `<circle cx="${p[0]}" cy="${p[1]}" r="6" fill="${v >= 5 ? '#22c55e' : '#ef4444'}" stroke="var(--bg)" stroke-width="2"/>`;
+    const v = notaDe(rs[i]);
+    g += `<circle cx="${p[0]}" cy="${p[1]}" r="${rad}" fill="${v >= 5 ? '#22c55e' : '#ef4444'}" stroke="var(--bg)" stroke-width="2"/>`;
     if (lab && rs.length <= 20)
       g += `<text x="${p[0]}" y="${p[1] - 12}" text-anchor="middle" font-size="13" font-weight="800" fill="var(--ink)">${n1(v)}</text>`;
   });
-  if (W > 520 && rs.length <= 12)
+  if (!agr && W > 520 && rs.length <= 12)
     rs.forEach((r, i) => {
       g += `<text x="${x(i)}" y="${H - 10}" text-anchor="middle" font-size="12" fill="var(--muted)">${esc(fmtD((r.fecha || '').slice(0, 10)))}</text>`;
     });
+  if (agr)
+    g += `<text x="${L}" y="14" font-size="11" fill="var(--muted)">Cada punto es la media de ~${rs[0]._n} tests</text>`;
   s.innerHTML = g;
 }
 const chartRO = new ResizeObserver(drawChart);
