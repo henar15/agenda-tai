@@ -7,11 +7,11 @@
       "q": "Un array de dos dimensiones se llama…",
       "opts": [
         "Vector",
-        "Lista",
         "Matriz",
-        "Puntero"
+        "Registro",
+        "Tabla hash"
       ],
-      "c": 2,
+      "c": 1,
       "exp": "1 dimensión = vector; 2 dimensiones = matriz."
     },
     {
@@ -19,12 +19,12 @@
       "tipico": true,
       "q": "Una variable que almacena la dirección de memoria de otra variable es un…",
       "opts": [
-        "Puntero",
-        "Array",
+        "Índice",
         "Registro",
-        "Campo"
+        "Descriptor",
+        "Puntero"
       ],
-      "c": 0,
+      "c": 3,
       "exp": "Definición de puntero."
     },
     {
@@ -32,13 +32,13 @@
       "tipico": true,
       "q": "Un TAD se puede resumir como…",
       "opts": [
-        "Datos + memoria",
-        "Campos + registros",
-        "Punteros + índices",
-        "Valores + operaciones"
+        "Valores + operaciones",
+        "Datos + representación interna",
+        "Dominio + implementación",
+        "Tipos + estructuras"
       ],
-      "c": 3,
-      "exp": "TAD = valores + operaciones."
+      "c": 0,
+      "exp": "TAD = valores + operaciones, sin depender de su representación interna."
     },
     {
       "id": "ii3-04",
@@ -46,11 +46,11 @@
       "q": "La estructura LIFO es la…",
       "opts": [
         "Cola",
-        "Pila",
         "Bicola",
-        "Lista circular"
+        "Pila",
+        "Cola de prioridad"
       ],
-      "c": 1,
+      "c": 2,
       "exp": "Last In, First Out: pila."
     },
     {
@@ -59,12 +59,12 @@
       "q": "En una cola (FIFO)…",
       "opts": [
         "Sale primero el último que entró",
-        "Se inserta por ambos extremos",
+        "Se inserta y elimina por ambos extremos",
         "Sale primero el primero que entró",
-        "No hay orden"
+        "Sale primero el de mayor prioridad"
       ],
       "c": 2,
-      "exp": "First In, First Out."
+      "exp": "First In, First Out. Por ambos extremos es la bicola."
     },
     {
       "id": "ii3-06",
@@ -72,12 +72,12 @@
       "q": "En una lista circular…",
       "opts": [
         "El siguiente del último apunta al primero",
-        "No hay punteros",
-        "Cada nodo tiene dos hijos",
-        "Los elementos están contiguos en memoria"
+        "Cada nodo apunta al anterior y al siguiente",
+        "El anterior del primero apunta a nulo",
+        "El último nodo apunta a nulo como fin"
       ],
       "c": 0,
-      "exp": "Esa es su particularidad."
+      "exp": "Apuntar al anterior y al siguiente es la doblemente enlazada."
     },
     {
       "id": "ii3-07",
@@ -86,11 +86,11 @@
       "opts": [
         "Raíz, izquierdo, derecho",
         "Izquierdo, derecho, raíz",
-        "Nivel a nivel",
+        "Derecho, raíz, izquierdo",
         "Izquierdo, raíz, derecho"
       ],
       "c": 3,
-      "exp": "Inorden: la raíz en medio."
+      "exp": "Inorden: la raíz en medio. Preorden: raíz primero; postorden: raíz al final."
     },
     {
       "id": "ii3-08",
@@ -100,48 +100,48 @@
         "Raíz",
         "Hoja",
         "Rama",
-        "Padre"
+        "Interno"
       ],
       "c": 1,
-      "exp": "Las hojas están en los extremos."
+      "exp": "Raíz: no tiene padre; rama: no es raíz y tiene al menos un hijo."
     },
     {
       "id": "ii3-09",
       "tipico": true,
       "q": "La diferencia entre grado y orden de un árbol es que…",
       "opts": [
-        "Son sinónimos",
-        "El grado es el número total de nodos",
+        "El grado es el máximo de hijos que puede tener un nodo; el orden, los que tiene",
         "El orden es el máximo de hijos que puede tener un nodo; el grado, los que tiene",
-        "El orden es la altura del árbol"
+        "El orden es el número total de nodos; el grado, el máximo de hijos",
+        "El grado es la altura del árbol; el orden, su número de niveles"
       ],
-      "c": 2,
-      "exp": "El peso es el nº total de nodos."
+      "c": 1,
+      "exp": "El número total de nodos es el peso; la altura es el mayor nivel."
     },
     {
       "id": "ii3-10",
       "tipico": false,
       "q": "En Windows, el comando para cambiar atributos de un fichero es…",
       "opts": [
-        "ATTRIB",
         "CHMOD",
+        "ATTRIB",
         "CHATTR",
-        "SETATTR"
+        "CACLS"
       ],
-      "c": 0,
-      "exp": "chattr es de Linux; ATTRIB de Windows."
+      "c": 1,
+      "exp": "chmod y chattr son de Linux; CACLS cambia listas de control de acceso."
     },
     {
       "id": "ii3-11",
       "tipico": true,
       "q": "¿Qué sistema distingue entre mayúsculas y minúsculas en los nombres de fichero?",
       "opts": [
-        "Windows",
-        "Ninguno",
-        "Ambos",
-        "Unix/Linux"
+        "Unix/Linux, pero no Windows",
+        "Windows, pero no Unix/Linux",
+        "Ambos sistemas",
+        "Ninguno de los dos"
       ],
-      "c": 3,
+      "c": 0,
       "exp": "En Windows Ejemplo.txt = ejemplo.txt."
     },
     {
@@ -149,38 +149,38 @@
       "tipico": true,
       "q": "Que dos claves distintas den la misma dirección con la función hash se llama…",
       "opts": [
-        "Desborde",
+        "Desbordamiento",
+        "Sinónimo",
         "Colisión",
-        "Recursión",
-        "Fragmentación"
+        "Dispersión"
       ],
-      "c": 1,
-      "exp": "El registro nuevo se llama sinónimo."
+      "c": 2,
+      "exp": "El registro nuevo se llama sinónimo; la situación es la colisión."
     },
     {
       "id": "ii3-13",
       "tipico": false,
       "q": "Un índice primario es…",
       "opts": [
-        "Denso, con una entrada por registro",
-        "Sobre un campo no clave",
-        "No denso, con una entrada por bloque",
-        "Siempre multinivel"
+        "Denso, sobre un fichero ordenado por un campo clave",
+        "No denso, sobre un fichero ordenado por un campo clave",
+        "No denso, sobre un fichero ordenado por un campo no clave",
+        "Denso, sobre un campo que no es clave primaria"
       ],
-      "c": 2,
-      "exp": "Se construye sobre un fichero ordenado por la clave."
+      "c": 1,
+      "exp": "Una entrada por bloque. Sobre campo no clave ordenado es el de agrupamiento; sobre campo no clave primaria, el secundario."
     },
     {
       "id": "ii3-14",
       "tipico": true,
       "q": "En un árbol B+, los punteros a datos están…",
       "opts": [
-        "Solo en los nodos hoja",
         "En todos los nodos",
-        "Solo en la raíz",
-        "En ningún nodo"
+        "Solo en los nodos internos",
+        "En la raíz y en las hojas",
+        "Solo en los nodos hoja"
       ],
-      "c": 0,
+      "c": 3,
       "exp": "Es la diferencia con el árbol B."
     },
     {
@@ -188,12 +188,12 @@
       "tipico": false,
       "q": "La entrada «..» de un directorio hace referencia al…",
       "opts": [
-        "Directorio raíz",
         "Propio directorio",
-        "Directorio home",
-        "Directorio padre"
+        "Directorio raíz",
+        "Directorio padre",
+        "Directorio home"
       ],
-      "c": 3,
+      "c": 2,
       "exp": "«.» es el propio directorio."
     },
     {
@@ -201,39 +201,39 @@
       "tipico": true,
       "q": "¿Qué tipo de PDF está pensado para conservar documentos a largo plazo?",
       "opts": [
-        "PDF/X",
         "PDF/A",
+        "PDF/X",
         "PDF/UA",
         "PDF/E"
       ],
-      "c": 1,
-      "exp": "PDF/A: archivo; sin audio, vídeo, JavaScript ni cifrado."
+      "c": 0,
+      "exp": "PDF/X imprenta, PDF/UA accesibilidad, PDF/E ingeniería."
     },
     {
       "id": "ii3-17",
       "tipico": false,
-      "q": "El formato de Excel que permite guardar macros VBA es…",
+      "q": "El formato de Excel basado en XML que permite guardar macros VBA es…",
       "opts": [
         "XLSX",
+        "XLSB",
         "XLTX",
-        "XLSM",
-        "ODS"
+        "XLSM"
       ],
-      "c": 2,
-      "exp": "La M es de macros."
+      "c": 3,
+      "exp": "XLSB es binario y XLTX es plantilla; la M es de macros."
     },
     {
       "id": "ii3-18",
       "tipico": true,
       "q": "¿Cuál de estos formatos de audio es SIN pérdida?",
       "opts": [
-        "FLAC",
         "MP3",
         "AAC",
-        "WMA"
+        "FLAC",
+        "OGG"
       ],
-      "c": 0,
-      "exp": "Free Lossless Audio Codec."
+      "c": 2,
+      "exp": "Free Lossless Audio Codec. MP3, AAC y OGG son con pérdida."
     },
     {
       "id": "ii3-19",
@@ -241,24 +241,24 @@
       "q": "¿Qué formato de imagen es vectorial?",
       "opts": [
         "PNG",
+        "GIF",
         "JPEG",
-        "BMP",
         "SVG"
       ],
       "c": 3,
-      "exp": "Scalable Vector Graphics, estándar del W3C."
+      "exp": "Scalable Vector Graphics, estándar abierto del W3C."
     },
     {
       "id": "ii3-20",
       "tipico": false,
       "q": "H.264 también se conoce como…",
       "opts": [
-        "HEVC",
         "MPEG-4 AVC",
-        "AV1",
-        "DivX"
+        "HEVC",
+        "MPEG-2",
+        "VP9"
       ],
-      "c": 1,
+      "c": 0,
       "exp": "HEVC es H.265, su sucesor."
     },
     {
@@ -267,37 +267,37 @@
       "q": "La búsqueda binaria tiene una complejidad…",
       "opts": [
         "O(1)",
-        "O(n)",
         "O(log n)",
-        "O(n²)"
+        "O(n)",
+        "O(n log n)"
       ],
-      "c": 2,
-      "exp": "Descarta la mitad en cada paso."
+      "c": 1,
+      "exp": "Descarta la mitad en cada paso; la secuencial es O(n)."
     },
     {
       "id": "ii3-22",
       "tipico": true,
-      "q": "¿Cuál de estos algoritmos de ordenación es recursivo?",
+      "q": "Según el tema, ¿cuál de estos algoritmos de ordenación es recursivo?",
       "opts": [
-        "Quicksort",
-        "Burbuja",
-        "Selección",
-        "Shellsort"
+        "Shellsort",
+        "Inserción",
+        "Mergesort",
+        "Selección"
       ],
-      "c": 0,
-      "exp": "Quicksort (Hoare) usa divide y vencerás."
+      "c": 2,
+      "exp": "Recursivos: Quicksort, Mergesort, Binsort, Radixsort. Shellsort, inserción y selección son iterativos."
     },
     {
       "id": "ii3-23",
       "tipico": false,
       "q": "Un algoritmo de ordenación estable…",
       "opts": [
-        "Siempre es O(n log n)",
-        "No usa memoria extra",
-        "Es siempre recursivo",
-        "Mantiene el orden original de los elementos iguales"
+        "Tiene el mismo coste en el caso peor y en el promedio",
+        "Mantiene el orden original de los elementos iguales",
+        "No necesita memoria adicional para ordenar",
+        "Termina antes si el vector ya está ordenado"
       ],
-      "c": 3,
+      "c": 1,
       "exp": "Ej.: {b, A, c, a} → {A, a, b, c}."
     },
     {
@@ -305,13 +305,13 @@
       "tipico": true,
       "q": "El algoritmo de Dijkstra sirve para…",
       "opts": [
-        "Ordenar un vector",
-        "Hallar el camino más corto en un grafo con pesos",
-        "Comprimir datos",
-        "Recorrer un árbol en amplitud"
+        "Hallar el camino más corto desde un vértice en un grafo con pesos",
+        "Hallar el árbol recubridor mínimo de un grafo con pesos",
+        "Recorrer un grafo nivel a nivel desde un vértice",
+        "Asignar códigos más cortos a los símbolos más frecuentes"
       ],
-      "c": 1,
-      "exp": "Es un algoritmo voraz."
+      "c": 0,
+      "exp": "Árbol recubridor mínimo: Kruskal y Prim; códigos cortos: Huffman."
     },
     {
       "id": "ii3-25",
@@ -319,12 +319,142 @@
       "q": "Los diagramas de Nassi-Shneiderman también se llaman diagramas de…",
       "opts": [
         "Gantt",
-        "Venn",
         "Chapin",
-        "Pert"
+        "Warnier",
+        "Jackson"
+      ],
+      "c": 1,
+      "exp": "Son una forma de representar algoritmos."
+    },
+    {
+      "id": "ii3-26",
+      "tipico": true,
+      "q": "Una bicola permite…",
+      "opts": [
+        "Insertar por un extremo y eliminar por el otro",
+        "Insertar y eliminar solo por la cima",
+        "Insertar en cualquier posición con coste constante",
+        "Insertar y eliminar por ambos extremos con coste constante"
+      ],
+      "c": 3,
+      "exp": "Por un extremo y salir por el otro es la cola; solo por la cima, la pila."
+    },
+    {
+      "id": "ii3-27",
+      "tipico": true,
+      "q": "¿Qué recorrido de un árbol es iterativo según el tema?",
+      "opts": [
+        "Preorden",
+        "Inorden",
+        "Postorden",
+        "En amplitud"
+      ],
+      "c": 3,
+      "exp": "Los de profundidad (pre, in y postorden) son recursivos."
+    },
+    {
+      "id": "ii3-28",
+      "tipico": true,
+      "q": "Un índice de agrupamiento tiene…",
+      "opts": [
+        "Una entrada por cada registro",
+        "Una entrada por cada bloque",
+        "Una entrada por cada valor distinto del campo",
+        "Una entrada por cada nivel del índice"
       ],
       "c": 2,
-      "exp": "Son una forma de representar algoritmos."
+      "exp": "Por cada registro es un índice denso; por bloque, el primario."
+    },
+    {
+      "id": "ii3-29",
+      "tipico": true,
+      "q": "¿Cuál es el orden correcto de menor a mayor complejidad?",
+      "opts": [
+        "O(1) < O(n) < O(log n) < O(n log n)",
+        "O(1) < O(log n) < O(n) < O(n log n)",
+        "O(log n) < O(1) < O(n) < O(n log n)",
+        "O(1) < O(log n) < O(n log n) < O(n)"
+      ],
+      "c": 1,
+      "exp": "Después vienen O(n²), exponencial y O(n!)."
+    },
+    {
+      "id": "ii3-30",
+      "tipico": true,
+      "q": "Los algoritmos de Kruskal y Prim sirven para…",
+      "opts": [
+        "Hallar el árbol recubridor mínimo",
+        "Hallar el camino más corto",
+        "Recorrer el grafo en profundidad",
+        "Detectar ciclos en un grafo"
+      ],
+      "c": 0,
+      "exp": "El camino más corto es Dijkstra."
+    },
+    {
+      "id": "ii3-31",
+      "tipico": true,
+      "q": "¿Qué estructura de control ejecuta su cuerpo al menos una vez?",
+      "opts": [
+        "WHILE",
+        "FOR",
+        "REPEAT-UNTIL",
+        "IF-THEN-ELSE"
+      ],
+      "c": 2,
+      "exp": "Con WHILE el cuerpo puede no ejecutarse nunca."
+    },
+    {
+      "id": "ii3-32",
+      "tipico": true,
+      "q": "GZip, el compresor típico de UNIX/Linux…",
+      "opts": [
+        "Archiva pero no comprime: se combina con tar",
+        "Comprime pero no archiva: se combina con tar",
+        "Comprime con pérdida y no archiva",
+        "Es propietario y archiva varios ficheros"
+      ],
+      "c": 1,
+      "exp": "Es sin pérdida; RAR es el propietario."
+    },
+    {
+      "id": "ii3-33",
+      "tipico": true,
+      "q": "En GNU/Linux, el atributo «i» (chattr +i) hace que el fichero sea…",
+      "opts": [
+        "Inmutable",
+        "Oculto",
+        "Solo de anexado",
+        "Comprimido"
+      ],
+      "c": 0,
+      "exp": "No se puede modificar, borrar ni renombrar; solo root lo cambia. «a» es solo anexado."
+    },
+    {
+      "id": "ii3-34",
+      "tipico": true,
+      "q": "JPEG comprime…",
+      "opts": [
+        "Sin pérdida, mediante la transformada del coseno discreta",
+        "Con pérdida, mediante la codificación LZW",
+        "Con pérdida, mediante la transformada del coseno discreta",
+        "Sin pérdida, mediante la codificación Huffman"
+      ],
+      "c": 2,
+      "exp": "Pierde información de color y usa el parámetro Q."
+    },
+    {
+      "id": "ii3-35",
+      "tipico": true,
+      "q": "Shellsort es una mejora del método de…",
+      "opts": [
+        "La burbuja",
+        "Inserción directa",
+        "Selección directa",
+        "Quicksort"
+      ],
+      "c": 1,
+      "exp": "Compara elementos separados por un incremento que se reduce hasta 1."
     }
   ]
 }

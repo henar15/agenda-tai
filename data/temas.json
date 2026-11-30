@@ -157,6 +157,7 @@
     "id": "II-3",
     "bloque": "II",
     "codigo": "II.3",
+    "dificil": true,
     "orden": 3,
     "titulo": "Tipos abstractos y estructuras de datos, organización de ficheros, algoritmos y formatos",
     "semana": "2027-02-01",
