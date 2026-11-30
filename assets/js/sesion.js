@@ -230,20 +230,28 @@ function opcionesTarjeta(c, tema) {
   mut.concat(conf).forEach(add);
   // 3) solo si no hay nada mejor: respuestas de tarjetas del tema que se parecen
   if (dist.length < 3) {
+    // misma «forma» que la buena: si la correcta no tiene número ni es una referencia legal
+    // (art./título/ley/capítulo), una falsa con eso se delata a la legua.
+    const esRef = (x) => /\b(art(?:\.|í?culo)?s?\.?|t[ií]tulo|cap[ií]tulo|ley)\b/i.test(x);
+    const esNum = (x) => /\d/.test(x);
+    const forma = (x) => (esNum(x) ? 'num' : esRef(x) ? 'ref' : 'desc');
+    const formaBuena = forma(c.a);
     const mio = new Set(toks(c.q + ' ' + c.a).filter((w) => w.length > 3 && !STOP.has(w)));
     const len = base.length;
-    (S.cards[tema] || [])
+    const candidatas = (S.cards[tema] || [])
       .filter((x) => x.id !== c.id && plain(x.a).length < 180)
       .map((x) => ({
         x,
+        mismaForma: forma(x.a) === formaBuena,
         p:
           toks(x.q + ' ' + x.a).filter((w) => mio.has(w)).length * 2 -
           Math.abs(plain(x.a).length - len) / 25 +
-          (/\d/.test(x.a) === /\d/.test(c.a) ? 1 : 0) +
           Math.random(),
       }))
-      .sort((a, b) => b.p - a.p)
-      .forEach(({ x }) => add(x.a));
+      .sort((a, b) => b.p - a.p);
+    // primero solo las de la misma forma; si no llegan a 3, se completa con el resto
+    candidatas.filter((c) => c.mismaForma).forEach(({ x }) => add(x.a));
+    candidatas.forEach(({ x }) => add(x.a));
   }
   return shuffle([{ a: c.a, ok: true }].concat(dist.map((a) => ({ a, ok: false }))));
 }
