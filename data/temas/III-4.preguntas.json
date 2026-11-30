@@ -6,91 +6,91 @@
       "tipico": true,
       "q": "Los tres elementos fundamentales de un objeto son…",
       "opts": [
+        "Estado, interfaz e identidad",
+        "Clase, comportamiento e identidad",
         "Estado, comportamiento e identidad",
-        "Clase, método y mensaje",
-        "Atributo, herencia y polimorfismo",
-        "Nombre, tipo y valor"
+        "Estado, comportamiento y herencia"
       ],
-      "c": 0,
-      "exp": "Estado, comportamiento e identidad."
+      "c": 2,
+      "exp": "Estado, comportamiento e identidad. La interfaz, la clase o la herencia no son elementos del objeto."
     },
     {
       "id": "iii4-02",
       "tipico": false,
-      "q": "El conjunto de valores de los atributos de un objeto en un instante es su…",
+      "q": "El conjunto de valores de los atributos de un objeto en un instante concreto es su…",
       "opts": [
         "Identidad",
-        "Comportamiento",
         "Estado",
-        "Interfaz"
+        "Interfaz",
+        "Comportamiento"
       ],
-      "c": 2,
-      "exp": "El estado es dinámico y cambia con el tiempo."
+      "c": 1,
+      "exp": "El estado es dinámico. La identidad distingue al objeto aunque tenga los mismos valores que otro."
     },
     {
       "id": "iii4-03",
       "tipico": true,
       "q": "En POO, objeto e instancia son…",
       "opts": [
-        "Conceptos opuestos",
-        "Sinónimos",
-        "Una instancia es una clase",
-        "Un objeto es una plantilla"
+        "Conceptos distintos: la instancia es la plantilla del objeto",
+        "Conceptos distintos: el objeto es la plantilla de la instancia",
+        "Sinónimos solo cuando la clase es abstracta",
+        "Sinónimos"
       ],
-      "c": 1,
-      "exp": "Una instancia es un objeto concreto de una clase."
+      "c": 3,
+      "exp": "Objeto e instancia son sinónimos; la plantilla es la clase (y una clase abstracta no se instancia)."
     },
     {
       "id": "iii4-04",
       "tipico": false,
-      "q": "Un mensaje en POO…",
+      "q": "Un mensaje en POO consiste en…",
       "opts": [
-        "Crea una clase nueva",
-        "Define un atributo",
-        "Destruye un objeto",
-        "Invoca un método de un objeto"
+        "Crear una instancia nueva de la clase destino",
+        "Invocar un método del objeto destino con sus argumentos",
+        "Definir un atributo público en el objeto destino",
+        "Heredar un método de la superclase del objeto destino"
       ],
-      "c": 3,
-      "exp": "El mensaje invoca el método que realiza la acción."
+      "c": 1,
+      "exp": "Partes del mensaje: objeto destino, método y argumentos."
     },
     {
       "id": "iii4-05",
       "tipico": true,
-      "q": "Una clase que puede tener dos o más superclases usa…",
+      "q": "Una clase que tiene dos o más superclases directas usa…",
       "opts": [
+        "Herencia múltiple",
         "Herencia simple",
-        "Especialización",
-        "Composición",
-        "Herencia múltiple"
+        "Herencia jerárquica",
+        "Especialización transitiva"
       ],
-      "c": 3,
-      "exp": "Herencia múltiple (C++, Python…); no todos los lenguajes la ofrecen."
+      "c": 0,
+      "exp": "Herencia múltiple (puede causar conflicto de nombres). Simple = una sola superclase."
     },
     {
       "id": "iii4-06",
       "tipico": true,
       "q": "Que un mismo mensaje provoque conductas distintas según el objeto que lo recibe es…",
       "opts": [
-        "Polimorfismo",
         "Abstracción",
-        "Encapsulamiento",
-        "Cohesión"
+        "Sobrecarga",
+        "Polimorfismo",
+        "Enlace estático"
       ],
-      "c": 0,
-      "exp": "Polimorfismo: 'encender' un PC, una cerilla, una lámpara…"
+      "c": 2,
+      "exp": "Polimorfismo. La sobrecarga deriva de él, pero es otra cosa: mismo nombre con distintos parámetros."
     },
     {
       "id": "iii4-07",
       "tipico": true,
-      "q": "Tener varios métodos con el mismo nombre y distintos parámetros es…",
+      "q": "Tener varios métodos con el mismo nombre y distinto número o tipo de parámetros es…",
       "opts": [
-        "Agregación",
-        "Herencia",
+        "Sobrescritura (redefinición)",
+        "Enlace dinámico",
         "Sobrecarga",
-        "Enlace estático"
+        "Especialización"
       ],
       "c": 2,
-      "exp": "La sobrecarga deriva del polimorfismo."
+      "exp": "Sobrecarga; la sobrescritura redefine en la subclase un método con la misma firma."
     },
     {
       "id": "iii4-08",
@@ -98,129 +98,129 @@
       "q": "Un buen diseño de software busca…",
       "opts": [
         "Alto acoplamiento y alta cohesión",
-        "Bajo acoplamiento y alta cohesión",
         "Bajo acoplamiento y baja cohesión",
-        "Alto acoplamiento y baja cohesión"
+        "Alto acoplamiento y baja cohesión",
+        "Bajo acoplamiento y alta cohesión"
       ],
-      "c": 1,
-      "exp": "Módulos poco dependientes y muy centrados en una tarea."
+      "c": 3,
+      "exp": "Regla de oro: bajo acoplamiento (poca interdependencia) y alta cohesión."
     },
     {
       "id": "iii4-09",
       "tipico": false,
       "q": "El modificador que permite el acceso desde la propia clase, el mismo paquete y las subclases es…",
       "opts": [
+        "default (sin modificador)",
         "protected",
-        "private",
         "public",
-        "default"
+        "private"
       ],
-      "c": 0,
-      "exp": "protected; default no incluye subclases de otros paquetes."
+      "c": 1,
+      "exp": "protected: clase, paquete y subclases. default: solo clase y paquete. private: solo la clase."
     },
     {
       "id": "iii4-10",
       "tipico": true,
-      "q": "Si al destruir el todo se destruyen también las partes, la relación es de…",
+      "q": "Si al destruir el todo se destruyen también las partes, y estas no se comparten, la relación es de…",
       "opts": [
-        "Asociación",
         "Agregación",
-        "Composición",
-        "Dependencia"
+        "Asociación",
+        "Dependencia",
+        "Composición"
       ],
-      "c": 2,
-      "exp": "Composición: rombo relleno; las partes no se comparten."
+      "c": 3,
+      "exp": "Composición (rombo relleno). En la agregación las partes sobreviven y pueden compartirse."
     },
     {
       "id": "iii4-11",
       "tipico": false,
       "q": "En UML la agregación se representa con…",
       "opts": [
-        "Un rombo relleno",
-        "Un rombo hueco",
-        "Un triángulo",
-        "Una flecha discontinua"
+        "Un rombo relleno en el extremo del todo",
+        "Un rombo hueco en el extremo de la parte",
+        "Un rombo hueco en el extremo del todo",
+        "Un triángulo hueco en el extremo del todo"
       ],
-      "c": 1,
-      "exp": "Rombo hueco en el 'todo'; la composición, rombo relleno."
+      "c": 2,
+      "exp": "Agregación: rombo hueco junto al todo. Rombo relleno = composición; triángulo = generalización."
     },
     {
       "id": "iii4-12",
       "tipico": false,
-      "q": "La recolección de basura…",
+      "q": "Sobre la recolección de basura, es correcto que…",
       "opts": [
-        "La hace el programador a mano en Java",
-        "Borra las clases no usadas",
-        "Existe de serie en C++",
-        "Destruye automáticamente los objetos sin referencias"
+        "Destruye automáticamente los objetos sin referencias y existe de serie en C++",
+        "La invoca obligatoriamente el programador para liberar objetos en Java",
+        "Destruye automáticamente los objetos sin referencias y libera su memoria",
+        "Destruye automáticamente las clases que no se han instanciado"
       ],
-      "c": 3,
-      "exp": "El entorno libera la memoria de objetos sin referencias."
+      "c": 2,
+      "exp": "Libera la memoria de objetos sin referencias. C++ no la tiene de serie."
     },
     {
       "id": "iii4-13",
       "tipico": true,
-      "q": "El libro de los patrones GoF (1994) recoge…",
+      "q": "El libro Design Patterns de la «Banda de los Cuatro» (GoF), de 1994, recoge…",
       "opts": [
-        "12 patrones",
-        "7 patrones",
-        "32 patrones",
-        "23 patrones"
+        "21 patrones",
+        "24 patrones",
+        "23 patrones",
+        "26 patrones"
       ],
-      "c": 3,
+      "c": 2,
       "exp": "Gamma, Helm, Johnson y Vlissides: 23 patrones."
     },
     {
       "id": "iii4-14",
       "tipico": true,
-      "q": "¿Cuál de estos patrones es de creación?",
+      "q": "¿Cuál de estos patrones GoF es de creación?",
       "opts": [
-        "Singleton",
-        "Observer",
-        "Facade",
-        "Proxy"
+        "Proxy",
+        "Flyweight",
+        "Memento",
+        "Prototype"
       ],
-      "c": 0,
-      "exp": "Singleton es de creación; Facade y Proxy, estructurales; Observer, de comportamiento."
+      "c": 3,
+      "exp": "Prototype es de creación; Proxy y Flyweight, estructurales; Memento, de comportamiento."
     },
     {
       "id": "iii4-15",
       "tipico": true,
       "q": "El patrón que hace que dos interfaces incompatibles trabajen juntas es…",
       "opts": [
-        "Composite",
         "Bridge",
+        "Facade",
         "Adapter",
-        "Flyweight"
+        "Decorator"
       ],
       "c": 2,
-      "exp": "Adapter (Wrapper) convierte una interfaz en la que espera el cliente."
+      "exp": "Adapter (Wrapper). Facade simplifica un sistema complejo; Bridge desacopla abstracción e implementación."
     },
     {
       "id": "iii4-16",
       "tipico": true,
       "q": "Desacoplar una abstracción de su implementación para que varíen de forma independiente es el patrón…",
       "opts": [
-        "Decorator",
         "Bridge",
-        "Facade",
-        "Prototype"
+        "Adapter",
+        "Strategy",
+        "Abstract Factory"
       ],
-      "c": 1,
-      "exp": "Bridge, también llamado Handle/Body."
+      "c": 0,
+      "exp": "Bridge (Handle/Body). Adapter compatibiliza interfaces; Strategy elige algoritmo en ejecución."
     },
     {
       "id": "iii4-17",
       "tipico": false,
       "q": "El patrón que notifica a todos los dependientes cuando un objeto cambia de estado es…",
       "opts": [
+        "Mediator",
         "Observer",
         "Memento",
-        "Strategy",
-        "State"
+        "Chain of Responsibility"
       ],
-      "c": 0,
-      "exp": "Observer: dependencia uno-a-muchos."
+      "c": 1,
+      "exp": "Observer: dependencia uno-a-muchos. Memento permite volver a estados anteriores."
     },
     {
       "id": "iii4-18",
@@ -229,89 +229,206 @@
       "opts": [
         "Builder",
         "Factory Method",
-        "Prototype",
-        "Singleton"
+        "Abstract Factory",
+        "Prototype"
       ],
-      "c": 2,
-      "exp": "Prototype."
+      "c": 3,
+      "exp": "Prototype clona. Builder construye objetos complejos; Factory Method delega en subclases."
     },
     {
       "id": "iii4-19",
       "tipico": false,
       "q": "GRASP fue propuesto por…",
       "opts": [
-        "Grady Booch",
+        "Erich Gamma",
         "Craig Larman",
-        "Kent Beck",
-        "Erich Gamma"
+        "Ward Cunningham",
+        "Kent Beck"
       ],
       "c": 1,
-      "exp": "Craig Larman: patrones de asignación de responsabilidades."
+      "exp": "Craig Larman. Gamma es del GoF; Cunningham y Beck, pioneros de los patrones de interacción."
     },
     {
       "id": "iii4-20",
       "tipico": true,
       "q": "Sobre UML, es FALSO que…",
       "opts": [
-        "Lo respalda el OMG",
-        "Es un lenguaje gráfico de modelado",
+        "Está respaldado por el OMG",
         "Lo crearon Rumbaugh, Booch y Jacobson",
-        "Es un lenguaje de programación"
+        "Es un lenguaje gráfico de programación",
+        "Su última versión es la 2.5.1, de 2017"
       ],
-      "c": 3,
-      "exp": "UML no es un lenguaje de programación."
+      "c": 2,
+      "exp": "UML es un lenguaje gráfico de modelado, no de programación."
     },
     {
       "id": "iii4-21",
       "tipico": false,
       "q": "Los mecanismos de extensión de UML son…",
       "opts": [
-        "Clases, objetos y paquetes",
-        "Elementos, relaciones y diagramas",
-        "Include, extend y generalización",
-        "Estereotipos, valores etiquetados y restricciones"
+        "Estereotipos, valores etiquetados y restricciones",
+        "Estereotipos, notas y restricciones",
+        "Estereotipos, valores etiquetados e interfaces",
+        "Paquetes, valores etiquetados y restricciones"
       ],
-      "c": 3,
+      "c": 0,
       "exp": "Estereotipos, valores etiquetados y restricciones."
     },
     {
       "id": "iii4-22",
       "tipico": true,
-      "q": "¿Cuál es un diagrama UML estructural?",
+      "q": "¿Cuál de estos diagramas UML es estructural?",
       "opts": [
-        "Diagrama de paquetes",
-        "Diagrama de casos de uso",
-        "Diagrama de secuencia",
-        "Diagrama de actividades"
+        "Diagrama de comunicación",
+        "Diagrama de temporización",
+        "Diagrama de perfil",
+        "Diagrama de máquina de estados"
       ],
-      "c": 0,
-      "exp": "Paquetes es estructural; los otros, de comportamiento."
+      "c": 2,
+      "exp": "Perfil es estructural; comunicación, temporización y máquina de estados son de comportamiento."
     },
     {
       "id": "iii4-23",
       "tipico": false,
       "q": "El diagrama UML que destaca el orden temporal de los mensajes es el de…",
       "opts": [
-        "Clases",
-        "Componentes",
         "Secuencia",
-        "Objetos"
+        "Comunicación",
+        "Actividades",
+        "Máquina de estados"
       ],
-      "c": 2,
-      "exp": "Secuencia: ordenación temporal de los mensajes."
+      "c": 0,
+      "exp": "Secuencia: orden temporal. Comunicación (colaboración): mensajes entre objetos numerados."
     },
     {
       "id": "iii4-24",
       "tipico": true,
       "q": "Las fases de RUP son…",
       "opts": [
-        "Análisis, diseño, código y pruebas",
+        "Iniciación, construcción, elaboración y transición",
         "Iniciación, elaboración, construcción y transición",
-        "Planificación, ejecución, control y cierre",
-        "Requisitos, diseño, implantación y mantenimiento"
+        "Iniciación, elaboración, construcción e implantación",
+        "Concepción, análisis, construcción y transición"
       ],
       "c": 1,
-      "exp": "Iniciación, elaboración, construcción y transición."
+      "exp": "Iniciación, elaboración, construcción y transición, en ese orden."
+    },
+    {
+      "id": "iii4-25",
+      "tipico": false,
+      "q": "El paradigma que describe qué calcular sin indicar cómo, sin sentencia de asignación y con variables inmutables, es el…",
+      "opts": [
+        "Imperativo",
+        "Estructurado",
+        "Orientado a objetos",
+        "Declarativo"
+      ],
+      "c": 3,
+      "exp": "Paradigma declarativo."
+    },
+    {
+      "id": "iii4-26",
+      "tipico": true,
+      "q": "El orden correcto de las etapas para modelar un sistema orientado a objetos es…",
+      "opts": [
+        "Identificar clases, agrupar objetos, identificar relaciones, definir atributos y operaciones",
+        "Identificar objetos, identificar relaciones, agruparlos en clases, definir atributos y operaciones",
+        "Identificar objetos, agruparlos en clases, definir atributos y operaciones, identificar relaciones",
+        "Identificar objetos, agruparlos en clases, identificar relaciones, definir atributos y operaciones"
+      ],
+      "c": 2,
+      "exp": "1º objetos, 2º clases, 3º atributos y operaciones, 4º relaciones."
+    },
+    {
+      "id": "iii4-27",
+      "tipico": true,
+      "q": "Decidir en tiempo de ejecución qué método se invoca al recibir un mensaje se denomina…",
+      "opts": [
+        "Enlace estático",
+        "Enlace dinámico",
+        "Sobrecarga",
+        "Instanciación"
+      ],
+      "c": 1,
+      "exp": "Enlace dinámico o tardío."
+    },
+    {
+      "id": "iii4-28",
+      "tipico": true,
+      "q": "El patrón que añade funcionalidades a un objeto dinámicamente, por composición y no por herencia, es…",
+      "opts": [
+        "Decorator",
+        "Composite",
+        "Proxy",
+        "Adapter"
+      ],
+      "c": 0,
+      "exp": "Decorator. Composite organiza en árbol; Proxy controla el acceso."
+    },
+    {
+      "id": "iii4-29",
+      "tipico": true,
+      "q": "En los casos de uso, la relación que inserta comportamiento solo en ciertas condiciones es…",
+      "opts": [
+        "include",
+        "generalización",
+        "asociación",
+        "extend"
+      ],
+      "c": 3,
+      "exp": "extend; include incluye siempre a otro caso de uso. Ambas con flecha discontinua."
+    },
+    {
+      "id": "iii4-30",
+      "tipico": true,
+      "q": "El patrón que crea familias de objetos relacionados sin mezclarlas es…",
+      "opts": [
+        "Factory Method",
+        "Builder",
+        "Abstract Factory",
+        "Prototype"
+      ],
+      "c": 2,
+      "exp": "Abstract Factory (p. ej., ventanas, menús y botones del mismo estilo)."
+    },
+    {
+      "id": "iii4-31",
+      "tipico": false,
+      "q": "En GRASP, asignar una responsabilidad a la clase que tiene la información necesaria para cumplirla es el patrón…",
+      "opts": [
+        "Controlador",
+        "Experto en información",
+        "Creador",
+        "Bajo acoplamiento"
+      ],
+      "c": 1,
+      "exp": "Experto en información. Controlador recibe eventos; Creador decide quién crea instancias."
+    },
+    {
+      "id": "iii4-32",
+      "tipico": true,
+      "q": "Las cuatro relaciones de UML son dependencia, asociación, generalización y…",
+      "opts": [
+        "agregación",
+        "composición",
+        "especialización",
+        "implementación"
+      ],
+      "c": 3,
+      "exp": "Dependencia, asociación, generalización e implementación."
+    },
+    {
+      "id": "iii4-33",
+      "tipico": false,
+      "q": "¿Cuál de estos lenguajes se considera orientado a objetos puro?",
+      "opts": [
+        "C++",
+        "Smalltalk",
+        "Java",
+        "Ada"
+      ],
+      "c": 1,
+      "exp": "Smalltalk (y Scala). Java y C++ tienen tipos primitivos que no son objetos."
     }
   ]
 }

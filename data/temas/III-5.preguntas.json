@@ -6,10 +6,10 @@
       "tipico": true,
       "q": "En el desarrollo basado en componentes, la composición tardía es la que se realiza…",
       "opts": [
-        "Antes de diseñar el componente",
+        "Antes de compilar el componente",
         "Después de compilar el componente",
         "Durante la compilación del componente",
-        "Al final de la vida útil del sistema"
+        "Durante el diseño de la interfaz del componente"
       ],
       "c": 1,
       "exp": "Se hace en un tiempo posterior a la compilación."
@@ -19,25 +19,25 @@
       "tipico": true,
       "q": "La especificación añadida a la interfaz de un componente que fija sus condiciones de uso es el…",
       "opts": [
+        "Manifiesto",
+        "Descriptor de despliegue",
         "Contrato",
-        "Descriptor",
-        "Evento",
-        "Manifiesto"
+        "Evento"
       ],
-      "c": 0,
-      "exp": "Es el contrato entre clientes y proveedores."
+      "c": 2,
+      "exp": "El contrato fija condiciones de uso e implementación. El descriptor de despliegue es un XML de Java EE."
     },
     {
       "id": "iii5-03",
       "tipico": false,
       "q": "¿Cuál NO es uno de los tres nuevos tipos de polimorfismo del DSBC?",
       "opts": [
-        "Reemplazabilidad",
+        "Polimorfismo por sobrecarga",
         "Polimorfismo paramétrico",
         "Polimorfismo acotado",
-        "Polimorfismo ad hoc por sobrecarga"
+        "Reemplazabilidad (inclusión)"
       ],
-      "c": 3,
+      "c": 0,
       "exp": "Los tres son reemplazabilidad, paramétrico y acotado."
     },
     {
@@ -45,103 +45,103 @@
       "tipico": false,
       "q": "La definición formal de componente como unidad de composición independiente en tiempo y espacio se debe a…",
       "opts": [
-        "Booch (1991)",
-        "Gamma (1994)",
-        "Szyperski (1998)",
-        "Beck (2000)"
+        "Booch (1998)",
+        "Szyperski (1994)",
+        "Gamma (1998)",
+        "Szyperski (1998)"
       ],
-      "c": 2,
-      "exp": "Szyperski, 1998."
+      "c": 3,
+      "exp": "Szyperski, 1998. Gamma publicó Design Patterns en 1994."
     },
     {
       "id": "iii5-05",
       "tipico": true,
       "q": "Los dos componentes que proporcionan todas las plataformas Java son…",
       "opts": [
-        "El compilador y el depurador",
+        "La JVM y el JDK",
         "La JVM y la API",
-        "El JDK y el IDE",
-        "El servidor de aplicaciones y el contenedor"
+        "El JRE y el compilador javac",
+        "El JDK y la API"
       ],
       "c": 1,
-      "exp": "Máquina virtual + API."
+      "exp": "Máquina virtual (JVM) + API."
     },
     {
       "id": "iii5-06",
       "tipico": true,
       "q": "La plataforma Java pensada para dispositivos pequeños como móviles es…",
       "opts": [
-        "Java ME",
-        "Java EE",
         "Java SE",
-        "Java FX"
+        "Java FX",
+        "Java ME",
+        "Java EE"
       ],
-      "c": 0,
-      "exp": "Java ME (Micro Edition)."
+      "c": 2,
+      "exp": "Java ME (Micro Edition): API y JVM reducidas, subconjunto de Java SE."
     },
     {
       "id": "iii5-07",
       "tipico": true,
       "q": "¿Qué organización gestiona Java EE desde 2018 con el nombre de Jakarta EE?",
       "opts": [
-        "Oracle",
+        "Fundación Eclipse",
         "Apache Software Foundation",
-        "Sun Microsystems",
-        "Fundación Eclipse"
+        "Oracle",
+        "Linux Foundation"
       ],
-      "c": 3,
-      "exp": "La Fundación Eclipse; Oracle tiene la marca Java."
+      "c": 0,
+      "exp": "Fundación Eclipse (24/04/2018); Oracle conserva la marca Java."
     },
     {
       "id": "iii5-08",
       "tipico": true,
       "q": "El cambio más destacado de Jakarta EE 9 fue…",
       "opts": [
-        "Eliminar los EJB",
-        "Abandonar los servlets",
+        "Renombrar los paquetes jakarta.* a javax.*",
         "Renombrar los paquetes javax.* a jakarta.*",
-        "Pasar a licencia propietaria"
+        "Renombrar los paquetes java.* a jakarta.*",
+        "Renombrar los paquetes javax.* a eclipse.*"
       ],
-      "c": 2,
-      "exp": "javax.* pasa a jakarta.*"
+      "c": 1,
+      "exp": "javax.* pasa a jakarta.* (noviembre de 2020)."
     },
     {
       "id": "iii5-09",
       "tipico": false,
       "q": "El TCK de una especificación Jakarta sirve para…",
       "opts": [
-        "Compilar el código",
+        "Describir formalmente una especificación propuesta",
+        "Proporcionar la implementación compatible de referencia",
         "Probar que una implementación cumple la especificación",
-        "Desplegar aplicaciones en la nube",
-        "Gestionar paquetes"
+        "Definir la API que deben ofrecer las implementaciones"
       ],
-      "c": 1,
-      "exp": "Kit de compatibilidad tecnológica."
+      "c": 2,
+      "exp": "TCK = kit de compatibilidad. La propuesta formal es la JSR; la API va en el documento de especificación."
     },
     {
       "id": "iii5-10",
       "tipico": true,
       "q": "En la arquitectura Java EE, los EJB se sitúan en el nivel…",
       "opts": [
-        "De negocio",
         "Web",
         "De cliente",
-        "Del sistema de información"
+        "Del sistema de información",
+        "De negocio"
       ],
-      "c": 0,
-      "exp": "La lógica de negocio va en EJB."
+      "c": 3,
+      "exp": "EJB en el nivel de negocio; servlets/JSP en el web; JDBC/JPA en el del sistema de información."
     },
     {
       "id": "iii5-11",
       "tipico": false,
       "q": "Los servlets y las JSP pertenecen al nivel…",
       "opts": [
-        "Del sistema de información",
         "De negocio",
+        "Web",
         "De cliente",
-        "Web"
+        "Del sistema de información"
       ],
-      "c": 3,
+      "c": 1,
       "exp": "Nivel web."
     },
     {
@@ -149,25 +149,25 @@
       "tipico": true,
       "q": "¿Qué contenedores Java EE se ejecutan en el cliente, sin servidor de aplicaciones?",
       "opts": [
-        "EJB y web",
-        "Web y applet",
         "Aplicación cliente y applet",
-        "EJB y aplicación cliente"
+        "Web y applet",
+        "EJB y aplicación cliente",
+        "EJB y web"
       ],
-      "c": 2,
-      "exp": "Aplicación cliente y applet."
+      "c": 0,
+      "exp": "Aplicación cliente y applet en el cliente; EJB y web en el servidor."
     },
     {
       "id": "iii5-13",
       "tipico": false,
       "q": "Un descriptor de despliegue es…",
       "opts": [
-        "Un fichero .class compilado",
-        "Un fichero XML que describe los componentes",
-        "Un paquete .nupkg",
-        "Una anotación en el código"
+        "Un fichero JSON que describe los componentes de la aplicación",
+        "Un fichero de propiedades que configura el servidor de aplicaciones",
+        "Un fichero XML que describe los componentes de la aplicación",
+        "Un fichero XML que describe las tablas de la base de datos"
       ],
-      "c": 1,
+      "c": 2,
       "exp": "Fichero XML."
     },
     {
@@ -175,12 +175,12 @@
       "tipico": false,
       "q": "En Java, ¿cuántos bytes ocupa un int?",
       "opts": [
-        "4",
-        "2",
-        "1",
-        "8"
+        "2 bytes",
+        "8 bytes",
+        "4 bytes",
+        "1 byte"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "byte 1, short 2, int 4, long 8."
     },
     {
@@ -190,24 +190,24 @@
       "opts": [
         "JAAS",
         "JTS",
-        "JPA",
+        "JMS",
         "JNDI"
       ],
       "c": 3,
-      "exp": "JNDI, paquete javax.naming."
+      "exp": "JNDI (javax.naming). JAAS: autenticación; JTS: transacciones; JMS: mensajería."
     },
     {
       "id": "iii5-16",
       "tipico": false,
       "q": "El driver JDBC que traduce directamente las llamadas al protocolo del SGBD sin componentes adicionales es el…",
       "opts": [
-        "Tipo 1",
-        "Tipo 2",
+        "Tipo 3",
         "Tipo 4",
-        "Tipo 3"
+        "Tipo 2",
+        "Tipo 1"
       ],
-      "c": 2,
-      "exp": "Tipo 4 (thin)."
+      "c": 1,
+      "exp": "Tipo 4 (thin). Tipo 1 puente JDBC-ODBC; tipo 2 API nativa; tipo 3 protocolo de red con middleware."
     },
     {
       "id": "iii5-17",
@@ -215,25 +215,25 @@
       "q": "¿Qué software basta para EJECUTAR (no desarrollar) un programa Java ya compilado?",
       "opts": [
         "JDK",
-        "JRE",
         "javac",
+        "JRE",
         "Javadoc"
       ],
-      "c": 1,
-      "exp": "JRE = JVM + bibliotecas."
+      "c": 2,
+      "exp": "JRE = JVM + bibliotecas. El JDK sirve para desarrollar."
     },
     {
       "id": "iii5-18",
       "tipico": false,
       "q": "¿Qué paquete de Java se importa automáticamente?",
       "opts": [
+        "java.util",
         "java.lang",
         "java.io",
-        "java.util",
-        "java.sql"
+        "java.net"
       ],
-      "c": 0,
-      "exp": "java.lang."
+      "c": 1,
+      "exp": "java.lang (Object, String, wrappers)."
     },
     {
       "id": "iii5-19",
@@ -241,24 +241,24 @@
       "q": "En .NET, la unidad mínima de ejecución, distribución y versionado es…",
       "opts": [
         "El namespace",
-        "La BCL",
-        "El DataSet",
+        "El paquete NuGet",
+        "El manifiesto",
         "El Assembly"
       ],
       "c": 3,
-      "exp": "El Assembly (.dll o .exe)."
+      "exp": "El Assembly (.dll o .exe); el manifiesto es la parte del assembly con los metadatos."
     },
     {
       "id": "iii5-20",
       "tipico": false,
       "q": "Los ensamblados compartidos de .NET se registran en el GAC con la herramienta…",
       "opts": [
-        "nuget.exe",
-        "msbuild.exe",
         "gacutil.exe",
-        "javac.exe"
+        "regsvr32.exe",
+        "nuget.exe",
+        "msbuild.exe"
       ],
-      "c": 2,
+      "c": 0,
       "exp": "gacutil.exe."
     },
     {
@@ -267,12 +267,12 @@
       "q": "La implementación de .NET que solo funciona en Windows es…",
       "opts": [
         ".NET Core",
-        ".NET Framework",
         "Mono",
+        ".NET Framework",
         ".NET Standard"
       ],
-      "c": 1,
-      "exp": ".NET Framework, la original."
+      "c": 2,
+      "exp": ".NET Framework, la original. .NET Core y Mono son multiplataforma; .NET Standard es una especificación."
     },
     {
       "id": "iii5-22",
@@ -280,38 +280,155 @@
       "q": "En ADO.NET, el objeto que hace de puente entre la fuente de datos y un DataSet es…",
       "opts": [
         "DataAdapter",
-        "Connection",
         "DataReader",
-        "DataView"
+        "DataTable",
+        "Command"
       ],
       "c": 0,
-      "exp": "DataAdapter."
+      "exp": "DataAdapter. Un DataSet es una colección de DataTable."
     },
     {
       "id": "iii5-23",
       "tipico": true,
       "q": "El componente de .NET encargado de ejecutar el código gestionado es…",
       "opts": [
-        "La BCL",
+        "El CTS",
         "El CLS",
-        "NuGet",
-        "El CLR"
+        "El CLR",
+        "La BCL"
       ],
-      "c": 3,
-      "exp": "Common Language Runtime."
+      "c": 2,
+      "exp": "CLR. CTS: sistema común de tipos; CLS: reglas de interoperabilidad; BCL: biblioteca de clases."
     },
     {
       "id": "iii5-24",
       "tipico": false,
       "q": "Las páginas de ASP.NET (web forms) tienen extensión…",
       "opts": [
+        ".asp",
+        ".asmx",
         ".jsp",
-        ".razor",
-        ".aspx",
-        ".nupkg"
+        ".aspx"
+      ],
+      "c": 3,
+      "exp": ".aspx. .asp era el ASP clásico."
+    },
+    {
+      "id": "iii5-25",
+      "tipico": true,
+      "q": "¿Cuándo pasó Java EE a la Fundación Eclipse, que la llamó Jakarta EE?",
+      "opts": [
+        "24 de abril de 2018",
+        "24 de abril de 2010",
+        "Noviembre de 2020",
+        "Noviembre de 2017"
+      ],
+      "c": 0,
+      "exp": "24/04/2018. En 2010 Oracle compró Sun; en noviembre de 2020 salió Jakarta EE 9."
+    },
+    {
+      "id": "iii5-26",
+      "tipico": false,
+      "q": "¿Qué compañía compró Sun Microsystems y en qué año?",
+      "opts": [
+        "IBM, en 2010",
+        "Oracle, en 2010",
+        "Oracle, en 2018",
+        "IBM, en 2018"
+      ],
+      "c": 1,
+      "exp": "Oracle, en 2010."
+    },
+    {
+      "id": "iii5-27",
+      "tipico": true,
+      "q": "En la arquitectura Java EE, el nivel del sistema de información utiliza…",
+      "opts": [
+        "Servlets y JSP",
+        "EJB y JNDI",
+        "JDBC y JPA",
+        "JSF y Facelets"
       ],
       "c": 2,
-      "exp": ".aspx."
+      "exp": "JDBC y JPA; no tiene lógica, abstrae la persistencia."
+    },
+    {
+      "id": "iii5-28",
+      "tipico": true,
+      "q": "Sobre la herencia en Java, es correcto que…",
+      "opts": [
+        "Una clase hereda de varias clases y una interfaz de una sola interfaz",
+        "Una clase hereda de una sola clase y una interfaz de una sola interfaz",
+        "Una clase y una interfaz pueden heredar de varias clases",
+        "Una clase hereda de una sola clase y una interfaz de varias interfaces"
+      ],
+      "c": 3,
+      "exp": "Clases: herencia simple. Interfaces: pueden heredar de varias interfaces."
+    },
+    {
+      "id": "iii5-29",
+      "tipico": false,
+      "q": "El subtipo de Collection en Java que NO admite elementos duplicados es…",
+      "opts": [
+        "List",
+        "Set",
+        "Queue",
+        "Deque"
+      ],
+      "c": 1,
+      "exp": "Set. List admite duplicados; Queue es FIFO."
+    },
+    {
+      "id": "iii5-30",
+      "tipico": false,
+      "q": "El ORM de software libre para Java, con licencia GNU LGPL y versión NHibernate para .NET, es…",
+      "opts": [
+        "MyBatis",
+        "JPA",
+        "Hibernate",
+        "EclipseLink"
+      ],
+      "c": 2,
+      "exp": "Hibernate. MyBatis tiene licencia Apache 2.0; JPA es una especificación."
+    },
+    {
+      "id": "iii5-31",
+      "tipico": true,
+      "q": "La especificación que define una API común a todas las implementaciones .NET para dar portabilidad es…",
+      "opts": [
+        ".NET Standard",
+        ".NET Core",
+        "El CLS",
+        "El CTS"
+      ],
+      "c": 0,
+      "exp": ".NET Standard. El CLS son reglas de interoperabilidad entre lenguajes."
+    },
+    {
+      "id": "iii5-32",
+      "tipico": true,
+      "q": "En .NET, el CLS es…",
+      "opts": [
+        "El sistema común de tipos compartido por todos los lenguajes",
+        "El conjunto de reglas comunes para que lenguajes distintos interoperen",
+        "El núcleo que ejecuta el código gestionado",
+        "La biblioteca de clases base organizada en espacios de nombres"
+      ],
+      "c": 1,
+      "exp": "CLS: reglas comunes. CTS: tipos; CLR: ejecución; BCL: biblioteca."
+    },
+    {
+      "id": "iii5-33",
+      "tipico": false,
+      "q": "El framework JUnit para pruebas unitarias en Java fue creado por…",
+      "opts": [
+        "Kent Beck y Ward Cunningham",
+        "Erich Gamma y Richard Helm",
+        "Erich Gamma y Kent Beck",
+        "Craig Larman y Kent Beck"
+      ],
+      "c": 2,
+      "exp": "Erich Gamma y Kent Beck."
     }
   ]
 }
