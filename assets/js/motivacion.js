@@ -205,6 +205,9 @@ const ACCS = [
   { a: 10, id: 'gafas', n: 'Gafas de empollona' },
   { a: 25, id: 'birrete', n: 'Birrete' },
   { a: 50, id: 'corona', n: 'Corona' },
+  { a: 75, id: 'capagol', n: 'Capa dorada' },
+  { a: 100, id: 'lazo', n: 'Lazo de campeona' },
+  { a: 150, id: 'diadema', n: 'Diadema de diamantes' },
 ];
 const metaDia = () => {
   const m = +(S.config || {}).meta;
@@ -263,6 +266,17 @@ const accDe = (m) => {
   });
   return r;
 };
+// el accesorio que lleva puesto la mascota: el que ha elegido ella (si lo tiene
+// desbloqueado), o si no el más alto conseguido, como antes.
+const accActual = (m) => {
+  const elegido = (S.config || {}).accEquip;
+  if (elegido === 'none') return null;
+  if (elegido) {
+    const x = ACCS.find((a) => a.id === elegido);
+    if (x && m >= x.a) return x;
+  }
+  return accDe(m);
+};
 function mascSVG(st, acc, mood, size, label, prem) {
   prem = prem || (typeof premiosDe === 'function' && S.user ? premiosDe() : []);
   const egg = st <= 2,
@@ -307,11 +321,23 @@ function mascSVG(st, acc, mood, size, label, prem) {
     g += `<path d="M60 ${top + 2} L100 ${top - 16} L140 ${top + 2} L100 ${top + 20}Z" fill="#1d1a26"/><rect x="82" y="${top + 6}" width="36" height="12" fill="#1d1a26"/><path d="M134 ${top + 3} v18" stroke="#fbbf24" stroke-width="3"/><circle cx="134" cy="${top + 23}" r="4" fill="#fbbf24"/>`;
   if (acc && acc.id === 'corona')
     g += `<path d="M72 ${top + 8} L76 ${top - 18} L90 ${top - 2} L100 ${top - 24} L110 ${top - 2} L124 ${top - 18} L128 ${top + 8}Z" fill="#fbbf24" stroke="#d97706" stroke-width="2"/><circle cx="100" cy="${top - 4}" r="4" fill="#ef4444"/>`;
+  if (acc && acc.id === 'capagol')
+    g += `<path d="M58 ${ey + 6} Q40 ${ey + 60} 72 ${ey + 72} L128 ${ey + 72} Q160 ${ey + 60} 142 ${ey + 6}Z" fill="#fbbf24" opacity=".92"/><path d="M58 ${ey + 6} Q40 ${ey + 60} 72 ${ey + 72}" fill="none" stroke="#d97706" stroke-width="2"/>`;
+  if (acc && acc.id === 'lazo')
+    g += `<path d="M100 ${top - 6} L74 ${top - 22} Q62 ${top - 10} 78 ${top - 2} Z" fill="#ec4899"/><path d="M100 ${top - 6} L126 ${top - 22} Q138 ${top - 10} 122 ${top - 2} Z" fill="#ec4899"/><circle cx="100" cy="${top - 6}" r="5" fill="#be185d"/>`;
+  if (acc && acc.id === 'diadema')
+    g += `<path d="M70 ${top + 4} Q100 ${top - 20} 130 ${top + 4}" fill="none" stroke="#a78bfa" stroke-width="6" stroke-linecap="round"/><circle cx="100" cy="${top - 10}" r="6" fill="#67e8f9"/><circle cx="84" cy="${top - 2}" r="3" fill="#67e8f9"/><circle cx="116" cy="${top - 2}" r="3" fill="#67e8f9"/>`;
   let pre = '';
   if (prem.includes('aura'))
     pre += `<circle cx="100" cy="108" r="88" fill="none" stroke="#fbbf24" stroke-width="6" opacity=".55"/><circle cx="100" cy="108" r="80" fill="#fde68a" opacity=".25"/>`;
   if (prem.includes('capa'))
     pre += `<path d="M52 110 Q30 175 70 186 L130 186 Q170 175 148 110Z" fill="#7c3aed" opacity=".9"/>`;
+  if (prem.includes('galaxia'))
+    pre += `<circle cx="100" cy="108" r="94" fill="none" stroke="#818cf8" stroke-width="5" opacity=".5"/><circle cx="100" cy="108" r="94" fill="none" stroke="#f0abfc" stroke-width="2" opacity=".6" stroke-dasharray="4 7"/>`;
+  if (prem.includes('alas'))
+    pre += `<path d="M34 120 Q10 105 18 135 Q28 150 44 140Z" fill="#fde68a"/><path d="M166 120 Q190 105 182 135 Q172 150 156 140Z" fill="#fde68a"/><circle cx="26" cy="122" r="2" fill="#fbbf24"/><circle cx="174" cy="122" r="2" fill="#fbbf24"/>`;
+  if (prem.includes('cometa'))
+    pre += `<path d="M20 150 Q60 140 60 165 Q30 170 20 150Z" fill="#60a5fa" opacity=".65"/><path d="M6 170 Q50 158 54 182 Q20 188 6 170Z" fill="#93c5fd" opacity=".45"/>`;
   if (prem.includes('bufanda'))
     g += `<path d="M60 ${ey + 28} Q100 ${ey + 44} 140 ${ey + 28} L140 ${ey + 40} Q100 ${ey + 56} 60 ${ey + 40}Z" fill="#ef4444"/><path d="M118 ${ey + 44} l8 30 l12 -4 l-6 -28Z" fill="#dc2626"/>`;
   return `<svg viewBox="0 0 200 200" width="${size}" height="${size}" role="img" aria-label="${esc(label)}">${pre}${g}</svg>`;
@@ -357,7 +383,7 @@ function frase(r) {
 function vMascota() {
   const r = R(),
     st = etapa(r.n),
-    ac = accDe((S.rec || {}).acMax || 0),
+    ac = accActual((S.rec || {}).acMax || 0),
     mood = r.hoy ? 'happy' : !r.n && !r.pts ? 'sleep' : 'wait';
   const sig = ETAPAS[st + 1],
     pct = Math.min(100, Math.round((r.pts / r.meta) * 100)),
@@ -393,14 +419,24 @@ function vEvolucion() {
   const r = R(),
     st = etapa(r.n),
     mx = Math.max(st, (S.rec || {}).stMax || 0),
-    am = (S.rec || {}).acMax || 0;
+    am = (S.rec || {}).acMax || 0,
+    puesto = accActual(am);
   const it = (svg, nom, sub, on, cur) =>
     `<li class="${on ? 'on' : 'off'}${cur ? ' cur' : ''}">${svg}<b>${esc(nom)}</b><small>${esc(sub)}</small>${cur ? '<span class="ya">Ahora</span>' : on ? '' : '<span class="lock" aria-hidden="true">🔒</span>'}</li>`;
+  // accesorios: si está desbloqueado, se puede tocar para ponérselo (no tiene por qué ser el más alto)
+  const itAcc = (a) => {
+    const on = am >= a.a,
+      cur = on && puesto && puesto.id === a.id;
+    const svg = mascSVG(4, a, 'happy', 76, a.n + (on ? '' : ' (bloqueado)'));
+    const sub = `${a.a} aciertos seguidos`;
+    if (!on) return `<li class="off">${svg}<b>${esc(a.n)}</b><small>${esc(sub)}</small><span class="lock" aria-hidden="true">🔒</span></li>`;
+    return `<li class="on${cur ? ' cur' : ''}"><button type="button" class="accbtn" data-act="setAcc" data-id="${esc(a.id)}" aria-pressed="${cur}">${svg}<b>${esc(a.n)}</b><small>${esc(sub)}</small>${cur ? '<span class="ya">Puesto</span>' : '<span class="put">Ponérselo</span>'}</button></li>`;
+  };
   return `<div class="card evocard"><h3>Evolución de ${esc(mascName())}</h3><p class="sub">Crece con tu racha de días. Desliza para ver todas las formas →</p>
   <ul class="evo" aria-label="Formas de la mascota">${ETAPAS.map((e, k) => it(mascSVG(k, null, k <= mx ? 'happy' : 'wait', 76, e.n + (k <= mx ? '' : ' (bloqueado)')), e.n, e.d ? e.d + (e.d === 1 ? ' día' : ' días') : 'Al empezar', k <= mx, k === st)).join('')}</ul>
-  <h4 class="evo-h">Accesorios <small>· se ganan con aciertos seguidos en los tests (tu récord: ${am})</small></h4>
-  <h4 class="evo-h">Premios de los retos <small>· estrellas: ${estrellas()}</small></h4><ul class="evo" aria-label="Premios">${PREMIOS.map((p) => it(mascSVG(4, null, 'happy', 76, p.n, [p.id]), p.n, p.s + ' estrellas', estrellas() >= p.s, false)).join('')}</ul>
-  <ul class="evo" aria-label="Accesorios">${ACCS.map((a) => it(mascSVG(4, a, 'happy', 76, a.n + (am >= a.a ? '' : ' (bloqueado)')), a.n, a.a + ' aciertos seguidos', am >= a.a, false)).join('')}</ul></div>`;
+  <h4 class="evo-h">Accesorios <small>· se ganan con aciertos seguidos en los tests (tu récord: ${am}) · toca uno para ponértelo</small></h4>
+  <ul class="evo" aria-label="Accesorios">${ACCS.map(itAcc).join('')}${am > 0 ? `<li class="on${!puesto ? ' cur' : ''}"><button type="button" class="accbtn" data-act="setAcc" data-id="none" aria-pressed="${!puesto}">${mascSVG(4, null, 'happy', 76, 'Sin accesorio')}<b>Ninguno</b><small>Sin accesorio</small>${!puesto ? '<span class="ya">Puesto</span>' : '<span class="put">Ponérselo</span>'}</button></li>` : ''}</ul>
+  <h4 class="evo-h">Premios de los retos <small>· estrellas: ${estrellas()}</small></h4><ul class="evo" aria-label="Premios">${PREMIOS.map((p) => it(mascSVG(4, null, 'happy', 76, p.n, [p.id]), p.n, p.s + ' estrellas', estrellas() >= p.s, false)).join('')}</ul></div>`;
 }
 function celebrar() {
   if (!S.user || !S.ready || document.querySelector('.modal')) return;
@@ -482,6 +518,9 @@ const PREMIOS = [
   { s: 3, id: 'bufanda', n: 'Bufanda' },
   { s: 8, id: 'capa', n: 'Capa de heroína' },
   { s: 15, id: 'aura', n: 'Aura dorada' },
+  { s: 25, id: 'alas', n: 'Alas de estrellas' },
+  { s: 40, id: 'cometa', n: 'Cola de cometa' },
+  { s: 60, id: 'galaxia', n: 'Halo de galaxia' },
 ];
 function estrellas() {
   const h = (S.rec || {}).retos || {};

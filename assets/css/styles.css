@@ -1807,6 +1807,23 @@ body.out #acct {
   right: 8px;
   font-size: 13px;
 }
+.evo li .accbtn {
+  all: unset;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  width: 100%;
+  cursor: pointer;
+}
+.evo li .accbtn:focus-visible {
+  outline: 2px solid var(--acc);
+  border-radius: 10px;
+}
+.evo .put {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--acc);
+}
 .evo-h {
   margin: 10px 0 8px;
   font-size: 16px;

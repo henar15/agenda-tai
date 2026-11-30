@@ -65,7 +65,7 @@ function pomoDraw() {
   const svg = (sz) =>
     mascSVG(
       etapa(r.n),
-      accDe((S.rec || {}).acMax || 0),
+      accActual((S.rec || {}).acMax || 0),
       P.fase === 'estudio' ? 'wait' : 'happy',
       sz,
       mascName(),

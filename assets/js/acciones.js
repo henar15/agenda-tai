@@ -487,6 +487,10 @@ document.addEventListener('click', (e) => {
   } else if (a === 'mascCfg') {
     ui.mcfg = !ui.mcfg;
     render();
+  } else if (a === 'setAcc') {
+    S.config = Object.assign({}, S.config, { accEquip: el.dataset.id });
+    kvSet('config');
+    render();
   } else if (a === 'fsz') {
     const on = !document.documentElement.classList.contains('big');
     document.documentElement.classList.toggle('big', on);
