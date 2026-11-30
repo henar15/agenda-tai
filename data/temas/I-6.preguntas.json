@@ -6,156 +6,156 @@
       "tipico": true,
       "q": "La Ley de Servicios de la Sociedad de la Información y de Comercio Electrónico es la…",
       "opts": [
-        "Ley 34/2002",
-        "Ley 59/2003",
-        "Ley 39/2015",
-        "Ley 6/2020"
+        "Ley 34/2002, de 11 de julio",
+        "Ley 59/2003, de 19 de diciembre",
+        "Ley 6/2020, de 11 de noviembre",
+        "Ley 34/2002, de 11 de noviembre"
       ],
       "c": 0,
-      "exp": "Ley 34/2002, de 11 de julio (LSSICE)."
+      "exp": "Ley 34/2002, de 11 de julio (LSSICE). La 59/2003 fue la de firma electrónica y la 6/2020 es la de servicios de confianza (11 de noviembre)."
     },
     {
       "id": "i6-02",
       "tipico": false,
       "q": "La LSSICE traspone al Derecho español la…",
       "opts": [
-        "Directiva (UE) 2018/1972",
-        "Directiva 1999/93/CE",
         "Directiva 2002/58/CE",
-        "Directiva 2000/31/CE"
+        "Directiva 1999/93/CE",
+        "Directiva 2000/31/CE",
+        "Directiva (UE) 2018/1972"
       ],
-      "c": 3,
-      "exp": "La Directiva 2000/31/CE de comercio electrónico."
+      "c": 2,
+      "exp": "La Directiva 2000/31/CE de comercio electrónico. La 1999/93/CE era la de firma electrónica y la 2018/1972 es el Código Europeo de las Comunicaciones Electrónicas."
     },
     {
       "id": "i6-03",
       "tipico": true,
       "q": "La prestación de servicios de la sociedad de la información…",
       "opts": [
-        "Solo está permitida a empresas de la UE",
-        "Necesita autorización previa del Ministerio",
-        "No está sujeta a autorización previa",
-        "Necesita inscripción previa en el Registro Mercantil"
+        "Está sujeta a autorización administrativa previa",
+        "Solo requiere comunicación previa al Ministerio",
+        "Requiere inscripción previa en un registro público",
+        "No está sujeta a autorización previa"
       ],
-      "c": 2,
-      "exp": "Art. 6: sin autorización previa; art. 7: libre prestación."
+      "c": 3,
+      "exp": "Art. 6: sin autorización previa; art. 7: libre prestación de servicios."
     },
     {
       "id": "i6-04",
       "tipico": false,
       "q": "El secuestro de páginas web que afecte a la libertad de expresión solo puede acordarlo…",
       "opts": [
-        "La Agencia Española de Protección de Datos",
-        "Los órganos jurisdiccionales",
-        "El prestador de servicios",
-        "El Ministerio del Interior"
+        "El órgano administrativo competente, previa autorización judicial",
+        "Los órganos jurisdiccionales competentes",
+        "El órgano administrativo competente, dando cuenta al juez",
+        "El Ministerio competente en telecomunicaciones"
       ],
       "c": 1,
-      "exp": "Solo los órganos jurisdiccionales competentes."
+      "exp": "Solo los órganos jurisdiccionales competentes (art. 20.5 CE y art. 8 LSSICE)."
     },
     {
       "id": "i6-05",
       "tipico": true,
-      "q": "Enviar publicidad por correo electrónico sin consentimiento está permitido…",
+      "q": "Enviar publicidad por correo electrónico sin consentimiento previo está permitido…",
       "opts": [
-        "Si hay relación contractual previa y son productos similares de la propia empresa",
-        "Si el envío es a menos de 100 destinatarios",
-        "Si se identifica al remitente",
-        "Nunca"
+        "Si hay relación contractual previa, aunque los productos no sean similares",
+        "Si son productos similares de la propia empresa, aunque no haya relación previa",
+        "Si el mensaje se identifica claramente como publicidad y al remitente",
+        "Si hay relación contractual previa y son productos similares de la propia empresa"
       ],
-      "c": 0,
-      "exp": "Excepción del art. 21 LSSICE."
+      "c": 3,
+      "exp": "Excepción del art. 21 LSSICE: exige a la vez relación contractual previa y productos o servicios similares de la propia empresa."
     },
     {
       "id": "i6-06",
       "tipico": false,
       "q": "El título de contratación electrónica de la LSSICE NO se aplica a los contratos de…",
       "opts": [
-        "Seguros",
-        "Compraventa",
-        "Prestación de servicios",
-        "Derecho de familia y sucesiones"
+        "Seguro y reaseguro",
+        "Consumo celebrados con particulares",
+        "Derecho de familia y sucesiones",
+        "Prestación de servicios profesionales"
       ],
-      "c": 3,
-      "exp": "Quedan fuera los de Derecho de familia y sucesiones."
+      "c": 2,
+      "exp": "Quedan fuera los de Derecho de familia y sucesiones (y los que requieren forma pública con intervención de notario, registro o tribunal)."
     },
     {
       "id": "i6-07",
       "tipico": true,
       "q": "El acuse de recibo de la aceptación debe enviarse en el plazo de…",
       "opts": [
+        "48 horas",
         "72 horas",
-        "12 horas",
         "24 horas",
-        "48 horas"
+        "5 días"
       ],
       "c": 2,
-      "exp": "24 horas siguientes (art. 28)."
+      "exp": "En las 24 horas siguientes a la recepción de la aceptación (art. 28)."
     },
     {
       "id": "i6-08",
       "tipico": false,
       "q": "Un contrato electrónico con un consumidor se presume celebrado…",
       "opts": [
-        "Donde esté establecido el prestador",
-        "En la residencia habitual del consumidor",
-        "En Madrid",
-        "Donde esté el servidor"
+        "En el lugar de residencia habitual del consumidor",
+        "En el lugar en que esté establecido el prestador",
+        "En el lugar desde el que se emitió la oferta",
+        "En el lugar donde esté alojado el servidor"
       ],
-      "c": 1,
-      "exp": "Art. 29: residencia habitual del consumidor."
+      "c": 0,
+      "exp": "Art. 29: con consumidor, su residencia habitual; entre empresarios sin pacto, donde esté establecido el prestador."
     },
     {
       "id": "i6-09",
       "tipico": true,
       "q": "El Reglamento europeo de identificación electrónica y servicios de confianza (eIDAS) es el…",
       "opts": [
-        "Reglamento (UE) 910/2014",
         "Reglamento (UE) 2019/1157",
         "Reglamento (UE) 2022/2065",
-        "Reglamento (UE) 2016/679"
+        "Reglamento (UE) 2016/679",
+        "Reglamento (UE) 910/2014"
       ],
-      "c": 0,
-      "exp": "Reglamento (UE) 910/2014, de 23 de julio."
+      "c": 3,
+      "exp": "Reglamento (UE) 910/2014, de 23 de julio. 2019/1157 es el del DNI europeo, 2022/2065 el de Servicios Digitales y 2016/679 el RGPD."
     },
     {
       "id": "i6-10",
       "tipico": true,
       "q": "La Ley 6/2020, de servicios electrónicos de confianza, derogó la…",
       "opts": [
-        "LO 4/2015",
-        "Ley 34/2002",
         "Ley 11/2007",
-        "Ley 59/2003"
+        "Ley 59/2003",
+        "Ley 34/2002",
+        "Ley 39/2015"
       ],
-      "c": 3,
-      "exp": "Derogó la Ley 59/2003 de firma electrónica."
+      "c": 1,
+      "exp": "Derogó la Ley 59/2003 de firma electrónica. La 11/2007 la derogó la Ley 39/2015."
     },
     {
       "id": "i6-11",
       "tipico": false,
       "q": "¿Cuál NO es una función básica de la firma electrónica?",
       "opts": [
-        "Asegurar la integridad",
-        "Garantizar el no repudio",
-        "Cifrar el documento para que nadie lo lea",
-        "Identificar al firmante"
+        "Garantizar la integridad del contenido",
+        "Garantizar el no repudio del firmante",
+        "Garantizar la identidad del firmante",
+        "Garantizar la confidencialidad del contenido"
       ],
-      "c": 2,
-      "exp": "Firmar no es cifrar el contenido; sus funciones son identidad, integridad y no repudio."
+      "c": 3,
+      "exp": "Firmar no es cifrar: sus funciones son identidad, integridad y no repudio, no confidencialidad."
     },
     {
       "id": "i6-12",
       "tipico": true,
       "q": "La firma avanzada creada con dispositivo cualificado y basada en certificado cualificado es la firma…",
       "opts": [
-        "Reconocida de persona jurídica",
+        "Avanzada",
         "Cualificada",
-        "Longeva",
-        "Simple"
+        "Simple",
+        "Longeva"
       ],
       "c": 1,
-      "exp": "Es la firma electrónica cualificada."
+      "exp": "Es la firma electrónica cualificada (eIDAS). La avanzada no exige dispositivo ni certificado cualificados."
     },
     {
       "id": "i6-13",
@@ -163,25 +163,25 @@
       "q": "En el eIDAS, el certificado de persona jurídica se sustituye por…",
       "opts": [
         "El sello electrónico",
-        "El sello de tiempo",
-        "La firma cualificada",
-        "El certificado de servidor"
+        "El sello de tiempo electrónico",
+        "La firma electrónica avanzada",
+        "El certificado de autenticación de sitio web"
       ],
       "c": 0,
-      "exp": "Por el sello electrónico (o certificado de representante)."
+      "exp": "Por el sello electrónico de persona jurídica (o el certificado de representante)."
     },
     {
       "id": "i6-14",
       "tipico": true,
       "q": "La vigencia de los certificados cualificados no puede superar…",
       "opts": [
-        "10 años",
-        "2 años",
-        "30 meses",
-        "5 años"
+        "4 años",
+        "3 años",
+        "5 años",
+        "30 meses"
       ],
-      "c": 3,
-      "exp": "5 años (art. 4 Ley 6/2020). 30 meses es el DNI."
+      "c": 2,
+      "exp": "5 años (art. 4 Ley 6/2020). 30 meses es la de los certificados del DNI."
     },
     {
       "id": "i6-15",
@@ -189,12 +189,12 @@
       "q": "El formato de firma más adecuado cuando el documento original es un PDF es…",
       "opts": [
         "CAdES",
-        "XAdES",
         "PAdES",
-        "ODF"
+        "XAdES",
+        "OOXML"
       ],
-      "c": 2,
-      "exp": "PAdES (PDF avanzado)."
+      "c": 1,
+      "exp": "PAdES (PDF avanzado). CAdES es binario, XAdES es XML y OOXML el de Microsoft Office."
     },
     {
       "id": "i6-16",
@@ -202,50 +202,50 @@
       "q": "La firma múltiple en la que cada firma refrenda la anterior se llama…",
       "opts": [
         "Co-firma",
-        "Contra-firma",
-        "Firma simple",
-        "Firma implícita"
+        "Firma explícita",
+        "Firma implícita",
+        "Contra-firma"
       ],
-      "c": 1,
-      "exp": "Contra-firma o firma en cascada."
+      "c": 3,
+      "exp": "Contra-firma o firma en cascada; en la co-firma todos firman al mismo nivel y no importa el orden."
     },
     {
       "id": "i6-17",
       "tipico": false,
       "q": "El formato que añade un sello de tiempo a la firma básica es…",
       "opts": [
-        "AdES-T",
         "AdES-C",
-        "AdES-XL",
-        "AdES-A"
+        "AdES-X",
+        "AdES-A",
+        "AdES-T"
       ],
-      "c": 0,
-      "exp": "T de TimeStamp."
+      "c": 3,
+      "exp": "T de TimeStamp. AdES-A (archivo) añade sellos periódicos para el muy largo plazo."
     },
     {
       "id": "i6-18",
       "tipico": true,
       "q": "El Real Decreto que regula la expedición del DNI y sus certificados es el…",
       "opts": [
-        "RD 203/2021",
-        "RD 4/2010",
+        "RD 1553/2005",
         "RD 1671/2009",
-        "RD 1553/2005"
+        "RD 203/2021",
+        "RD 4/2010"
       ],
-      "c": 3,
-      "exp": "RD 1553/2005, de 23 de diciembre."
+      "c": 0,
+      "exp": "RD 1553/2005, de 23 de diciembre. 1671/2009 y 203/2021 desarrollan leyes de administración electrónica y 4/2010 es el ENI."
     },
     {
       "id": "i6-19",
       "tipico": true,
       "q": "La activación del certificado de firma del DNI electrónico es…",
       "opts": [
-        "Obligatoria desde los 14 años",
-        "Obligatoria para mayores de edad",
         "Voluntaria",
-        "Automática al expedirlo"
+        "Obligatoria para mayores de edad",
+        "Obligatoria desde los 14 años",
+        "Automática al expedir el DNI"
       ],
-      "c": 2,
+      "c": 0,
       "exp": "Voluntaria (art. 9.2 RD 1553/2005)."
     },
     {
@@ -253,38 +253,38 @@
       "tipico": false,
       "q": "El PIN del DNI electrónico puede cambiarse…",
       "opts": [
-        "Por Internet en la sede de la Policía",
-        "En los Puntos de Actualización del DNI",
-        "Llamando al 060",
-        "Desde la app MiDNI sin más requisitos"
+        "En la sede electrónica de la Policía Nacional",
+        "En cualquier oficina de asistencia en registro",
+        "Desde la app MiDNI con el propio certificado",
+        "En los Puntos de Actualización del DNI"
       ],
-      "c": 1,
-      "exp": "Solo en los PAD; nunca por Internet."
+      "c": 3,
+      "exp": "Solo en los PAD de las oficinas de expedición; nunca por Internet."
     },
     {
       "id": "i6-21",
       "tipico": true,
       "q": "La tecnología que incorporó el DNI 3.0 para usarlo sin lector es…",
       "opts": [
+        "RFID",
         "NFC",
-        "Wi-Fi",
         "Bluetooth",
-        "RFID de largo alcance"
+        "Infrarrojos"
       ],
-      "c": 0,
-      "exp": "NFC, acercándolo a menos de 1 cm."
+      "c": 1,
+      "exp": "NFC (chip dual), acercándolo a menos de 1 cm."
     },
     {
       "id": "i6-22",
       "tipico": true,
       "q": "Los certificados incluidos en el DNI tienen una validez de…",
       "opts": [
+        "24 meses",
         "5 años",
-        "10 años",
-        "12 meses",
-        "30 meses"
+        "30 meses",
+        "10 años"
       ],
-      "c": 3,
+      "c": 2,
       "exp": "30 meses, aunque la tarjeta puede valer hasta 10 años."
     },
     {
@@ -292,26 +292,143 @@
       "tipico": false,
       "q": "La agenda España Digital 2026 se estructura en…",
       "opts": [
-        "42 ejes",
-        "10 ejes estratégicos",
         "12 ejes: 10 estratégicos y 2 transversales",
-        "7 planes y 3 dimensiones"
+        "10 ejes: 8 estratégicos y 2 transversales",
+        "12 ejes: 9 estratégicos y 3 transversales",
+        "42 ejes agrupados en 3 dimensiones"
       ],
-      "c": 2,
-      "exp": "12 ejes (10 + PERTE y RETECH) y unas 42 medidas."
+      "c": 0,
+      "exp": "12 ejes (10 estratégicos + PERTE y RETECH) y cerca de 42 medidas, en 3 dimensiones."
     },
     {
       "id": "i6-24",
       "tipico": false,
       "q": "¿Cuál es un eje transversal de España Digital 2026?",
       "opts": [
-        "Competencias digitales",
         "RETECH",
-        "Impulso al 5G",
-        "Ciberseguridad"
+        "Ciberseguridad",
+        "Competencias digitales",
+        "Conectividad digital"
+      ],
+      "c": 0,
+      "exp": "Los transversales son PERTE y RETECH; los demás son ejes estratégicos."
+    },
+    {
+      "id": "i6-25",
+      "tipico": false,
+      "q": "Las infracciones muy graves de la Ley 6/2020 se sancionan con multa de…",
+      "opts": [
+        "50.001 a 150.000 euros",
+        "150.001 a 300.000 euros",
+        "300.001 a 600.000 euros",
+        "30.001 a 150.000 euros"
       ],
       "c": 1,
-      "exp": "Los transversales son PERTE y RETECH."
+      "exp": "De 150.001 a 300.000 euros."
+    },
+    {
+      "id": "i6-26",
+      "tipico": false,
+      "q": "La agenda España Digital 2026 se presentó el…",
+      "opts": [
+        "8 de julio de 2021",
+        "23 de julio de 2022",
+        "14 de julio de 2022",
+        "8 de julio de 2022"
+      ],
+      "c": 3,
+      "exp": "El 8 de julio de 2022. Julio de 2021 es la Carta de Derechos Digitales."
+    },
+    {
+      "id": "i6-27",
+      "tipico": false,
+      "q": "España Digital 2026 fija como objetivo que usen inteligencia artificial y Big Data…",
+      "opts": [
+        "Al menos el 20 % de las empresas",
+        "Al menos el 25 % de las empresas",
+        "Al menos el 30 % de las empresas",
+        "Al menos el 50 % de las empresas"
+      ],
+      "c": 1,
+      "exp": "Al menos el 25 % de las empresas."
+    },
+    {
+      "id": "i6-28",
+      "tipico": true,
+      "q": "¿Quién difundió el término «Sociedad de la Información» con su libro de 1980?",
+      "opts": [
+        "Daniel Bell",
+        "Manuel Castells",
+        "Yoneji Masuda",
+        "Simon Nora y Alain Minc"
+      ],
+      "c": 2,
+      "exp": "El japonés Yoneji Masuda. Bell habló de sociedad postindustrial y Nora y Minc publicaron su informe en 1978."
+    },
+    {
+      "id": "i6-29",
+      "tipico": false,
+      "q": "¿Qué artículo del eIDAS impide negar efectos jurídicos a un documento solo por ser electrónico?",
+      "opts": [
+        "Art. 25",
+        "Art. 26",
+        "Art. 41",
+        "Art. 46"
+      ],
+      "c": 3,
+      "exp": "Art. 46 (documentos electrónicos). El 25 trata los efectos de la firma, el 26 los requisitos de la avanzada y el 41 los sellos de tiempo."
+    },
+    {
+      "id": "i6-30",
+      "tipico": true,
+      "q": "La LSSICE exige consentimiento informado para el uso de cookies en su artículo…",
+      "opts": [
+        "21",
+        "20",
+        "22",
+        "23"
+      ],
+      "c": 2,
+      "exp": "Art. 22. El 20 regula la identificación de las comunicaciones comerciales, el 21 el spam y el 23 la validez de los contratos."
+    },
+    {
+      "id": "i6-31",
+      "tipico": false,
+      "q": "Entre empresarios, y salvo pacto, el contrato electrónico se presume celebrado…",
+      "opts": [
+        "En el lugar en que esté establecido el destinatario",
+        "En el lugar en que esté establecido el prestador",
+        "En el lugar de residencia habitual del aceptante",
+        "En el lugar donde esté alojado el servidor"
+      ],
+      "c": 1,
+      "exp": "Art. 29: entre empresarios, donde esté establecido el prestador; con consumidor, en su residencia habitual."
+    },
+    {
+      "id": "i6-32",
+      "tipico": false,
+      "q": "El formato de firma binario, adecuado para ficheros grandes, es…",
+      "opts": [
+        "XAdES",
+        "PAdES",
+        "CAdES",
+        "ODF"
+      ],
+      "c": 2,
+      "exp": "CAdES (CMS avanzado)."
+    },
+    {
+      "id": "i6-33",
+      "tipico": false,
+      "q": "El DNI con formato europeo (DNI 4.0) responde al…",
+      "opts": [
+        "Reglamento (UE) 2019/1157",
+        "Reglamento (UE) 910/2014",
+        "Reglamento (UE) 2022/2065",
+        "Reglamento (UE) 2016/679"
+      ],
+      "c": 0,
+      "exp": "Reglamento (UE) 2019/1157, obligatorio desde el 2 de agosto de 2021."
     }
   ]
 }
