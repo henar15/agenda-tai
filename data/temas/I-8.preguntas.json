@@ -6,65 +6,65 @@
       "tipico": true,
       "q": "El Reglamento de actuación y funcionamiento del sector público por medios electrónicos se aprobó por el…",
       "opts": [
+        "Real Decreto 203/2021, de 3 de mayo",
         "Real Decreto 203/2021, de 30 de marzo",
-        "Real Decreto 4/2010, de 8 de enero",
-        "Real Decreto 311/2022, de 3 de mayo",
-        "Real Decreto 1671/2009, de 6 de noviembre"
+        "Real Decreto 311/2022, de 30 de marzo",
+        "Real Decreto 1671/2021, de 30 de marzo"
       ],
-      "c": 0,
-      "exp": "RD 203/2021, que además derogó el RD 1671/2009."
+      "c": 1,
+      "exp": "RD 203/2021, de 30 de marzo, que derogó el RD 1671/2009. El RD 311/2022 (ENS) es de 3 de mayo."
     },
     {
       "id": "i8-02",
       "tipico": true,
       "q": "El Esquema Nacional de Seguridad está regulado actualmente por el…",
       "opts": [
-        "RD 3/2010",
-        "RD 4/2010",
-        "RD 311/2022",
-        "RD 203/2021"
+        "RD 3/2010, de 8 de enero",
+        "RD 4/2010, de 8 de enero",
+        "RD 311/2022, de 3 de mayo",
+        "RD 203/2021, de 30 de marzo"
       ],
       "c": 2,
-      "exp": "RD 311/2022, de 3 de mayo, que derogó el RD 3/2010."
+      "exp": "RD 311/2022, que derogó el RD 3/2010. El RD 4/2010 es el ENI y el 203/2021 el Reglamento de actuación por medios electrónicos."
     },
     {
       "id": "i8-03",
       "tipico": true,
       "q": "¿Cuál de estos sujetos NO está obligado por el art. 14.2 de la Ley 39/2015 a relacionarse electrónicamente?",
       "opts": [
-        "Las personas jurídicas",
+        "Los autónomos sin colegiación obligatoria",
         "Las entidades sin personalidad jurídica",
-        "Los profesionales con colegiación obligatoria en su actividad",
-        "Las personas físicas mayores de 65 años"
+        "Los representantes de un interesado obligado",
+        "Los empleados públicos, por su condición"
       ],
-      "c": 3,
-      "exp": "Las personas físicas pueden elegir, salvo que estén obligadas por reglamento."
+      "c": 0,
+      "exp": "Las personas físicas pueden elegir salvo obligación reglamentaria (art. 14.3). El art. 14.2 obliga a personas jurídicas, entidades sin personalidad, colegiados obligatorios, representantes de obligados y empleados públicos."
     },
     {
       "id": "i8-04",
       "tipico": true,
       "q": "Una notificación electrónica se entiende rechazada cuando pasan sin acceder…",
       "opts": [
-        "5 días hábiles",
         "10 días hábiles",
         "10 días naturales",
-        "15 días naturales"
+        "15 días naturales",
+        "5 días naturales"
       ],
-      "c": 2,
-      "exp": "Art. 43.2 Ley 39/2015: 10 días naturales desde la puesta a disposición."
+      "c": 1,
+      "exp": "Art. 43.2 Ley 39/2015: 10 días naturales desde la puesta a disposición sin acceder."
     },
     {
       "id": "i8-05",
       "tipico": true,
       "q": "Los poderes inscritos en el registro electrónico de apoderamientos tienen una validez máxima de…",
       "opts": [
-        "5 años",
-        "2 años",
-        "3 años",
-        "10 años"
+        "3 años desde la inscripción",
+        "5 años desde el otorgamiento",
+        "10 años desde la inscripción",
+        "5 años desde la inscripción"
       ],
-      "c": 0,
-      "exp": "Máximo 5 años desde la inscripción, revocables o prorrogables."
+      "c": 3,
+      "exp": "Máximo 5 años desde la inscripción; revocables o prorrogables (cada prórroga, máximo 5 años)."
     },
     {
       "id": "i8-06",
@@ -72,34 +72,34 @@
       "q": "Las previsiones sobre registro electrónico, PAGe y archivo único producen efectos desde el…",
       "opts": [
         "2 de octubre de 2016",
-        "2 de octubre de 2018",
+        "2 de octubre de 2020",
         "2 de abril de 2021",
-        "30 de marzo de 2021"
+        "2 de abril de 2020"
       ],
       "c": 2,
-      "exp": "Desde el 2 de abril de 2021, tras varias prórrogas."
+      "exp": "Desde el 2 de abril de 2021, tras varias prórrogas. El 2 de octubre de 2016 entró en vigor el resto de la Ley 39/2015."
     },
     {
       "id": "i8-07",
       "tipico": true,
       "q": "Los plazos señalados por horas, según la Ley 39/2015…",
       "opts": [
-        "No pueden durar más de 24 horas",
-        "Son horas naturales",
-        "No pueden durar más de 48 horas",
-        "Se cuentan desde las 00:00 del día siguiente"
+        "No pueden superar 24 horas",
+        "No pueden superar 12 horas",
+        "No pueden superar 48 horas",
+        "No pueden superar 72 horas"
       ],
       "c": 0,
-      "exp": "Son hábiles, se cuentan de hora en hora y no pueden superar 24 horas."
+      "exp": "Son horas hábiles, se cuentan de hora en hora y de minuto en minuto y no pueden superar 24 horas; si no, se expresan en días."
     },
     {
       "id": "i8-08",
       "tipico": true,
       "q": "Un documento presentado en el registro electrónico en un día inhábil se entiende presentado…",
       "opts": [
-        "En ese mismo momento",
-        "El último día hábil anterior",
-        "Al día siguiente a las 15:00",
+        "En la última hora del último día hábil anterior",
+        "En la primera hora del segundo día hábil siguiente",
+        "En la última hora del primer día hábil siguiente",
         "En la primera hora del primer día hábil siguiente"
       ],
       "c": 3,
@@ -110,39 +110,39 @@
       "tipico": false,
       "q": "La ampliación de plazos del art. 32 de la Ley 39/2015 no puede exceder de…",
       "opts": [
-        "Un tercio del plazo",
-        "La mitad del plazo",
-        "El doble del plazo",
-        "10 días"
+        "Un tercio del plazo inicial",
+        "La mitad del plazo inicial",
+        "Dos tercios del plazo inicial",
+        "El doble del plazo inicial"
       ],
       "c": 1,
-      "exp": "No más de la mitad, y se decide antes de que venza el plazo."
+      "exp": "No más de la mitad, acordada antes de que venza el plazo; el acuerdo no es recurrible."
     },
     {
       "id": "i8-10",
       "tipico": true,
       "q": "En la tramitación de urgencia los plazos se reducen a la mitad, salvo los relativos a…",
       "opts": [
-        "Alegaciones y prueba",
-        "Notificaciones",
-        "Informes preceptivos",
-        "Presentación de solicitudes y recursos"
+        "Alegaciones y trámite de audiencia",
+        "Subsanación y mejora de solicitudes",
+        "Presentación de solicitudes y recursos",
+        "Informes y dictámenes preceptivos"
       ],
-      "c": 3,
-      "exp": "Art. 33: no se reducen los de presentación de solicitudes y recursos."
+      "c": 2,
+      "exp": "Art. 33: no se reducen los de presentación de solicitudes y recursos. Contra el acuerdo de urgencia no cabe recurso."
     },
     {
       "id": "i8-11",
       "tipico": true,
       "q": "¿Cuál de estas notificaciones NUNCA se practica por medios electrónicos?",
       "opts": [
-        "La de una resolución sancionadora",
         "La que contiene un cheque a favor del interesado",
+        "La de una resolución que impone una multa",
         "La de un requerimiento de subsanación",
-        "La de inicio de un procedimiento de oficio"
+        "La de un acuerdo de iniciación de oficio"
       ],
-      "c": 1,
-      "exp": "No son electrónicas las que contienen medios de pago (cheques) o elementos no digitalizables."
+      "c": 0,
+      "exp": "No son electrónicas las que contienen medios de pago (cheques) o elementos no digitalizables. Notificar una multa no es incluir un medio de pago."
     },
     {
       "id": "i8-12",
@@ -150,25 +150,25 @@
       "q": "Si un obligado a relacionarse electrónicamente presenta su solicitud en papel, la fecha de presentación será…",
       "opts": [
         "La de la presentación en papel",
-        "La de la subsanación electrónica",
-        "La del registro de salida",
-        "La de la resolución"
+        "La del requerimiento de subsanación",
+        "La de la digitalización en la oficina",
+        "La de la subsanación electrónica"
       ],
-      "c": 1,
-      "exp": "Art. 68.4 Ley 39/2015: cuenta la fecha de la subsanación."
+      "c": 3,
+      "exp": "Art. 68.4 Ley 39/2015: cuenta como fecha de presentación la de la subsanación."
     },
     {
       "id": "i8-13",
       "tipico": true,
       "q": "Cuando no se puede notificar porque se desconoce al interesado o el lugar, la notificación se hace por anuncio en…",
       "opts": [
-        "El boletín de la provincia",
-        "El tablón del Ayuntamiento",
         "El Boletín Oficial del Estado",
-        "La sede electrónica del órgano"
+        "El boletín oficial de la provincia",
+        "El tablón de edictos del Ayuntamiento",
+        "El boletín oficial de la comunidad autónoma"
       ],
-      "c": 2,
-      "exp": "Art. 44 Ley 39/2015: anuncio en el BOE (los demás son facultativos)."
+      "c": 0,
+      "exp": "Art. 44 Ley 39/2015: anuncio en el BOE; los demás son facultativos y complementarios."
     },
     {
       "id": "i8-14",
@@ -178,23 +178,23 @@
         "Semántica",
         "Técnica",
         "Organizativa",
-        "Presupuestaria"
+        "Jurídica"
       ],
       "c": 3,
-      "exp": "Las tres dimensiones son organizativa, semántica y técnica."
+      "exp": "El ENI recoge el carácter multidimensional: interoperabilidad organizativa, semántica y técnica. La «jurídica» no es una de sus dimensiones."
     },
     {
       "id": "i8-15",
       "tipico": false,
       "q": "La red que conecta las Administraciones Públicas españolas y las instituciones europeas es…",
       "opts": [
+        "La red RedIRIS",
         "La Red SARA",
-        "La red IRIS",
-        "El CTT",
-        "La DEHú"
+        "La plataforma Cl@ve",
+        "La plataforma DEHú"
       ],
-      "c": 0,
-      "exp": "Red SARA: Sistemas de Aplicaciones y Redes para las Administraciones."
+      "c": 1,
+      "exp": "Red SARA: Sistemas de Aplicaciones y Redes para las Administraciones. RedIRIS es la red académica; Cl@ve identifica y la DEHú notifica."
     },
     {
       "id": "i8-16",
@@ -207,20 +207,20 @@
         "eVisor"
       ],
       "c": 2,
-      "exp": "NEDAES: Nómina Estándar de la Administración del Estado."
+      "exp": "NEDAES: nómina. SOROLLA2: gestión económico-presupuestaria. BADARAL: recursos humanos. eVisor: justificantes de firma."
     },
     {
       "id": "i8-17",
       "tipico": true,
       "q": "¿Cuál NO es un principio básico del ENS?",
       "opts": [
+        "Mínimo privilegio",
         "Vigilancia continua",
         "Reevaluación periódica",
-        "Diferenciación de responsabilidades",
-        "Centralización de la seguridad en un solo órgano"
+        "Líneas de defensa"
       ],
-      "c": 3,
-      "exp": "Los principios incluyen proceso integral, riesgos, prevención-detección-respuesta-conservación, líneas de defensa, vigilancia, reevaluación y diferenciación de responsabilidades."
+      "c": 0,
+      "exp": "El mínimo privilegio es un requisito mínimo del ENS, no un principio básico. Los principios: proceso integral, riesgos, prevención-detección-respuesta-conservación, líneas de defensa, vigilancia continua, reevaluación periódica y diferenciación de responsabilidades."
     },
     {
       "id": "i8-18",
@@ -229,63 +229,180 @@
       "opts": [
         "Los informes preceptivos",
         "Los borradores y notas internas",
-        "Las notificaciones",
-        "La copia de la resolución"
+        "Los informes facultativos",
+        "Las notificaciones y publicaciones"
       ],
       "c": 1,
-      "exp": "La información auxiliar o de apoyo (notas, borradores, opiniones) no forma parte del expediente."
+      "exp": "La información auxiliar o de apoyo (notas, borradores, opiniones) no forma parte del expediente, salvo los informes preceptivos y facultativos."
     },
     {
       "id": "i8-19",
       "tipico": true,
       "q": "El principio de preferencia del medio electrónico entre Administraciones se consagra en el…",
       "opts": [
-        "Art. 13 Ley 39/2015",
+        "Art. 3.1 Ley 40/2015",
+        "Art. 14.2 Ley 39/2015",
         "Art. 3.2 Ley 40/2015",
-        "Art. 156 Ley 40/2015",
-        "Art. 2 RD 203/2021"
+        "Art. 156 Ley 40/2015"
       ],
-      "c": 1,
-      "exp": "Art. 3.2 Ley 40/2015: las Administraciones se relacionan entre sí por medios electrónicos."
+      "c": 2,
+      "exp": "Art. 3.2 Ley 40/2015. El 14.2 Ley 39/2015 obliga a ciertos ciudadanos y el 156 Ley 40/2015 recoge el ENS y el ENI."
     },
     {
       "id": "i8-20",
       "tipico": false,
       "q": "El plazo general para subsanar defectos de una solicitud es de…",
       "opts": [
-        "5 días",
-        "15 días",
-        "10 días",
-        "1 mes"
+        "10 días hábiles",
+        "5 días hábiles",
+        "15 días hábiles",
+        "10 días naturales"
       ],
-      "c": 2,
-      "exp": "10 días; si no se subsana, se tiene por desistido. Ampliable 5 días en algunos casos."
+      "c": 0,
+      "exp": "10 días (hábiles); si no se subsana, se tiene por desistido. Ampliable hasta 5 días en algunos casos."
     },
     {
       "id": "i8-21",
       "tipico": false,
       "q": "El principio por el que la Administración ofrece servicios precumplimentados y se anticipa a las necesidades es el de…",
       "opts": [
-        "Personalización y proactividad",
         "Facilidad de uso",
-        "Neutralidad tecnológica",
-        "Proporcionalidad"
+        "Accesibilidad",
+        "Neutralidad tecnológica y adaptabilidad",
+        "Personalización y proactividad"
       ],
-      "c": 0,
-      "exp": "Art. 2 RD 203/2021: personalización y proactividad."
+      "c": 3,
+      "exp": "Art. 2 RD 203/2021: personalización y proactividad (servicios precumplimentados y anticipación)."
     },
     {
       "id": "i8-22",
       "tipico": true,
       "q": "Las copias auténticas realizadas por una Administración…",
       "opts": [
-        "Solo valen en esa Administración",
-        "Valen en todas y tienen la misma eficacia que el original",
-        "Necesitan legalización notarial",
-        "Caducan a los 5 años"
+        "Tienen la misma validez que el original solo en la Administración emisora",
+        "Tienen la misma validez que el original en todas las Administraciones",
+        "Tienen menor eficacia que el original salvo cotejo notarial",
+        "Tienen la misma validez que el original durante cinco años"
       ],
       "c": 1,
-      "exp": "Art. 27 Ley 39/2015: misma validez que el original y válidas en las restantes Administraciones."
+      "exp": "Art. 27 Ley 39/2015: misma validez y eficacia que el original y válidas en las restantes Administraciones."
+    },
+    {
+      "id": "i8-23",
+      "tipico": true,
+      "q": "Según el RD 203/2021, el cambio de medio (electrónico o no) de una persona física surte efectos…",
+      "opts": [
+        "Desde el décimo día hábil siguiente a que el órgano tenga constancia",
+        "Desde el quinto día natural siguiente a que el órgano tenga constancia",
+        "Desde el quinto día hábil siguiente a que el órgano tenga constancia",
+        "Desde el mismo día en que el órgano tenga constancia"
+      ],
+      "c": 2,
+      "exp": "Desde el quinto día hábil siguiente a aquel en que el órgano tenga constancia."
+    },
+    {
+      "id": "i8-24",
+      "tipico": false,
+      "q": "El sucesor de un interesado debe comunicar la sucesión al órgano en el plazo de…",
+      "opts": [
+        "10 días hábiles",
+        "15 días naturales",
+        "1 mes",
+        "15 días hábiles"
+      ],
+      "c": 3,
+      "exp": "15 días hábiles desde la sucesión o la inscripción de la defunción."
+    },
+    {
+      "id": "i8-25",
+      "tipico": false,
+      "q": "Pedida por el interesado una copia auténtica, la Administración debe expedirla en el plazo de…",
+      "opts": [
+        "15 días",
+        "10 días",
+        "20 días",
+        "1 mes"
+      ],
+      "c": 0,
+      "exp": "15 días desde la recepción de la solicitud en el registro."
+    },
+    {
+      "id": "i8-26",
+      "tipico": true,
+      "q": "Una notificación electrónica se entiende practicada en el momento en que…",
+      "opts": [
+        "Se pone a disposición del interesado",
+        "Se accede a su contenido",
+        "Se envía el aviso al correo",
+        "Transcurren 10 días naturales"
+      ],
+      "c": 1,
+      "exp": "Se practica al acceder al contenido. A los 10 días naturales sin acceso se entiende rechazada; el aviso es solo informativo; la puesta a disposición cumple el deber de notificar en plazo."
+    },
+    {
+      "id": "i8-27",
+      "tipico": true,
+      "q": "Si un interesado recibe la misma notificación por varios cauces, se toma como fecha de notificación…",
+      "opts": [
+        "La de la producida en primer lugar",
+        "La de la producida en último lugar",
+        "La de la electrónica en todo caso",
+        "La de la que elija el interesado"
+      ],
+      "c": 0,
+      "exp": "La de la notificación producida en primer lugar."
+    },
+    {
+      "id": "i8-28",
+      "tipico": true,
+      "q": "El Esquema Nacional de Interoperabilidad se regula en el…",
+      "opts": [
+        "RD 3/2010, de 8 de enero",
+        "RD 311/2022, de 3 de mayo",
+        "RD 4/2010, de 8 de enero",
+        "RD 4/2010, de 3 de mayo"
+      ],
+      "c": 2,
+      "exp": "RD 4/2010, de 8 de enero. El RD 3/2010 era el ENS, sustituido por el RD 311/2022."
+    },
+    {
+      "id": "i8-29",
+      "tipico": false,
+      "q": "El Registro Electrónico de Apoderamientos de la AGE se regula en la…",
+      "opts": [
+        "Orden PCM/1382/2021",
+        "Orden PCM/1383/2021",
+        "Orden HAP/1949/2014",
+        "Orden PCM/1384/2021"
+      ],
+      "c": 3,
+      "exp": "PCM/1384/2021: apoderamientos. 1382: Registro Electrónico General. 1383: funcionarios habilitados. HAP/1949/2014: Punto de Acceso General."
+    },
+    {
+      "id": "i8-30",
+      "tipico": false,
+      "q": "Ante una caída técnica o ciberincidente que impida usar el sistema, la Administración…",
+      "opts": [
+        "Ampliará todos los plazos, incluso los ya vencidos, en la sede electrónica",
+        "Ampliará los plazos no vencidos, publicándolo en la sede electrónica",
+        "Ampliará los plazos no vencidos, publicándolo en el BOE",
+        "Podrá ampliar los plazos no vencidos, previa autorización del Ministerio"
+      ],
+      "c": 1,
+      "exp": "Se amplían los plazos no vencidos y se publica en la sede electrónica."
+    },
+    {
+      "id": "i8-31",
+      "tipico": false,
+      "q": "El directorio general de aplicaciones reutilizables (CTT) se prevé en el…",
+      "opts": [
+        "Art. 158 Ley 40/2015",
+        "Art. 156 Ley 40/2015",
+        "Art. 157 Ley 40/2015",
+        "Art. 155 Ley 40/2015"
+      ],
+      "c": 0,
+      "exp": "Art. 158 Ley 40/2015 (y art. 17 ENI). El 157 obliga a consultar el directorio antes de adquirir, y el 156 recoge ENS y ENI."
     }
   ]
 }
