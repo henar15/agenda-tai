@@ -84,7 +84,7 @@ function vTestEnd() {
     r = T.r;
   const n = nota(r);
   const fall = T.t.preguntas.map((q, i) => ({ q, i, a: T.ans[i] })).filter((x) => x.a !== x.q.c);
-  return `<div class="study"><h2>${esc(T.t.titulo)}</h2><div class="card" style="text-align:center"><div class="big" style="color:${n >= 5 ? 'var(--ok)' : 'var(--bad)'}">${n1(n)}</div><p style="margin:6px 0 0;font-weight:800">${r.aciertos} aciertos · ${r.fallos} fallos · ${r.blanco} en blanco</p><p class="sub" style="margin:4px 0 0">${T.saved ? 'Guardado en tus resultados' : 'Guardando…'}${fall.length ? ' · los fallos están en «Mis errores»' : ''}</p></div>
+  return `<div class="study"><h2>${esc(T.t.titulo)}</h2><div class="card" style="text-align:center"><div class="big" style="color:${n >= 5 ? 'var(--ok)' : 'var(--bad)'}">${n1(n)}</div><p style="margin:6px 0 0;font-weight:800">${r.aciertos} aciertos · ${r.fallos} fallos · ${r.blanco} en blanco</p><p class="sub" style="margin:4px 0 0">${T.saved ? 'Guardado en tus resultados' : 'Guardando…'}${fall.length ? ' · los fallos están en «Mis errores»' : ''}</p></div>${vCierreFin(T)}
   ${fall.length ? `<h3>Para repasar</h3><div class="list">${fall.map((x) => `<div class="row"><div class="t"><b>${rich(x.q.q)}</b><small>Correcta: ${rich(x.q.opts[x.q.c])}${x.q.exp ? ' — ' + rich(x.q.exp) : ''}</small></div></div>`).join('')}</div>` : '<p class="empty">¡Sin fallos!</p>'}
-  <div style="display:flex;gap:10px"><button class="btn ghost" data-act="tquit">Volver a los tests</button></div></div>`;
+  <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn ghost" data-act="tquit">Volver a los tests</button>${T.cierre ? `<button class="btn" data-act="cierre" data-id="${esc(T.cierre.tid)}">Ver el tema</button>` : ''}</div></div>`;
 }

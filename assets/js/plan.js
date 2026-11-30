@@ -118,7 +118,15 @@ function planDia(ref, sim) {
     });
   const ultimo = diasEstudioHasta(addD(day, 1), fin) === 0;
   const t0 = ts[0];
-  if (ultimo && t0)
+  // temas cuya semana ya pasó: primero el examen de cierre
+  const pend = cierresPendientes(day);
+  pend
+    .slice()
+    .reverse()
+    .forEach((t) => out.unshift(tareaCierre(t, true)));
+  const tc = ts.find((t) => !pend.includes(t) && puedeCierre(t.id) && !cerrado(t.id));
+  if (ultimo && tc) out.push(tareaCierre(tc, false));
+  else if (ultimo && t0)
     out.push({
       k: 't-' + dkey(day),
       tipo: 'test',
@@ -237,7 +245,7 @@ function marcarTarea(dk, on) {
 // El plan de hoy se calcula una vez y se guarda: marcar algo no lo cambia ni trae lo de mañana
 function planHoy() {
   const d = (S.diario || {})[today()] || {};
-  if (d._plan) return d._plan;
+  if (d._plan) return conCierres(d._plan);
   const H = planDia(new Date());
   if (!S.temas.length || !Object.keys(S.cards).length || !uid || !S.remoteOk) return H;
   const snap = {

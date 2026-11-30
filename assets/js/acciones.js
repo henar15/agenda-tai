@@ -98,9 +98,10 @@ async function finishTest() {
     fecha: new Date().toISOString(),
   };
   T.done = true;
-  render();
   S.res = S.res.concat([T.r]);
   kvSet('resultados');
+  trasCierre(T);
+  render();
   statAdd('q', T.t.preguntas.length);
   logAct(T.t.preguntas.length);
   T.saved = true;
@@ -266,6 +267,23 @@ document.addEventListener('click', (e) => {
     ui.idx = 0;
     ui.filtro = 'todas';
     location.hash = 'tarjetas';
+  } else if (a === 'cierre') {
+    ui.cierre = el.dataset.id;
+    ui.esq = null;
+    location.hash = 'temario';
+    render();
+    setTimeout(() => {
+      const c = document.getElementById('cierre');
+      if (c) c.scrollIntoView({ block: 'start' });
+    }, 30);
+  } else if (a === 'cierreclose') {
+    ui.cierre = null;
+    render();
+  } else if (a === 'cierrego') {
+    examenCierre(el.dataset.id);
+  } else if (a === 'cierreerr') {
+    const tid = el.dataset.id;
+    startRun('Mis errores · Tema ' + ((S.temas.find((x) => x.id === tid) || {}).codigo || ''), tid, shuffle(errTema(tid)), 'errores');
   } else if (a === 'goTest') {
     ui.scope = el.dataset.id;
     const qs = shuffle(bank(ui.scope));
@@ -348,6 +366,10 @@ document.addEventListener('click', (e) => {
       location.hash = 'tests';
     } else if (g === 'semanal') {
       startSemanal();
+    } else if (g === 'cierre' && t) {
+      ui.cierre = t;
+      location.hash = 'temario';
+      render();
     } else if (g === 'temas') location.hash = 'temario';
   } else if (a === 'xcancel') {
     ui.xcfg = null;

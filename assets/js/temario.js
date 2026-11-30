@@ -22,7 +22,7 @@ function rowTema(t) {
       ? 'Generando… listas en 1 h aprox.'
       : 'En cola: se generan cuando tu ordenador esté encendido'
     : '';
-  const acts = `<div class="acts">${cp ? `<button class="mini" data-act="goCards" data-id="${esc(t.id)}">Tarjetas (${cp.n})</button>` : ped ? `<span class="mini done">⏳ ${esc(pedTxt)}</span>` : `<button class="mini hi" data-act="pedir" data-id="${esc(t.id)}">Generar tarjetas</button>`}${nq ? `<button class="mini" data-act="goTest" data-id="${esc(t.id)}">Test</button>` : ''}${S.esq[t.id] ? `<button class="mini" data-act="esq" data-id="${esc(t.id)}">🗺️ Esquema</button>` : ''}${dominado(t.id) ? '<span class="lvl ok">✅ Lo dominas</span>' : ''}</div>`;
+  const acts = `<div class="acts">${cp ? `<button class="mini" data-act="goCards" data-id="${esc(t.id)}">Tarjetas (${cp.n})</button>` : ped ? `<span class="mini done">⏳ ${esc(pedTxt)}</span>` : `<button class="mini hi" data-act="pedir" data-id="${esc(t.id)}">Generar tarjetas</button>`}${nq ? `<button class="mini" data-act="goTest" data-id="${esc(t.id)}">Test</button>` : ''}${puedeCierre(t.id) ? `<button class="mini${cerrado(t.id) ? ' done' : ''}" data-act="cierre" data-id="${esc(t.id)}">${cerrado(t.id) ? '✅ Cerrado' : '🏁 Cerrar tema'}</button>` : ''}${S.esq[t.id] ? `<button class="mini" data-act="esq" data-id="${esc(t.id)}">🗺️ Esquema</button>` : ''}${dominado(t.id) ? '<span class="lvl ok">✅ Lo dominas</span>' : ''}</div>`;
   return `<div class="row trow"><span class="tag" style="background:${b.c}">${esc(t.codigo)}</span><div class="t"><b>${esc(t.titulo)}</b><small>${t.semana ? 'Semana del ' + esc(fmtD(t.semana)) : ''}${cp ? ' · ' + cp.s + '/' + cp.n + ' tarjetas sabidas' : ''}${nq ? ' · ' + nq + ' preguntas' : ''}${bt !== null ? ' · mejor nota ' + n1(bt) : ''}</small>${acts}</div><button class="pill p-${esc(t.estado || 'pendiente')}" data-act="estado" data-id="${esc(t.id)}" aria-label="Cambiar estado">${ESTN[t.estado] || 'Pendiente'}</button></div>`;
 }
 function vTemario() {
@@ -33,6 +33,7 @@ function vTemario() {
       ? `<section class="blk recs"><h3>📎 Recursos extra <small>· solo los ves tú</small></h3>${S.recursos.map((g) => `<div class="card"><b>${esc(g.g)}</b>${g.d ? `<p class="fine" style="margin:4px 0 8px">${esc(g.d)}</p>` : ''}<div class="rlist">${(g.items || []).map((it) => (/^https:\/\//.test(it.u) ? `<a href="${esc(it.u)}" target="_blank" rel="noopener"><b>${esc(it.t)}</b>${it.d ? `<small>${esc(it.d)}</small>` : ''}</a>` : '')).join('')}</div></div>`).join('')}</section>`
       : '';
   return (
+    (ui.cierre ? vCierre(ui.cierre) : '') +
     `<h2>Temario: 34 temas</h2><p class="sub">Tarjetas y test de cada tema. Si un tema no tiene, pulsa «Generar tarjetas» y en un rato aparecen solas.</p>${Object.keys(S.esq).length ? `<p><button class="btn ghost" data-act="esqprintall">🖨️ Imprimir todos los esquemas (${Object.keys(S.esq).length})</button></p>` : ''}${ped.length ? `<div class="warn"><span style="flex:1">Generando tarjetas de: <b>${ped.map((k) => esc(k.replace('-', '.'))).join(', ')}</b>. Tardan alrededor de 1 hora; vuelve a abrir la web para verlas.</span></div>` : ''}` +
     ['I', 'II', 'III', 'IV']
       .map((b) => {
