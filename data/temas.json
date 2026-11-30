@@ -129,6 +129,7 @@
     "id": "II-1",
     "bloque": "II",
     "codigo": "II.1",
+    "dificil": true,
     "orden": 1,
     "titulo": "Informática básica: representación de la información, arquitectura y componentes internos",
     "semana": "2027-01-25",

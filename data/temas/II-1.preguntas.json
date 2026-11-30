@@ -6,12 +6,12 @@
       "tipico": true,
       "q": "¿Cuántos bits tiene un nibble?",
       "opts": [
-        "4",
         "2",
-        "16",
-        "8"
+        "8",
+        "4",
+        "16"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "Un nibble es medio byte: 4 bits."
     },
     {
@@ -20,24 +20,24 @@
       "q": "Según la norma IEC 60027-2, un kibibyte (KiB) equivale a…",
       "opts": [
         "1024 bytes",
-        "1000 bits",
         "1000 bytes",
-        "1024 bits"
+        "1024 bits",
+        "1000 bits"
       ],
       "c": 0,
-      "exp": "Kibi = 1024; kilo = 1000."
+      "exp": "Desde 1998 (IEC 60027-2): kibi = 1024; kilo = 1000."
     },
     {
       "id": "ii1-03",
       "tipico": true,
       "q": "¿Cuántos bits se necesitan como mínimo para codificar 95 caracteres?",
       "opts": [
-        "7",
-        "8",
         "6",
-        "95"
+        "8",
+        "5",
+        "7"
       ],
-      "c": 0,
+      "c": 3,
       "exp": "2⁶ = 64 se queda corto; 2⁷ = 128 basta."
     },
     {
@@ -51,45 +51,45 @@
         "6"
       ],
       "c": 1,
-      "exp": "ASCII usa 7 bits; las versiones ampliadas, 8."
+      "exp": "ASCII usa 7 bits; el ampliado y EBCDIC, 8; UNICODE, 16."
     },
     {
       "id": "ii1-05",
       "tipico": false,
       "q": "¿Qué NO es una característica de UNICODE según el tema?",
       "opts": [
-        "Universalidad",
-        "Codifica caracteres de control",
-        "Unicidad",
-        "Uniformidad"
+        "Cubre la mayoría de los lenguajes escritos",
+        "Codifica los caracteres de control",
+        "Asigna un único código a cada carácter",
+        "Usa una longitud uniforme de 16 bits"
       ],
       "c": 1,
-      "exp": "UNICODE no codifica caracteres de control."
+      "exp": "Las 3 U (universalidad, unicidad y uniformidad) sí lo son; UNICODE no codifica caracteres de control."
     },
     {
       "id": "ii1-06",
       "tipico": true,
       "q": "El complemento a 2 de 1001 es…",
       "opts": [
+        "0110",
+        "1000",
         "1010",
-        "1110",
-        "0111",
-        "0110"
+        "0111"
       ],
-      "c": 2,
-      "exp": "Complemento a 1 (0110) + 1 = 0111."
+      "c": 3,
+      "exp": "Complemento a 1 (0110) + 1 = 0111. 0110 sería el complemento a 1."
     },
     {
       "id": "ii1-07",
       "tipico": true,
       "q": "La precisión doble en coma flotante (IEEE 754) usa…",
       "opts": [
-        "32 bits",
-        "16 bits",
         "64 bits",
+        "32 bits",
+        "80 bits",
         "128 bits"
       ],
-      "c": 2,
+      "c": 0,
       "exp": "Simple = 32 bits; doble = 64 bits."
     },
     {
@@ -97,64 +97,64 @@
       "tipico": true,
       "q": "¿Qué técnica de detección de errores se basa en el resto de una división de polinomios?",
       "opts": [
-        "Bit de paridad",
         "LRC",
-        "BCD",
-        "CRC"
+        "Bit de paridad",
+        "CRC",
+        "Código Hamming"
       ],
-      "c": 3,
-      "exp": "La verificación de redundancia cíclica (CRC)."
+      "c": 2,
+      "exp": "El CRC usa el resto de una división de polinomios; el LRC comprueba la paridad de un grupo de caracteres."
     },
     {
       "id": "ii1-09",
       "tipico": true,
       "q": "Los 4 componentes de un sistema son entrada, procesamiento, salida y…",
       "opts": [
+        "Almacenamiento",
         "Control",
-        "Transmisión",
         "Retroalimentación",
-        "Almacenamiento"
+        "Clasificación"
       ],
       "c": 2,
-      "exp": "El almacenamiento es opcional; la retroalimentación es componente."
+      "exp": "Entrada, procesamiento, salida y retroalimentación."
     },
     {
       "id": "ii1-10",
       "tipico": true,
       "q": "La arquitectura con una única memoria para datos e instrucciones es la…",
       "opts": [
-        "ARM",
         "Von Neumann",
         "Harvard",
-        "Flynn"
+        "Harvard modificada",
+        "De flujo de datos"
       ],
-      "c": 1,
-      "exp": "Von Neumann (o Princeton), 1945."
+      "c": 0,
+      "exp": "Von Neumann (o Princeton), 1945: una sola memoria para datos e instrucciones."
     },
     {
       "id": "ii1-11",
       "tipico": true,
       "q": "La arquitectura Harvard se caracteriza por…",
       "opts": [
-        "Usar solo instrucciones complejas",
-        "Carecer de unidad de control",
-        "Un solo bus compartido",
-        "Memorias separadas para instrucciones y datos"
+        "Una única memoria para instrucciones y datos, con un bus compartido",
+        "Memorias separadas para instrucciones y datos, con un bus compartido",
+        "Una memoria para instrucciones y otra para la pila, con buses propios",
+        "Memorias separadas para instrucciones y datos, con buses propios"
       ],
       "c": 3,
-      "exp": "Permite acceder a las dos memorias a la vez. Se usa en microcontroladores y DSP."
+      "exp": "Dos memorias con conexiones propias: acceso simultáneo. Se usa en microcontroladores y DSP."
     },
     {
       "id": "ii1-12",
       "tipico": true,
       "q": "¿Qué tecnología define la 2ª generación de ordenadores?",
       "opts": [
-        "Transistores",
         "Circuitos integrados",
-        "Microprocesador",
-        "Válvulas de vacío"
+        "Transistores",
+        "Válvulas de vacío",
+        "Integración LSI"
       ],
-      "c": 0,
+      "c": 1,
       "exp": "El transistor sustituye a las válvulas (TRADIC, 1954)."
     },
     {
@@ -162,12 +162,12 @@
       "tipico": false,
       "q": "El microprocesador y los ordenadores personales aparecen en la…",
       "opts": [
-        "5ª generación",
         "3ª generación",
         "4ª generación",
+        "5ª generación",
         "2ª generación"
       ],
-      "c": 2,
+      "c": 1,
       "exp": "4ª generación, con integración LSI y VLSI."
     },
     {
@@ -175,12 +175,12 @@
       "tipico": true,
       "q": "¿Qué bus transporta las posiciones de memoria a las que se quiere acceder?",
       "opts": [
-        "FSB",
-        "Bus de direcciones",
         "Bus de datos",
-        "Bus de control"
+        "Bus de control",
+        "Bus de expansión",
+        "Bus de direcciones"
       ],
-      "c": 1,
+      "c": 3,
       "exp": "El bus de direcciones lleva las direcciones de memoria o de E/S."
     },
     {
@@ -188,12 +188,12 @@
       "tipico": true,
       "q": "La primera tarea que realiza la BIOS al encender el equipo es…",
       "opts": [
-        "Consultar el MBR",
-        "Cargar el bootloader",
         "Ejecutar el POST",
-        "Cargar el kernel"
+        "Consultar la CMOS",
+        "Cargar el bootloader",
+        "Leer el MBR"
       ],
-      "c": 2,
+      "c": 0,
       "exp": "Primero el POST; luego consulta la CMOS y al final carga el bootloader."
     },
     {
@@ -201,25 +201,25 @@
       "tipico": true,
       "q": "¿Cuál es una ventaja de UEFI frente a la BIOS?",
       "opts": [
-        "Está escrita en ensamblador",
-        "No permite usar el ratón",
-        "Solo admite discos de hasta 2 TB",
-        "Admite discos de más de 2 TB y arranque seguro"
+        "Admite discos de hasta 2 TB y arranque seguro",
+        "Está escrita en ensamblador y admite arranque seguro",
+        "Admite discos de más de 2 TB y arranque seguro",
+        "Admite discos de más de 2 TB pero solo en modo texto"
       ],
-      "c": 3,
-      "exp": "UEFI, escrita en C, admite discos >2 TB, ratón y Secure Boot."
+      "c": 2,
+      "exp": "UEFI, escrita en C, admite discos de más de 2 TB, ratón y Secure Boot."
     },
     {
       "id": "ii1-17",
       "tipico": true,
       "q": "La versión del chip TPM que exige Windows 11 es la…",
       "opts": [
-        "2.0",
         "1.2",
-        "3.0",
-        "1.0"
+        "1.1",
+        "2.0",
+        "3.0"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "TPM 2.0."
     },
     {
@@ -227,26 +227,26 @@
       "tipico": false,
       "q": "La puerta lógica NAND también se conoce como…",
       "opts": [
-        "Barra de Pierce",
-        "Puerta buffer",
         "Barra de Sheffer",
-        "Función par"
+        "Barra de Pierce",
+        "Función equivalencia",
+        "Puerta inhibidora"
       ],
-      "c": 2,
-      "exp": "NAND = barra de Sheffer; NOR = barra de Pierce."
+      "c": 0,
+      "exp": "NAND = barra de Sheffer; NOR = barra de Pierce; XNOR = equivalencia."
     },
     {
       "id": "ii1-19",
       "tipico": true,
       "q": "La puerta XOR da 1 cuando…",
       "opts": [
-        "Solo una de las entradas es 1",
         "Las dos entradas son iguales",
-        "Alguna entrada es 1",
-        "Las dos entradas son 1"
+        "Al menos una entrada es 1",
+        "Ninguna de las entradas es 1",
+        "Solo una de las entradas es 1"
       ],
-      "c": 0,
-      "exp": "XOR: una sí y la otra no."
+      "c": 3,
+      "exp": "XOR: una sí y la otra no. «Al menos una» es OR; «iguales» es XNOR."
     },
     {
       "id": "ii1-20",
@@ -255,8 +255,8 @@
       "opts": [
         "Registro de instrucción",
         "Contador de programa",
-        "Acumulador",
-        "Registro índice"
+        "Registro de direcciones de memoria",
+        "Puntero de pila"
       ],
       "c": 1,
       "exp": "El contador de programa (PC o instruction pointer)."
@@ -266,13 +266,13 @@
       "tipico": true,
       "q": "¿Qué afirmación sobre RISC es correcta?",
       "opts": [
-        "Instrucciones complejas de varios ciclos",
+        "Muchas instrucciones complejas, normalmente de varios ciclos",
         "Pocas instrucciones simples, normalmente de un ciclo",
-        "El hardware Intel está basado en RISC",
-        "Pocos registros de uso general"
+        "Pocas instrucciones simples, con pocos registros generales",
+        "Muchas instrucciones simples, sin uso de pipeline"
       ],
       "c": 1,
-      "exp": "RISC: repertorio simple, un ciclo, pipeline y muchos registros. Intel es CISC."
+      "exp": "RISC: repertorio simple, un ciclo, pipeline y muchos registros. CISC (Intel): instrucciones complejas de varios ciclos."
     },
     {
       "id": "ii1-22",
@@ -280,11 +280,11 @@
       "q": "¿Qué memoria es volátil?",
       "opts": [
         "ROM",
-        "RAM",
-        "Flash",
-        "EEPROM"
+        "Flash NAND",
+        "EEPROM",
+        "RAM"
       ],
-      "c": 1,
+      "c": 3,
       "exp": "La RAM pierde su contenido al apagar."
     },
     {
@@ -293,24 +293,24 @@
       "q": "La memoria caché se construye con…",
       "opts": [
         "SRAM",
-        "Flash NAND",
         "DRAM",
-        "EPROM"
+        "DDR SDRAM",
+        "Flash NAND"
       ],
       "c": 0,
-      "exp": "SRAM: transistores, muy rápida, sin refresco."
+      "exp": "SRAM: transistores, muy rápida, sin refresco. La DRAM usa condensadores."
     },
     {
       "id": "ii1-24",
       "tipico": true,
       "q": "Cuando el sistema pasa más tiempo paginando que ejecutando procesos se produce…",
       "opts": [
+        "Swapping",
+        "Paginación bajo demanda",
         "Thrashing",
-        "Pipelining",
-        "Dual channel",
-        "Swapping"
+        "Pipelining"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "Thrashing o hiperpaginación. Mejor solución: más RAM."
     },
     {
@@ -320,11 +320,128 @@
       "opts": [
         "MIMD",
         "SIMD",
-        "MISD",
-        "SISD"
+        "SISD",
+        "MISD"
+      ],
+      "c": 2,
+      "exp": "SISD: una instrucción y un dato por ciclo."
+    },
+    {
+      "id": "ii1-26",
+      "tipico": true,
+      "q": "En coma flotante de precisión simple (IEEE 754, 32 bits) el reparto es…",
+      "opts": [
+        "1 bit de signo, 8 de exponente y 23 de mantisa",
+        "1 bit de signo, 11 de exponente y 20 de mantisa",
+        "1 bit de signo, 7 de exponente y 24 de mantisa",
+        "1 bit de signo, 11 de exponente y 52 de mantisa"
+      ],
+      "c": 0,
+      "exp": "Simple: 1 + 8 (sesgo 127) + 23. El reparto 1 + 11 + 52 es el de doble precisión."
+    },
+    {
+      "id": "ii1-27",
+      "tipico": true,
+      "q": "La puerta XNOR de dos entradas da 1 cuando…",
+      "opts": [
+        "Las dos entradas son distintas",
+        "Las dos entradas son 1",
+        "Alguna de las entradas es 0",
+        "Las dos entradas son iguales"
       ],
       "c": 3,
-      "exp": "SISD: una instrucción y un dato por ciclo."
+      "exp": "XNOR es la XOR negada: 1 con 0-0 o 1-1."
+    },
+    {
+      "id": "ii1-28",
+      "tipico": true,
+      "q": "Según Davenport y Prusak, ¿cuál NO es una de las 5 C que convierten un dato en información?",
+      "opts": [
+        "Contextualización",
+        "Comparación",
+        "Categorización",
+        "Condensación"
+      ],
+      "c": 1,
+      "exp": "Las 5 C: contextualización, categorización, cálculo, corrección y condensación. La comparación pasa la información a conocimiento."
+    },
+    {
+      "id": "ii1-29",
+      "tipico": true,
+      "q": "En un zócalo LGA…",
+      "opts": [
+        "Los pines están en el procesador",
+        "Los pines están en la placa base",
+        "Los pines están en el procesador y se fija con palanca ZIF",
+        "Los pines están en la placa y se fija con palanca ZIF"
+      ],
+      "c": 1,
+      "exp": "LGA: pines en la placa. PGA: pines en el procesador (ZIF con palanca)."
+    },
+    {
+      "id": "ii1-30",
+      "tipico": true,
+      "q": "El northbridge comunica la CPU con…",
+      "opts": [
+        "Los puertos USB y el audio",
+        "Los discos y los periféricos",
+        "La RAM y los puertos USB",
+        "La RAM y la tarjeta gráfica"
+      ],
+      "c": 3,
+      "exp": "Norte: RAM y gráfica (por el FSB). Sur: USB, audio, discos y periféricos."
+    },
+    {
+      "id": "ii1-31",
+      "tipico": true,
+      "q": "La tecnología de AMD equivalente al Hyper-Threading de Intel es…",
+      "opts": [
+        "SMT",
+        "AMD-V",
+        "Turbo Core",
+        "Infinity Fabric"
+      ],
+      "c": 0,
+      "exp": "Núcleos lógicos: Hyper-Threading en Intel y SMT en AMD."
+    },
+    {
+      "id": "ii1-32",
+      "tipico": true,
+      "q": "La memoria DDR5 apareció en…",
+      "opts": [
+        "2014",
+        "2017",
+        "2020",
+        "2022"
+      ],
+      "c": 2,
+      "exp": "DDR1 2000, DDR2 2003, DDR3 2007, DDR4 2014 y DDR5 2020."
+    },
+    {
+      "id": "ii1-33",
+      "tipico": true,
+      "q": "La memoria CMOS que guarda la configuración de la BIOS…",
+      "opts": [
+        "Es ROM de 64 a 256 bytes que no necesita alimentación",
+        "Es RAM de 64 a 256 KB alimentada por la fuente",
+        "Es RAM de 64 a 256 bytes alimentada por la pila de la placa",
+        "Es Flash de 64 a 256 bytes alimentada por la pila de la placa"
+      ],
+      "c": 2,
+      "exp": "RAM de 64 a 256 bytes alimentada por la pila de la placa (normalmente CR2032)."
+    },
+    {
+      "id": "ii1-34",
+      "tipico": true,
+      "q": "En el direccionamiento indirecto, la instrucción…",
+      "opts": [
+        "Trae la dirección de donde está la dirección del operando",
+        "Trae el propio operando dentro de la instrucción",
+        "Trae la dirección real donde está el operando",
+        "Trae un desplazamiento que se suma al registro base"
+      ],
+      "c": 0,
+      "exp": "Inmediato: operando en la instrucción; directo: dirección real; indirecto: dirección de la dirección."
     }
   ]
 }
