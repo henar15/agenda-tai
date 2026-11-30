@@ -6,13 +6,13 @@
       "tipico": true,
       "q": "SQL es un lenguaje…",
       "opts": [
-        "Declarativo",
         "Procedimental",
-        "Imperativo puro",
+        "Imperativo",
+        "Declarativo",
         "Orientado a objetos"
       ],
-      "c": 0,
-      "exp": "Declarativo: se indica qué se quiere, no cómo."
+      "c": 2,
+      "exp": "Declarativo: se indica qué se quiere, no cómo (como el cálculo relacional; el álgebra relacional es procedimental)."
     },
     {
       "id": "iii3-02",
@@ -21,11 +21,11 @@
       "opts": [
         "1977",
         "1979",
-        "1986",
-        "1992"
+        "1987",
+        "1986"
       ],
-      "c": 2,
-      "exp": "ANSI en octubre de 1986; ISO en 1987 (SQL/86)."
+      "c": 3,
+      "exp": "ANSI en octubre de 1986; ISO en 1987 (SQL/86). 1977: System R; 1979: Oracle V."
     },
     {
       "id": "iii3-03",
@@ -33,51 +33,51 @@
       "q": "El lenguaje del que deriva SQL, creado por IBM para System R, es…",
       "opts": [
         "QUEL",
-        "SEQUEL",
         "QBE",
-        "Datalog"
+        "Datalog",
+        "SEQUEL"
       ],
-      "c": 1,
-      "exp": "SEQUEL (Structured English QUEry Language)."
+      "c": 3,
+      "exp": "SEQUEL (Structured English QUEry Language), implementado en 1977 en System R."
     },
     {
       "id": "iii3-04",
       "tipico": true,
       "q": "¿Qué versión del estándar incorporó la sentencia TRUNCATE?",
       "opts": [
-        "SQL:1999",
         "SQL:2003",
-        "SQL:2016",
-        "SQL:2008"
+        "SQL:2008",
+        "SQL:2011",
+        "SQL:1999"
       ],
-      "c": 3,
-      "exp": "SQL:2008 añadió TRUNCATE y los triggers INSTEAD OF."
+      "c": 1,
+      "exp": "SQL:2008 añadió TRUNCATE, ORDER BY fuera de cursores y los triggers INSTEAD OF. SQL:1999 añadió los triggers."
     },
     {
       "id": "iii3-05",
       "tipico": false,
       "q": "El soporte de JSON se incorporó en…",
       "opts": [
-        "SQL:2006",
         "SQL:2011",
         "SQL:2019",
-        "SQL:2016"
+        "SQL:2016",
+        "SQL:2006"
       ],
-      "c": 3,
-      "exp": "SQL:2016: JSON, funciones de tabla y patrones por filas."
+      "c": 2,
+      "exp": "SQL:2016: JSON, funciones de tabla y patrones por filas. 2011: datos temporales; 2019: arrays multidimensionales; 2006: XML/XQuery."
     },
     {
       "id": "iii3-06",
       "tipico": true,
       "q": "¿Cuál NO es un comando DDL?",
       "opts": [
+        "TRUNCATE",
         "MERGE",
         "ALTER",
-        "TRUNCATE",
-        "CREATE"
+        "DROP"
       ],
-      "c": 0,
-      "exp": "MERGE es DML."
+      "c": 1,
+      "exp": "MERGE es DML; DDL: CREATE, DROP, ALTER y TRUNCATE."
     },
     {
       "id": "iii3-07",
@@ -85,24 +85,24 @@
       "q": "GRANT y REVOKE pertenecen a…",
       "opts": [
         "DDL",
+        "TCL",
         "DML",
-        "DCL",
-        "TCL"
+        "DCL"
       ],
-      "c": 2,
-      "exp": "DCL controla los permisos."
+      "c": 3,
+      "exp": "DCL controla los permisos; TCL las transacciones (COMMIT, ROLLBACK, SAVEPOINT)."
     },
     {
       "id": "iii3-08",
       "tipico": true,
       "q": "El orden lógico de ejecución de una consulta empieza por…",
       "opts": [
-        "SELECT",
         "FROM",
+        "SELECT",
         "WHERE",
-        "ORDER BY"
+        "GROUP BY"
       ],
-      "c": 1,
+      "c": 0,
       "exp": "Primero FROM/JOIN, luego WHERE, GROUP BY, HAVING, SELECT y ORDER BY."
     },
     {
@@ -110,13 +110,13 @@
       "tipico": true,
       "q": "En LIKE, el comodín que sustituye exactamente un carácter es…",
       "opts": [
-        "_",
         "%",
+        "_",
         "*",
-        "#"
+        "?"
       ],
-      "c": 0,
-      "exp": "_ = un carácter; % = cualquier número."
+      "c": 1,
+      "exp": "_ = un carácter; % = cualquier número (incluso ninguno)."
     },
     {
       "id": "iii3-10",
@@ -124,38 +124,38 @@
       "q": "Un campo con valor 0 o con una cadena vacía…",
       "opts": [
         "Es NULL",
-        "Es UNKNOWN",
+        "Es NULL solo si es la cadena vacía",
         "No es NULL",
-        "Solo es NULL si es numérico"
+        "Es NULL solo si el campo es numérico"
       ],
       "c": 2,
-      "exp": "Un espacio, cadena vacía o cero no son NULL."
+      "exp": "Un espacio, una cadena vacía o un cero no son NULL; se buscan nulos con IS NULL."
     },
     {
       "id": "iii3-11",
       "tipico": true,
       "q": "Para filtrar grupos según una función de agregado se usa…",
       "opts": [
-        "WHERE",
         "HAVING",
-        "DISTINCT",
+        "WHERE",
+        "GROUP BY",
         "ORDER BY"
       ],
-      "c": 1,
-      "exp": "HAVING filtra grupos y va con GROUP BY."
+      "c": 0,
+      "exp": "HAVING filtra grupos y va con GROUP BY; WHERE filtra filas y no admite funciones de agregado."
     },
     {
       "id": "iii3-12",
       "tipico": false,
       "q": "COUNT(*)…",
       "opts": [
-        "No cuenta nulos",
-        "Admite DISTINCT",
-        "Solo vale en columnas numéricas",
-        "Cuenta todas las filas, con nulos y duplicados"
+        "Cuenta todas las filas excepto las que tienen nulos",
+        "Cuenta todas las filas, con nulos y duplicados",
+        "Cuenta solo los valores distintos y no nulos",
+        "Cuenta todas las filas excepto las duplicadas"
       ],
-      "c": 3,
-      "exp": "COUNT(*) cuenta cada fila; COUNT(DISTINCT) cuenta únicos no nulos."
+      "c": 1,
+      "exp": "COUNT(*) cuenta cada fila; COUNT(DISTINCT campo) cuenta valores únicos no nulos."
     },
     {
       "id": "iii3-13",
@@ -163,24 +163,24 @@
       "q": "¿Qué diferencia a UNION de UNION ALL?",
       "opts": [
         "UNION ALL elimina duplicados",
-        "No hay diferencia",
-        "UNION solo une dos tablas",
-        "UNION elimina duplicados"
+        "UNION elimina duplicados",
+        "UNION ordena siempre el resultado",
+        "UNION ALL exige el mismo número de filas"
       ],
-      "c": 3,
-      "exp": "UNION quita repetidos; UNION ALL los muestra y es más rápida."
+      "c": 1,
+      "exp": "UNION quita repetidos; UNION ALL los muestra y es más rápida. Ambas exigen mismas columnas, tipos y orden."
     },
     {
       "id": "iii3-14",
       "tipico": true,
       "q": "El producto cartesiano de dos tablas se obtiene con…",
       "opts": [
-        "CROSS JOIN",
-        "FULL JOIN",
-        "INNER JOIN",
-        "LEFT JOIN"
+        "FULL OUTER JOIN",
+        "NATURAL JOIN",
+        "LEFT OUTER JOIN",
+        "CROSS JOIN"
       ],
-      "c": 0,
+      "c": 3,
       "exp": "CROSS JOIN combina cada fila con todas las de la otra tabla."
     },
     {
@@ -188,13 +188,13 @@
       "tipico": false,
       "q": "Un FULL JOIN puede simularse con…",
       "opts": [
-        "INNER JOIN + CROSS JOIN",
-        "Dos INNER JOIN",
+        "LEFT JOIN INTERSECT RIGHT JOIN",
         "LEFT JOIN UNION RIGHT JOIN",
-        "Una subconsulta con ANY"
+        "LEFT JOIN UNION INNER JOIN",
+        "INNER JOIN UNION CROSS JOIN"
       ],
-      "c": 2,
-      "exp": "Unión de un LEFT y un RIGHT JOIN."
+      "c": 1,
+      "exp": "Unión de un LEFT y un RIGHT JOIN; con INTERSECT solo quedarían las coincidencias (como un INNER JOIN)."
     },
     {
       "id": "iii3-16",
@@ -202,38 +202,38 @@
       "q": "Sobre PRIMARY KEY y UNIQUE, es FALSO que…",
       "opts": [
         "Solo puede haber una PRIMARY KEY por tabla",
+        "La PRIMARY KEY puede ser compuesta",
         "PRIMARY KEY admite nulos",
-        "Puede haber varios UNIQUE",
         "UNIQUE admite nulos"
       ],
-      "c": 1,
-      "exp": "La PK exige valores únicos y no nulos."
+      "c": 2,
+      "exp": "La PK exige valores únicos y no nulos; UNIQUE sí admite nulos y puede haber varios."
     },
     {
       "id": "iii3-17",
       "tipico": false,
       "q": "Una vista creada con CREATE VIEW…",
       "opts": [
+        "Almacena una copia de los datos al crearse",
         "No almacena datos y muestra siempre los actuales",
-        "Almacena una copia de los datos",
-        "Solo puede usar una tabla",
-        "No puede consultarse con SELECT"
+        "No almacena datos pero solo puede usar una tabla",
+        "Almacena los datos y se refresca con cada COMMIT"
       ],
-      "c": 0,
-      "exp": "Es una consulta guardada; no guarda datos físicamente."
+      "c": 1,
+      "exp": "Es una consulta guardada; no guarda datos físicamente y muestra los datos reales del momento."
     },
     {
       "id": "iii3-18",
       "tipico": true,
       "q": "TRUNCATE TABLE…",
       "opts": [
-        "Elimina la tabla y su estructura",
-        "Admite WHERE",
+        "Borra todas las filas y también la estructura",
+        "Borra las filas que cumplen el WHERE",
         "Borra todas las filas y deja la estructura",
-        "Es un comando DCL"
+        "Es un comando DML que admite WHERE"
       ],
       "c": 2,
-      "exp": "Vacía la tabla, deja la estructura y no admite WHERE."
+      "exp": "Vacía la tabla, deja la estructura, no admite WHERE y es DDL. Eliminar la estructura es DROP."
     },
     {
       "id": "iii3-19",
@@ -241,37 +241,37 @@
       "q": "La 'I' de ACID significa…",
       "opts": [
         "Integridad",
-        "Aislamiento",
-        "Indexación",
-        "Inmediatez"
+        "Independencia",
+        "Indivisibilidad",
+        "Aislamiento"
       ],
-      "c": 1,
-      "exp": "Atomicidad, Consistencia, aIslamiento y Durabilidad."
+      "c": 3,
+      "exp": "Atomicidad, Consistencia, aIslamiento (Isolation) y Durabilidad."
     },
     {
       "id": "iii3-20",
       "tipico": false,
       "q": "Para deshacer solo parte de una transacción se usa…",
       "opts": [
-        "COMMIT",
-        "SET TRANSACTION",
+        "ROLLBACK",
         "RELEASE SAVEPOINT",
+        "SET TRANSACTION",
         "ROLLBACK TO SAVEPOINT"
       ],
       "c": 3,
-      "exp": "SAVEPOINT marca un punto al que volver sin revertirlo todo."
+      "exp": "SAVEPOINT marca un punto al que volver sin revertirlo todo; RELEASE SAVEPOINT elimina el punto y ROLLBACK lo deshace todo."
     },
     {
       "id": "iii3-21",
       "tipico": false,
       "q": "Si @@FETCH_STATUS devuelve -1…",
       "opts": [
-        "El FETCH fue correcto",
-        "La fila desapareció",
-        "El cursor está cerrado",
-        "El FETCH falló"
+        "La fila leída desapareció",
+        "El FETCH se ejecutó con éxito",
+        "El FETCH falló",
+        "El cursor aún no se ha abierto"
       ],
-      "c": 3,
+      "c": 2,
       "exp": "0 = éxito, -1 = fallo, -2 = fila desaparecida."
     },
     {
@@ -279,12 +279,12 @@
       "tipico": true,
       "q": "Los procedimientos almacenados del sistema empiezan por…",
       "opts": [
-        "sp_",
         "spu_",
-        "sys_",
-        "proc_"
+        "usp_",
+        "sp_",
+        "sys_"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "Sistema: sp_; de usuario se recomienda spu_."
     },
     {
@@ -292,39 +292,169 @@
       "tipico": true,
       "q": "Un trigger asociado a DELETE puede usar…",
       "opts": [
+        "Solo OLD",
         "Solo NEW",
         "OLD y NEW",
-        "Solo OLD",
-        "Ninguno"
+        "Ni OLD ni NEW"
       ],
-      "c": 2,
-      "exp": "En DELETE no hay registro nuevo: solo OLD."
+      "c": 0,
+      "exp": "INSERT: solo NEW; DELETE: solo OLD; UPDATE: OLD y NEW."
     },
     {
       "id": "iii3-24",
       "tipico": true,
       "q": "¿Cuál de estas afirmaciones sobre los triggers es correcta?",
       "opts": [
-        "Se invocan con EXECUTE",
-        "Se ejecutan automáticamente ante INSERT, UPDATE o DELETE",
-        "Reciben parámetros de entrada",
-        "Pueden ejecutar COMMIT"
+        "Se ejecutan automáticamente ante INSERT, UPDATE o SELECT",
+        "Se invocan con EXECUTE ante INSERT, UPDATE o DELETE",
+        "Se ejecutan automáticamente y pueden usar COMMIT",
+        "Se ejecutan automáticamente ante INSERT, UPDATE o DELETE"
       ],
-      "c": 1,
-      "exp": "No se invocan ni reciben parámetros; se disparan solos."
+      "c": 3,
+      "exp": "No se invocan, no reciben parámetros ni pueden usar COMMIT/ROLLBACK; se disparan solos ante INSERT, UPDATE o DELETE."
     },
     {
       "id": "iii3-25",
       "tipico": false,
       "q": "El SQL dinámico, frente al estático…",
       "opts": [
+        "Es menos flexible pero más eficiente",
         "Es más flexible pero menos eficiente",
-        "Se compila antes de ejecutarse",
-        "Es más eficiente",
-        "Usa EXEC SQL obligatoriamente"
+        "Es más flexible y también más eficiente",
+        "Se compila una sola vez antes de ejecutarse"
+      ],
+      "c": 1,
+      "exp": "Se construye y compila en ejecución: flexible pero menos eficiente. El estático se valida una sola vez y es más rápido."
+    },
+    {
+      "id": "iii3-26",
+      "tipico": false,
+      "q": "¿Qué lenguaje de consulta se utiliza para grafos RDF?",
+      "opts": [
+        "MDX",
+        "XQuery",
+        "OQL",
+        "SPARQL"
+      ],
+      "c": 3,
+      "exp": "MDX: OLAP · SPARQL: RDF · XQuery: XML · OQL: BD orientadas a objetos."
+    },
+    {
+      "id": "iii3-27",
+      "tipico": true,
+      "q": "En SQL Server, el rango del tipo TINYINT es…",
+      "opts": [
+        "De -128 a 127",
+        "De 0 a 255",
+        "De 0 a 65.535",
+        "De -32.768 a 32.767"
+      ],
+      "c": 1,
+      "exp": "TINYINT: 0 a 255; SMALLINT: unos ±32.000 (2 bytes)."
+    },
+    {
+      "id": "iii3-28",
+      "tipico": true,
+      "q": "¿Cuál es el valor máximo que admite una columna DECIMAL(5,2)?",
+      "opts": [
+        "99999.99",
+        "99.999",
+        "999.99",
+        "9999.99"
+      ],
+      "c": 2,
+      "exp": "p = 5 dígitos en total y s = 2 decimales: 999.99."
+    },
+    {
+      "id": "iii3-29",
+      "tipico": true,
+      "q": "En el orden lógico de ejecución de una consulta, ¿qué cláusula se procesa justo después de HAVING?",
+      "opts": [
+        "ORDER BY",
+        "GROUP BY",
+        "WHERE",
+        "SELECT"
+      ],
+      "c": 3,
+      "exp": "FROM/JOIN → WHERE → GROUP BY → HAVING → SELECT → ORDER BY."
+    },
+    {
+      "id": "iii3-30",
+      "tipico": true,
+      "q": "El ciclo de vida de un cursor sigue el orden…",
+      "opts": [
+        "DECLARE, OPEN, FETCH, CLOSE, DEALLOCATE",
+        "OPEN, DECLARE, FETCH, CLOSE, DEALLOCATE",
+        "DECLARE, OPEN, FETCH, DEALLOCATE, CLOSE",
+        "DECLARE, FETCH, OPEN, CLOSE, DEALLOCATE"
       ],
       "c": 0,
-      "exp": "Se construye en ejecución: flexible pero menos eficiente."
+      "exp": "Se declara, se abre, se recorre con FETCH, se cierra y se libera."
+    },
+    {
+      "id": "iii3-31",
+      "tipico": false,
+      "q": "¿Cuál de estas opciones de FETCH es relativa?",
+      "opts": [
+        "FIRST",
+        "ABSOLUTE n",
+        "PRIOR",
+        "LAST"
+      ],
+      "c": 2,
+      "exp": "Absolutos: FIRST, LAST, ABSOLUTE n. Relativos: NEXT, PRIOR, RELATIVE n."
+    },
+    {
+      "id": "iii3-32",
+      "tipico": true,
+      "q": "La condición WHERE precio BETWEEN 10 AND 20…",
+      "opts": [
+        "Excluye ambos extremos",
+        "Incluye ambos extremos",
+        "Incluye solo el extremo inferior",
+        "Incluye solo el extremo superior"
+      ],
+      "c": 1,
+      "exp": "BETWEEN especifica un intervalo e incluye ambos extremos."
+    },
+    {
+      "id": "iii3-33",
+      "tipico": false,
+      "q": "¿Desde qué versión de MySQL se pueden crear triggers?",
+      "opts": [
+        "MySQL 5.5",
+        "MySQL 4.1",
+        "MySQL 8.0",
+        "MySQL 5.0.2"
+      ],
+      "c": 3,
+      "exp": "Los triggers existen desde MySQL 5.0.2."
+    },
+    {
+      "id": "iii3-34",
+      "tipico": true,
+      "q": "Un trigger definido con FOR EACH ROW se dispara…",
+      "opts": [
+        "Una sola vez por sentencia",
+        "Una vez por cada fila afectada",
+        "Una vez por cada transacción",
+        "Solo con la primera fila afectada"
+      ],
+      "c": 1,
+      "exp": "Nivel de fila: una vez por fila afectada; el de nivel de orden se dispara una vez por sentencia."
+    },
+    {
+      "id": "iii3-35",
+      "tipico": false,
+      "q": "El modelo de funcionamiento de un trigger es…",
+      "opts": [
+        "Evento-Condición-Acción",
+        "Entidad-Relación-Atributo",
+        "Condición-Evento-Acción",
+        "Evento-Acción-Resultado"
+      ],
+      "c": 0,
+      "exp": "Modelo ECA: Evento-Condición-Acción."
     }
   ]
 }

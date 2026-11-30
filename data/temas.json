@@ -234,7 +234,7 @@
     "preguntas": true,
     "pags": 76,
     "pagIni": 3,
-    "esquema": true
+    "esquema": true, "dificil": true
   },
   {
     "id": "III-3",
@@ -247,7 +247,7 @@
     "preguntas": true,
     "pags": 124,
     "pagIni": 3,
-    "esquema": true
+    "esquema": true, "dificil": true
   },
   {
     "id": "III-4",
