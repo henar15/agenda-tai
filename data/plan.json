@@ -74,49 +74,58 @@
     {
       "lunes": "2026-11-30",
       "fase": "v1a",
-      "titulo": "I.1 terminar + I.2 Cortes, TC y Defensor",
+      "titulo": "I.1 terminar + I.2 Cortes y TC + I.3 Gobierno",
       "tareas": [
         "**Inscribirme en IPS** y pagar la tasa (15,57 €)",
         "Repaso: las tarjetas del I.1 que no te sabes",
-        "Tarjetas del tema I.2: Cortes, Tribunal Constitucional y Defensor del Pueblo (en tu sesión guiada)",
-        "Viernes: test del I.1 y test del I.2"
+        "Tarjetas del tema I.2: Cortes, Tribunal Constitucional y Defensor del Pueblo",
+        "Tarjetas del tema I.3: Gobierno (te lo propones esta semana a mayores)",
+        "Viernes: test del I.1, del I.2 y del I.3"
       ]
     },
     {
       "lunes": "2026-12-07",
       "fase": "v1a",
-      "titulo": "I.3 Gobierno + I.4 Estatuto del Empleado Público",
+      "titulo": "I.4 Estatuto Básico del Empleado Público",
       "tareas": [
-        "Tema I.3: Gobierno (lunes y martes, el 8 es festivo)",
-        "Tema I.4: EBEP y transparencia",
-        "Repaso: típicas del I.1 y el I.2",
-        "Viernes: test del I.3"
+        "Tema I.4: EBEP y transparencia (el más largo del bloque, va solo)",
+        "Repaso: típicas del I.1, el I.2 y el I.3",
+        "Viernes: test del I.4"
       ]
     },
     {
       "lunes": "2026-12-14",
       "fase": "v1a",
-      "titulo": "I.5 Igualdad + I.6 Sociedad de la información",
+      "titulo": "I.5 Igualdad, violencia de género y discapacidad",
       "tareas": [
         "Tema I.5: igualdad, violencia de género, LGTBI, discapacidad y dependencia",
-        "Tema I.6: sociedad de la información, firma electrónica, DNI electrónico",
         "Repaso: Mis errores",
-        "Viernes: test del I.4"
+        "Viernes: test del I.5"
       ]
     },
     {
       "lunes": "2026-12-21",
       "fase": "rep",
-      "titulo": "Repaso de Navidad: temas I.1 a I.6",
+      "titulo": "Repaso de Navidad: temas I.1 a I.5",
       "tareas": [
         "Semana ligera: 1 hora al día basta",
-        "Vuelta rápida a las tarjetas típicas de I.1 a I.6",
+        "Vuelta rápida a las tarjetas típicas de I.1 a I.5",
         "Simulacro corto solo del Bloque I",
         "Comprobar que la inscripción está hecha (plazo hasta el 29‑dic)"
       ]
     },
     {
       "lunes": "2026-12-28",
+      "fase": "v1a",
+      "titulo": "I.6 Sociedad de la información",
+      "tareas": [
+        "Tema I.6: sociedad de la información, firma electrónica, DNI electrónico",
+        "Repaso: Mis errores",
+        "Viernes: test del I.6"
+      ]
+    },
+    {
+      "lunes": "2027-01-04",
       "fase": "v1a",
       "titulo": "I.7 Protección de datos",
       "tareas": [
@@ -126,17 +135,26 @@
       ]
     },
     {
-      "lunes": "2027-01-04",
+      "lunes": "2027-01-11",
       "fase": "v1a",
-      "titulo": "I.8 Acceso electrónico + I.9 Sedes e identificación",
+      "titulo": "I.8 Acceso electrónico",
       "tareas": [
         "Tema I.8: acceso electrónico, ENS, ENI",
+        "Repaso: Mis errores",
+        "Viernes: test del I.8"
+      ]
+    },
+    {
+      "lunes": "2027-01-18",
+      "fase": "v1a",
+      "titulo": "I.9 Sedes electrónicas e identificación",
+      "tareas": [
         "Tema I.9: sedes electrónicas, identificación y autenticación",
         "Viernes: simulacro del Bloque I completo"
       ]
     },
     {
-      "lunes": "2027-01-11",
+      "lunes": "2027-01-25",
       "fase": "v1b",
       "titulo": "II.1 Informática básica + II.2 Periféricos",
       "tareas": [
@@ -146,7 +164,7 @@
       ]
     },
     {
-      "lunes": "2027-01-18",
+      "lunes": "2027-02-01",
       "fase": "v1b",
       "titulo": "II.3 Estructuras de datos + III.1 Modelado de datos",
       "tareas": [
@@ -156,7 +174,7 @@
       ]
     },
     {
-      "lunes": "2027-01-25",
+      "lunes": "2027-02-08",
       "fase": "v1b",
       "titulo": "II.4 Sistemas operativos + III.2 Lenguajes de programación",
       "tareas": [
@@ -166,7 +184,7 @@
       ]
     },
     {
-      "lunes": "2027-02-01",
+      "lunes": "2027-02-15",
       "fase": "v1b",
       "titulo": "II.5 Bases de datos + III.3 SQL",
       "tareas": [
@@ -176,7 +194,7 @@
       ]
     },
     {
-      "lunes": "2027-02-08",
+      "lunes": "2027-02-22",
       "fase": "v1b",
       "titulo": "II.6 Inteligencia artificial + III.4 POO",
       "tareas": [
@@ -186,7 +204,7 @@
       ]
     },
     {
-      "lunes": "2027-02-15",
+      "lunes": "2027-03-01",
       "fase": "v1b",
       "titulo": "III.5 Java EE/.NET + III.6 Arquitecturas",
       "tareas": [
@@ -196,7 +214,7 @@
       ]
     },
     {
-      "lunes": "2027-02-22",
+      "lunes": "2027-03-08",
       "fase": "v1b",
       "titulo": "III.7 Web + III.8 Accesibilidad",
       "tareas": [
@@ -206,7 +224,7 @@
       ]
     },
     {
-      "lunes": "2027-03-01",
+      "lunes": "2027-03-15",
       "fase": "rep",
       "titulo": "III.9 Repositorios + repaso de los Bloques II y III",
       "tareas": [
@@ -216,7 +234,7 @@
       ]
     },
     {
-      "lunes": "2027-03-08",
+      "lunes": "2027-03-22",
       "fase": "v1c",
       "titulo": "IV.1 Administración del SO + IV.2 Administración de BBDD",
       "tareas": [
@@ -226,7 +244,7 @@
       ]
     },
     {
-      "lunes": "2027-03-15",
+      "lunes": "2027-03-29",
       "fase": "v1c",
       "titulo": "IV.3 Correo y cloud + IV.4 Redes de área local",
       "tareas": [
@@ -236,7 +254,7 @@
       ]
     },
     {
-      "lunes": "2027-03-22",
+      "lunes": "2027-04-05",
       "fase": "v1c",
       "titulo": "IV.5 Seguridad (Semana Santa)",
       "tareas": [
@@ -245,7 +263,7 @@
       ]
     },
     {
-      "lunes": "2027-03-29",
+      "lunes": "2027-04-12",
       "fase": "v1c",
       "titulo": "IV.6 Comunicaciones + IV.7 TCP/IP y OSI",
       "tareas": [
@@ -255,7 +273,7 @@
       ]
     },
     {
-      "lunes": "2027-04-05",
+      "lunes": "2027-04-19",
       "fase": "v1c",
       "titulo": "IV.8 Internet + IV.9 Seguridad en redes",
       "tareas": [
@@ -265,7 +283,7 @@
       ]
     },
     {
-      "lunes": "2027-04-12",
+      "lunes": "2027-04-26",
       "fase": "v1c",
       "titulo": "IV.10 Redes locales + supuesto II y IV",
       "tareas": [
@@ -275,7 +293,7 @@
       ]
     },
     {
-      "lunes": "2027-04-19",
+      "lunes": "2027-05-03",
       "fase": "v2",
       "titulo": "2ª vuelta: Bloque I + simulacro 1",
       "tareas": [
@@ -285,7 +303,7 @@
       ]
     },
     {
-      "lunes": "2027-04-26",
+      "lunes": "2027-05-10",
       "fase": "v2",
       "titulo": "2ª vuelta: Bloques II y III + simulacro 2",
       "tareas": [
@@ -295,7 +313,7 @@
       ]
     },
     {
-      "lunes": "2027-05-03",
+      "lunes": "2027-05-17",
       "fase": "v2",
       "titulo": "2ª vuelta: Bloque IV + simulacro 3",
       "tareas": [
@@ -305,7 +323,7 @@
       ]
     },
     {
-      "lunes": "2027-05-10",
+      "lunes": "2027-05-24",
       "fase": "v2",
       "titulo": "Simulacro 4 + Mis errores a cero",
       "tareas": [
@@ -315,7 +333,7 @@
       ]
     },
     {
-      "lunes": "2027-05-17",
+      "lunes": "2027-05-31",
       "fase": "fin",
       "titulo": "Vuelta exprés antes del examen",
       "tareas": [
