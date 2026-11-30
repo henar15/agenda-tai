@@ -115,6 +115,7 @@
     "id": "I-9",
     "bloque": "I",
     "codigo": "I.9",
+    "dificil": true,
     "orden": 9,
     "titulo": "Sedes electrónicas, canales, identificación, autenticación e infraestructuras comunes",
     "semana": "2027-01-18",

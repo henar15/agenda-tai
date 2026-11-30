@@ -1,330 +1,434 @@
 {
- "tema": "I-9",
- "preguntas": [
-  {
-   "id": "i9-01",
-   "tipico": true,
-   "q": "Están obligadas a relacionarse electrónicamente con la Administración (art. 14.2 Ley 39/2015)…",
-   "opts": [
-    "Todas las personas físicas mayores de edad",
-    "Las personas jurídicas",
-    "Solo las empresas de más de 50 trabajadores",
-    "Solo los funcionarios de carrera"
-   ],
-   "c": 1,
-   "exp": "Personas jurídicas, entidades sin personalidad, colegiados obligatorios, representantes y empleados públicos."
-  },
-  {
-   "id": "i9-02",
-   "tipico": true,
-   "q": "La sede electrónica se define en el…",
-   "opts": [
-    "Art. 38 de la Ley 40/2015",
-    "Art. 38 de la Ley 39/2015",
-    "Art. 7 del RD 203/2021",
-    "Art. 43 de la Ley 39/2015"
-   ],
-   "c": 0,
-   "exp": "Art. 38 de la Ley 40/2015, de Régimen Jurídico del Sector Público."
-  },
-  {
-   "id": "i9-03",
-   "tipico": true,
-   "q": "El reglamento de actuación y funcionamiento del sector público por medios electrónicos es el…",
-   "opts": [
-    "RD 1671/2009",
-    "RD 311/2022",
-    "RD 4/2010",
-    "RD 203/2021"
-   ],
-   "c": 3,
-   "exp": "RD 203/2021, de 30 de marzo. Derogó el RD 1671/2009."
-  },
-  {
-   "id": "i9-04",
-   "tipico": false,
-   "q": "Una sede electrónica asociada…",
-   "opts": [
-    "No tiene efectos jurídicos",
-    "Solo puede crearla una entidad local",
-    "Tiene consideración de sede electrónica a todos los efectos",
-    "Depende siempre del Defensor del Pueblo"
-   ],
-   "c": 2,
-   "exp": "Art. 10 RD 203/2021."
-  },
-  {
-   "id": "i9-05",
-   "tipico": false,
-   "q": "La creación de una sede electrónica de una entidad local se publica en…",
-   "opts": [
-    "El BOE siempre",
-    "El boletín oficial de la provincia",
-    "El Diario Oficial de la UE",
-    "Solo en la propia web"
-   ],
-   "c": 1,
-   "exp": "Para las entidades locales, el boletín de la provincia."
-  },
-  {
-   "id": "i9-06",
-   "tipico": true,
-   "q": "¿Cuál de estos NO es un contenido mínimo de la sede electrónica?",
-   "opts": [
-    "El currículum de los empleados públicos",
-    "La fecha y hora oficial",
-    "El calendario de días inhábiles",
-    "Los sistemas de identificación y firma admitidos"
-   ],
-   "c": 0,
-   "exp": "El art. 11 RD 203/2021 no incluye datos del personal."
-  },
-  {
-   "id": "i9-07",
-   "tipico": false,
-   "q": "Los plazos señalados por horas…",
-   "opts": [
-    "Pueden durar hasta 72 horas",
-    "Se cuentan como naturales",
-    "Empiezan a contar al día siguiente",
-    "No pueden superar 24 horas"
-   ],
-   "c": 3,
-   "exp": "Si superan 24 horas se expresan en días."
-  },
-  {
-   "id": "i9-08",
-   "tipico": false,
-   "q": "Si un día es hábil en el municipio del interesado e inhábil en la sede del órgano, se considera…",
-   "opts": [
-    "Hábil",
-    "Lo decide el interesado",
-    "Inhábil en todo caso",
-    "Medio día hábil"
-   ],
-   "c": 2,
-   "exp": "Art. 30 Ley 39/2015."
-  },
-  {
-   "id": "i9-09",
-   "tipico": true,
-   "q": "La orden que regula el Punto de Acceso General de la AGE y crea su sede es la…",
-   "opts": [
-    "Orden HAP/548/2013",
-    "Orden HAP/1949/2014",
-    "Orden PRE/1010/2010",
-    "Orden HFP/633/2017"
-   ],
-   "c": 1,
-   "exp": "Orden HAP/1949/2014, de 13 de octubre."
-  },
-  {
-   "id": "i9-10",
-   "tipico": false,
-   "q": "El teléfono de atención del Punto de Acceso General del Estado es el…",
-   "opts": [
-    "060",
-    "012",
-    "091",
-    "112"
-   ],
-   "c": 0,
-   "exp": "Servicios de información en el 060 y oficinas 060."
-  },
-  {
-   "id": "i9-11",
-   "tipico": true,
-   "q": "En la sede del PAGe de la AGE está alojada…",
-   "opts": [
-    "La Plataforma de Contratación",
-    "El Registro Civil",
-    "El BOE",
-    "La Dirección Electrónica Habilitada única"
-   ],
-   "c": 3,
-   "exp": "La DEHú del art. 43 Ley 39/2015."
-  },
-  {
-   "id": "i9-12",
-   "tipico": true,
-   "q": "Según el art. 11 de la Ley 39/2015, NO es obligatoria la firma para…",
-   "opts": [
-    "Formular solicitudes",
-    "Interponer recursos",
-    "Consultar un expediente",
-    "Renunciar a derechos"
-   ],
-   "c": 2,
-   "exp": "Para consultar basta identificarse; la firma solo para solicitudes, declaraciones, recursos, desistir y renunciar."
-  },
-  {
-   "id": "i9-13",
-   "tipico": true,
-   "q": "La firma electrónica cualificada es una firma avanzada que además…",
-   "opts": [
-    "Solo usa usuario y contraseña",
-    "Se basa en un certificado cualificado y un dispositivo cualificado",
-    "No identifica al firmante",
-    "Solo pueden usarla las personas jurídicas"
-   ],
-   "c": 1,
-   "exp": "Avanzada + dispositivo cualificado + certificado cualificado."
-  },
-  {
-   "id": "i9-14",
-   "tipico": false,
-   "q": "La Ley 59/2003 de Firma Electrónica fue derogada por…",
-   "opts": [
-    "La Ley 6/2020",
-    "La Ley 11/2007",
-    "La Ley 40/2015",
-    "El Reglamento 2016/679"
-   ],
-   "c": 0,
-   "exp": "Ley 6/2020, de servicios electrónicos de confianza."
-  },
-  {
-   "id": "i9-15",
-   "tipico": true,
-   "q": "Según eIDAS, las personas jurídicas utilizan…",
-   "opts": [
-    "Firma electrónica cualificada propia",
-    "Cl@ve PIN",
-    "Solo firma manuscrita",
-    "Sello electrónico"
-   ],
-   "c": 3,
-   "exp": "A las personas jurídicas se les reserva el sello electrónico."
-  },
-  {
-   "id": "i9-16",
-   "tipico": false,
-   "q": "Los sistemas de identificación de la letra c) del art. 9 tienen eficacia jurídica…",
-   "opts": [
-    "Inmediatamente",
-    "A los 10 días",
-    "Tras dos meses desde la comunicación a la SGAD",
-    "Tras un año"
-   ],
-   "c": 2,
-   "exp": "Dos meses; el informe de la Secretaría de Estado de Seguridad se emite en 10 días."
-  },
-  {
-   "id": "i9-17",
-   "tipico": true,
-   "q": "La actuación administrativa automatizada se caracteriza por…",
-   "opts": [
-    "Realizarse en papel",
-    "No intervenir de forma directa un empleado público",
-    "Requerir siempre firma del ministro",
-    "Aplicarse solo a sanciones"
-   ],
-   "c": 1,
-   "exp": "Art. 41 Ley 40/2015."
-  },
-  {
-   "id": "i9-18",
-   "tipico": true,
-   "q": "Para la actuación automatizada, el art. 42 de la Ley 40/2015 admite…",
-   "opts": [
-    "Sello electrónico y Código Seguro de Verificación",
-    "Cl@ve PIN y SMS",
-    "Firma manuscrita escaneada",
-    "Solo DNI-e"
-   ],
-   "c": 0,
-   "exp": "Sello electrónico y CSV."
-  },
-  {
-   "id": "i9-19",
-   "tipico": true,
-   "q": "El sistema Cl@ve se aprobó por Acuerdo del Consejo de Ministros de…",
-   "opts": [
-    "1 de octubre de 2015",
-    "30 de marzo de 2021",
-    "2 de abril de 2021",
-    "19 de septiembre de 2014"
-   ],
-   "c": 3,
-   "exp": "19 de septiembre de 2014."
-  },
-  {
-   "id": "i9-20",
-   "tipico": true,
-   "q": "Cl@ve PIN se corresponde con el sistema…",
-   "opts": [
-    "DNI-e",
-    "Certificado FNMT",
-    "PIN24H de la AEAT",
-    "Cl@ve firma"
-   ],
-   "c": 2,
-   "exp": "Cl@ve PIN (ocasional) = PIN24H de la AEAT."
-  },
-  {
-   "id": "i9-21",
-   "tipico": false,
-   "q": "La Cl@ve permanente…",
-   "opts": [
-    "Tiene validez ilimitada",
-    "Es para usuarios habituales y puede reforzarse con OTP por SMS",
-    "Es para usos puntuales",
-    "No requiere registro previo"
-   ],
-   "c": 1,
-   "exp": "Validez duradera pero no ilimitada; registro previo obligatorio."
-  },
-  {
-   "id": "i9-22",
-   "tipico": true,
-   "q": "Los certificados de Cl@ve firma los emite y custodia…",
-   "opts": [
-    "La Dirección General de la Policía",
-    "La FNMT",
-    "La AEAT",
-    "El Banco de España"
-   ],
-   "c": 0,
-   "exp": "La DGP; la GISS guarda la copia de seguridad."
-  },
-  {
-   "id": "i9-23",
-   "tipico": false,
-   "q": "En la federación de identidades de Cl@ve, el IdP es…",
-   "opts": [
-    "El proveedor de servicios de administración electrónica",
-    "La pasarela",
-    "El ciudadano",
-    "El proveedor de identificación y autenticación"
-   ],
-   "c": 3,
-   "exp": "IdP = proveedor de identidad; SP = proveedor de servicios."
-  },
-  {
-   "id": "i9-24",
-   "tipico": false,
-   "q": "La SGAD tiene rango de…",
-   "opts": [
-    "Ministerio",
-    "Secretaría de Estado",
-    "Subsecretaría",
-    "Dirección General"
-   ],
-   "c": 2,
-   "exp": "Rango de subsecretaría."
-  },
-  {
-   "id": "i9-25",
-   "tipico": false,
-   "q": "Si un interesado sin medios electrónicos necesita firmar, puede hacerlo por él…",
-   "opts": [
-    "Cualquier familiar",
-    "Un funcionario habilitado con su consentimiento expreso",
-    "El Defensor del Pueblo",
-    "Nadie"
-   ],
-   "c": 1,
-   "exp": "Art. 12 Ley 39/2015."
-  }
- ]
+  "tema": "I-9",
+  "preguntas": [
+    {
+      "id": "i9-01",
+      "tipico": true,
+      "q": "Están obligadas a relacionarse electrónicamente con la Administración (art. 14.2 Ley 39/2015)…",
+      "opts": [
+        "Las personas físicas que ejerzan una actividad económica",
+        "Los profesionales con colegiación voluntaria",
+        "Las personas jurídicas",
+        "Las personas físicas que lo elijan en su primera solicitud"
+      ],
+      "c": 2,
+      "exp": "Art. 14.2: personas jurídicas, entidades sin personalidad, colegiación obligatoria, representantes de obligados y empleados públicos. Las físicas pueden elegir (14.1) y solo un reglamento puede obligar a ciertos colectivos (14.3)."
+    },
+    {
+      "id": "i9-02",
+      "tipico": true,
+      "q": "La sede electrónica se define en el…",
+      "opts": [
+        "Art. 38 de la Ley 40/2015",
+        "Art. 39 de la Ley 40/2015",
+        "Art. 38 de la Ley 39/2015",
+        "Art. 10 del RD 203/2021"
+      ],
+      "c": 0,
+      "exp": "Art. 38 Ley 40/2015. El art. 39 de esa ley define el portal de Internet y el art. 10 del RD 203/2021 regula la sede asociada."
+    },
+    {
+      "id": "i9-03",
+      "tipico": true,
+      "q": "El reglamento de actuación y funcionamiento del sector público por medios electrónicos es el…",
+      "opts": [
+        "RD 1671/2009, de 6 de noviembre",
+        "RD 311/2022, de 3 de mayo",
+        "RD 4/2010, de 8 de enero",
+        "RD 203/2021, de 30 de marzo"
+      ],
+      "c": 3,
+      "exp": "RD 203/2021, que derogó el RD 1671/2009 (desarrollo de la Ley 11/2007). El RD 311/2022 es el ENS y el RD 4/2010 el ENI."
+    },
+    {
+      "id": "i9-04",
+      "tipico": false,
+      "q": "Una sede electrónica asociada…",
+      "opts": [
+        "Tiene consideración de subsede, sin efectos jurídicos propios",
+        "Tiene consideración de sede electrónica a todos los efectos",
+        "Solo puede crearse por razones técnicas, nunca organizativas",
+        "Se crea siempre por real decreto del Consejo de Ministros"
+      ],
+      "c": 1,
+      "exp": "Art. 10 RD 203/2021: se crea por razones técnicas y organizativas y es sede a todos los efectos; en el Estado se crea por orden o resolución."
+    },
+    {
+      "id": "i9-05",
+      "tipico": false,
+      "q": "La creación de una sede electrónica de una entidad local se publica en…",
+      "opts": [
+        "El Boletín Oficial del Estado",
+        "El boletín oficial de la provincia",
+        "El boletín oficial de la comunidad autónoma",
+        "El Tablón Edictal Único"
+      ],
+      "c": 1,
+      "exp": "Se publica en el boletín oficial que corresponda: para entidades locales, el de la provincia (y en el directorio del PAGe)."
+    },
+    {
+      "id": "i9-06",
+      "tipico": true,
+      "q": "¿Cuál de estos NO es un contenido mínimo de la sede electrónica?",
+      "opts": [
+        "La fecha y hora oficial",
+        "El calendario de días inhábiles",
+        "Los sistemas de identificación y firma admitidos",
+        "La relación de puestos de trabajo del órgano titular"
+      ],
+      "c": 3,
+      "exp": "El art. 11 RD 203/2021 incluye fecha y hora oficial, calendario de inhábiles y sistemas de identificación y firma, pero no la RPT."
+    },
+    {
+      "id": "i9-07",
+      "tipico": false,
+      "q": "Los plazos señalados por horas…",
+      "opts": [
+        "Son hábiles y no pueden superar 24 horas",
+        "Son naturales y no pueden superar 24 horas",
+        "Son hábiles y no pueden superar 48 horas",
+        "Son naturales y no pueden superar 72 horas"
+      ],
+      "c": 0,
+      "exp": "Art. 30 Ley 39/2015: horas hábiles, de hora en hora y minuto en minuto; si superan 24 horas se expresan en días."
+    },
+    {
+      "id": "i9-08",
+      "tipico": false,
+      "q": "Si un día es hábil en el municipio del interesado e inhábil en la sede del órgano, se considera…",
+      "opts": [
+        "Hábil, porque prima el municipio del interesado",
+        "Hábil, porque prima la sede del órgano",
+        "Inhábil en todo caso",
+        "Hábil o inhábil, según elija el interesado"
+      ],
+      "c": 2,
+      "exp": "Art. 30 Ley 39/2015: si es hábil en uno e inhábil en otro, se considera inhábil en todo caso."
+    },
+    {
+      "id": "i9-09",
+      "tipico": true,
+      "q": "La orden que regula el Punto de Acceso General de la AGE y crea su sede es la…",
+      "opts": [
+        "Orden HAP/548/2013, de 2 de abril",
+        "Orden PRE/1838/2014, de 8 de octubre",
+        "Orden HAP/1949/2014, de 13 de octubre",
+        "Orden HFP/633/2017, de 28 de junio"
+      ],
+      "c": 2,
+      "exp": "Orden HAP/1949/2014. La Orden PRE/1838/2014 es la que publica el acuerdo de Cl@ve."
+    },
+    {
+      "id": "i9-10",
+      "tipico": false,
+      "q": "El teléfono de atención del Punto de Acceso General del Estado es el…",
+      "opts": [
+        "060",
+        "012",
+        "010",
+        "061"
+      ],
+      "c": 0,
+      "exp": "El 060 es el teléfono del PAG del Estado (y las oficinas 060). El 012 y el 010 son de ámbito autonómico y municipal."
+    },
+    {
+      "id": "i9-11",
+      "tipico": true,
+      "q": "En la sede del PAGe de la AGE está alojada…",
+      "opts": [
+        "La Plataforma de Contratación del Sector Público",
+        "El Tablón Edictal Único",
+        "El Registro Electrónico de Apoderamientos",
+        "La Dirección Electrónica Habilitada única"
+      ],
+      "c": 3,
+      "exp": "En la sede del PAGe está la DEHú del art. 43 Ley 39/2015. El Tablón Edictal Único está en el BOE."
+    },
+    {
+      "id": "i9-12",
+      "tipico": true,
+      "q": "Según el art. 11 de la Ley 39/2015, NO es obligatoria la firma para…",
+      "opts": [
+        "Formular solicitudes",
+        "Consultar el estado de tramitación de un expediente",
+        "Presentar declaraciones responsables",
+        "Desistir de acciones"
+      ],
+      "c": 1,
+      "exp": "Art. 11: la firma solo se exige para solicitudes, declaraciones responsables o comunicaciones, recursos, desistir y renunciar; para el resto basta identificarse."
+    },
+    {
+      "id": "i9-13",
+      "tipico": true,
+      "q": "La firma electrónica cualificada es una firma avanzada que además…",
+      "opts": [
+        "Se basa en un certificado de sello y un dispositivo cualificado de creación",
+        "Se basa en un certificado cualificado y un dispositivo cualificado de creación",
+        "Se basa en un certificado cualificado, sin necesidad de dispositivo cualificado",
+        "Se basa en un dispositivo cualificado, sin necesidad de certificado cualificado"
+      ],
+      "c": 1,
+      "exp": "Cualificada = avanzada + certificado cualificado + dispositivo cualificado de creación de firma."
+    },
+    {
+      "id": "i9-14",
+      "tipico": false,
+      "q": "La Ley 59/2003 de Firma Electrónica fue derogada por…",
+      "opts": [
+        "La Ley 11/2007, de acceso electrónico de los ciudadanos",
+        "La Ley 39/2015, del procedimiento administrativo común",
+        "La Ley 34/2002, de servicios de la sociedad de la información",
+        "La Ley 6/2020, de servicios electrónicos de confianza"
+      ],
+      "c": 3,
+      "exp": "Ley 6/2020, de 11 de noviembre, de servicios electrónicos de confianza."
+    },
+    {
+      "id": "i9-15",
+      "tipico": true,
+      "q": "Según eIDAS, las personas jurídicas utilizan…",
+      "opts": [
+        "Sello electrónico",
+        "Firma electrónica avanzada",
+        "Firma electrónica cualificada",
+        "Certificado de sitio web"
+      ],
+      "c": 0,
+      "exp": "eIDAS no reconoce firma a las personas jurídicas: usan el sello electrónico (origen e integridad)."
+    },
+    {
+      "id": "i9-16",
+      "tipico": false,
+      "q": "Los sistemas de identificación de la letra c) del art. 9 tienen eficacia jurídica…",
+      "opts": [
+        "Desde su comunicación a la SGAD",
+        "Tras diez días desde la comunicación a la SGAD",
+        "Tras dos meses desde la comunicación a la SGAD",
+        "Tras un mes desde la comunicación a la SGAD"
+      ],
+      "c": 2,
+      "exp": "Dos meses; los diez días son el plazo del informe de la Secretaría de Estado de Seguridad."
+    },
+    {
+      "id": "i9-17",
+      "tipico": true,
+      "q": "La actuación administrativa automatizada se caracteriza por…",
+      "opts": [
+        "Realizarse por medios electrónicos con validación posterior de un empleado",
+        "Realizarse íntegramente por medios electrónicos con firma del titular del órgano",
+        "Realizarse íntegramente por medios electrónicos sin intervención directa de un empleado",
+        "Realizarse parcialmente por medios electrónicos sin intervención de un empleado"
+      ],
+      "c": 2,
+      "exp": "Art. 41 Ley 40/2015: íntegramente electrónica y sin intervención directa de un empleado público."
+    },
+    {
+      "id": "i9-18",
+      "tipico": true,
+      "q": "Para la actuación automatizada, el art. 42 de la Ley 40/2015 admite…",
+      "opts": [
+        "Sello electrónico y Código Seguro de Verificación",
+        "Firma cualificada del titular y sello de tiempo",
+        "Sello electrónico y sello cualificado de tiempo",
+        "Código Seguro de Verificación y firma avanzada"
+      ],
+      "c": 0,
+      "exp": "Art. 42 Ley 40/2015: sello electrónico de la Administración y CSV."
+    },
+    {
+      "id": "i9-19",
+      "tipico": true,
+      "q": "El sistema Cl@ve se aprobó por Acuerdo del Consejo de Ministros de…",
+      "opts": [
+        "13 de octubre de 2014",
+        "8 de octubre de 2014",
+        "2 de abril de 2021",
+        "19 de septiembre de 2014"
+      ],
+      "c": 3,
+      "exp": "Acuerdo de 19 de septiembre de 2014. El 13 de octubre es la Orden HAP/1949/2014 y el 8 de octubre la orden que publica el acuerdo."
+    },
+    {
+      "id": "i9-20",
+      "tipico": true,
+      "q": "Cl@ve PIN se corresponde con el sistema…",
+      "opts": [
+        "Usuario y contraseña de la Seguridad Social",
+        "PIN24H de la AEAT",
+        "Certificado centralizado de la DGP",
+        "OTP por SMS de la FNMT"
+      ],
+      "c": 1,
+      "exp": "Cl@ve PIN (ocasional) es el sistema PIN24H de la AEAT."
+    },
+    {
+      "id": "i9-21",
+      "tipico": false,
+      "q": "La Cl@ve permanente…",
+      "opts": [
+        "Es para usos puntuales y puede reforzarse con OTP por SMS",
+        "Es para usuarios habituales y puede reforzarse con OTP por SMS",
+        "Es para usuarios habituales y tiene validez ilimitada",
+        "Es para usuarios habituales y no requiere registro previo"
+      ],
+      "c": 1,
+      "exp": "Validez duradera pero no ilimitada; exige registro previo; los usos puntuales son de Cl@ve PIN."
+    },
+    {
+      "id": "i9-22",
+      "tipico": true,
+      "q": "Los certificados de Cl@ve firma los emite y custodia…",
+      "opts": [
+        "La Fábrica Nacional de Moneda y Timbre",
+        "La Gerencia de Informática de la Seguridad Social",
+        "La Agencia Estatal de Administración Tributaria",
+        "La Dirección General de la Policía"
+      ],
+      "c": 3,
+      "exp": "La DGP emite y custodia; la GISS guarda una copia de seguridad."
+    },
+    {
+      "id": "i9-23",
+      "tipico": false,
+      "q": "En la federación de identidades de Cl@ve, el IdP es…",
+      "opts": [
+        "El proveedor de identificación y autenticación",
+        "El proveedor de servicios de administración electrónica",
+        "El gestor o pasarela de identificación",
+        "El prestador cualificado de servicios de confianza"
+      ],
+      "c": 0,
+      "exp": "IdP = proveedor de identidad; SP = proveedor de servicios; entre ambos, la pasarela."
+    },
+    {
+      "id": "i9-24",
+      "tipico": false,
+      "q": "La SGAD tiene rango de…",
+      "opts": [
+        "Secretaría de Estado",
+        "Dirección General",
+        "Subsecretaría",
+        "Subdirección General"
+      ],
+      "c": 2,
+      "exp": "La SGAD tiene rango de subsecretaría."
+    },
+    {
+      "id": "i9-25",
+      "tipico": false,
+      "q": "Si un interesado sin medios electrónicos necesita firmar, puede hacerlo por él…",
+      "opts": [
+        "Un funcionario habilitado, con su consentimiento tácito",
+        "Cualquier empleado público, sin necesidad de consentimiento",
+        "Un funcionario habilitado, con su consentimiento expreso",
+        "Un representante designado de oficio por el órgano"
+      ],
+      "c": 2,
+      "exp": "Art. 12 Ley 39/2015: funcionario público habilitado, con identificación y consentimiento expreso del interesado."
+    },
+    {
+      "id": "i9-26",
+      "tipico": true,
+      "q": "¿Qué profesionales colegiados cita expresamente el art. 14.2 Ley 39/2015 como obligados a relacionarse electrónicamente?",
+      "opts": [
+        "Notarios y registradores de la propiedad y mercantiles",
+        "Abogados y procuradores de los tribunales",
+        "Notarios y abogados del Estado",
+        "Registradores y gestores administrativos"
+      ],
+      "c": 0,
+      "exp": "Entre los profesionales con colegiación obligatoria se incluyen expresamente notarios y registradores."
+    },
+    {
+      "id": "i9-27",
+      "tipico": true,
+      "q": "El registro electrónico, el punto de acceso general y el archivo único electrónico producen efectos desde el…",
+      "opts": [
+        "2 de octubre de 2016",
+        "2 de octubre de 2018",
+        "2 de octubre de 2020",
+        "2 de abril de 2021"
+      ],
+      "c": 3,
+      "exp": "Disposición final 7ª Ley 39/2015, tras sucesivas prórrogas: 2 de abril de 2021."
+    },
+    {
+      "id": "i9-28",
+      "tipico": true,
+      "q": "¿Cuál NO es un principio para la creación de sedes electrónicas (art. 38.3 Ley 40/2015)?",
+      "opts": [
+        "Neutralidad",
+        "Gratuidad",
+        "Interoperabilidad",
+        "Disponibilidad"
+      ],
+      "c": 1,
+      "exp": "Principios: transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad."
+    },
+    {
+      "id": "i9-29",
+      "tipico": true,
+      "q": "Cuando una sede electrónica enlaza a otra, responde del contenido de la sede enlazada…",
+      "opts": [
+        "El titular de la sede que establece el enlace",
+        "El titular de la sede enlazada",
+        "Ambos titulares de forma solidaria",
+        "La SGAD como gestora del PAGe"
+      ],
+      "c": 1,
+      "exp": "Art. 12 RD 203/2021: responde el titular de la sede enlazada."
+    },
+    {
+      "id": "i9-30",
+      "tipico": true,
+      "q": "¿Qué artículo del RD 203/2021 regula el Punto de Acceso General electrónico (PAGe)?",
+      "opts": [
+        "Artículo 10",
+        "Artículo 11",
+        "Artículo 12",
+        "Artículo 7"
+      ],
+      "c": 3,
+      "exp": "Art. 7 PAGe; art. 10 sede asociada; art. 11 contenido y servicios de la sede; art. 12 sedes enlazadas."
+    },
+    {
+      "id": "i9-31",
+      "tipico": true,
+      "q": "Para garantizar una comunicación segura, las sedes electrónicas se identifican con…",
+      "opts": [
+        "Certificados cualificados de autenticación de sitio web",
+        "Certificados cualificados de sello electrónico",
+        "Certificados cualificados de firma electrónica",
+        "Certificados de componente expedidos por la SGAD"
+      ],
+      "c": 0,
+      "exp": "Art. 38 Ley 40/2015: certificados reconocidos o cualificados de autenticación de sitio web o medio equivalente."
+    },
+    {
+      "id": "i9-32",
+      "tipico": true,
+      "q": "Los recursos técnicos de los sistemas de identificación de la letra c) del art. 9 Ley 39/2015 deben estar situados en…",
+      "opts": [
+        "Territorio español en todo caso",
+        "Territorio del Espacio Económico Europeo",
+        "Territorio de la Unión Europea",
+        "Territorio de un Estado de la OCDE"
+      ],
+      "c": 2,
+      "exp": "En la UE; en España si se tratan categorías especiales de datos."
+    },
+    {
+      "id": "i9-33",
+      "tipico": true,
+      "q": "Para firmar con Cl@ve firma se utiliza…",
+      "opts": [
+        "La Cl@ve PIN con OTP por SMS",
+        "La Cl@ve permanente sin refuerzo OTP",
+        "La Cl@ve permanente reforzada con OTP por SMS",
+        "El DNI electrónico con su PIN de firma"
+      ],
+      "c": 2,
+      "exp": "Cl@ve firma requiere registro avanzado y Cl@ve permanente reforzada (usuario, contraseña y OTP por SMS)."
+    }
+  ]
 }
