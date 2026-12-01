@@ -4,28 +4,28 @@
     {
       "id": "iv1-01",
       "tipico": true,
-      "q": "El firmware sucesor de la BIOS es…",
+      "q": "El firmware sucesor de la BIOS, escrito en C y con arranque seguro, es…",
       "opts": [
+        "ACPI",
+        "POST",
         "UEFI",
-        "EFI-ROM",
-        "GRUB",
-        "CMOS"
+        "SMBIOS"
       ],
-      "c": 0,
-      "exp": "UEFI, escrito en C, con arranque seguro."
+      "c": 2,
+      "exp": "UEFI, escrito en C, con menús gráficos y arranque seguro. ACPI gestiona energía, POST es la autoprueba de arranque y SMBIOS describe el hardware."
     },
     {
       "id": "iv1-02",
       "tipico": false,
       "q": "Un sistema operativo de estructura monolítica, como MS-DOS…",
       "opts": [
-        "Separa el núcleo en capas protegidas",
-        "Solo funciona en red",
+        "Separa los servicios del núcleo en capas protegidas entre sí",
+        "Ejecuta los servicios fuera del núcleo como procesos de usuario",
         "Ejecuta todo al mismo nivel y un fallo afecta a todo el sistema",
-        "Usa microkernel"
+        "Ejecuta el núcleo como máquina virtual sobre un hipervisor"
       ],
       "c": 2,
-      "exp": "Todo está al mismo nivel del kernel; no es fiable."
+      "exp": "Todo está al mismo nivel del kernel (no es fiable). Separar en capas es el modelo por capas; sacar servicios del núcleo es el microkernel."
     },
     {
       "id": "iv1-03",
@@ -33,12 +33,12 @@
       "q": "El protocolo LDAP es una versión ligera de…",
       "opts": [
         "X.400",
+        "X.500",
         "X.509",
-        "X.25",
-        "X.500"
+        "X.800"
       ],
-      "c": 3,
-      "exp": "LDAP es «X.500-lite»."
+      "c": 1,
+      "exp": "LDAP es «X.500-lite». X.400 es correo, X.509 certificados y X.800 arquitectura de seguridad OSI."
     },
     {
       "id": "iv1-04",
@@ -46,38 +46,38 @@
       "q": "El puerto por defecto de LDAPS (LDAP sobre SSL) es…",
       "opts": [
         "389",
-        "636",
-        "443",
-        "3268"
+        "3268",
+        "3269",
+        "636"
       ],
-      "c": 1,
-      "exp": "389 es LDAP; 636 es LDAPS."
+      "c": 3,
+      "exp": "389 es LDAP y 636 LDAPS. 3268/3269 son el catálogo global de AD (sin y con SSL)."
     },
     {
       "id": "iv1-05",
       "tipico": true,
       "q": "La versión actual de LDAP se define en la…",
       "opts": [
-        "RFC 4511",
         "RFC 4510",
-        "RFC 2251",
-        "RFC 1777"
+        "RFC 4511",
+        "RFC 4513",
+        "RFC 2251"
       ],
-      "c": 0,
-      "exp": "LDAPv3 en la RFC 4511; la 4510 es la hoja de ruta."
+      "c": 1,
+      "exp": "LDAPv3 está en la RFC 4511; la 4510 es la hoja de ruta, la 4513 trata la autenticación y la 2251 es la versión anterior, obsoleta."
     },
     {
       "id": "iv1-06",
       "tipico": false,
       "q": "La especificación más difundida de la serie X.500 es…",
       "opts": [
-        "X.400, de correo",
-        "DAP",
         "X.509, de certificados de clave pública",
-        "DSP"
+        "X.501, de modelos del directorio",
+        "X.511, de definición del servicio abstracto",
+        "X.518, de procedimientos de operación distribuida"
       ],
-      "c": 2,
-      "exp": "X.509 trata de certificados, no de directorio."
+      "c": 0,
+      "exp": "X.509 trata de certificados, no de directorio, y es la más difundida."
     },
     {
       "id": "iv1-07",
@@ -86,141 +86,141 @@
       "opts": [
         "Search",
         "Compare",
-        "Abandon",
+        "StartTLS",
         "Bind"
       ],
       "c": 3,
-      "exp": "Bind autentica y fija la versión del protocolo."
+      "exp": "Bind autentica y fija la versión del protocolo; StartTLS solo inicia el cifrado y Compare comprueba un valor."
     },
     {
       "id": "iv1-08",
       "tipico": false,
       "q": "eDirectory es el servicio de directorio de…",
       "opts": [
-        "Microsoft",
-        "Novell (NetIQ)",
-        "IBM",
-        "Oracle"
+        "Microsoft, antes llamado NT Directory",
+        "Novell (hoy NetIQ), antes llamado NDS",
+        "Sun, antes llamado iPlanet Directory",
+        "IBM, antes llamado SecureWay Directory"
       ],
       "c": 1,
-      "exp": "Antes se llamaba NDS."
+      "exp": "eDirectory es de Novell (hoy NetIQ) y antes se llamaba NDS."
     },
     {
       "id": "iv1-09",
       "tipico": true,
       "q": "¿Cuál NO es uno de los protocolos principales de Active Directory?",
       "opts": [
+        "DHCP",
         "SNMP",
-        "LDAP",
         "Kerberos",
         "DNS"
       ],
-      "c": 0,
-      "exp": "AD usa sobre todo LDAP, DNS, DHCP y Kerberos."
+      "c": 1,
+      "exp": "AD usa sobre todo LDAP, DNS, DHCP y Kerberos; SNMP es de gestión de red."
     },
     {
       "id": "iv1-10",
       "tipico": true,
       "q": "El orden jerárquico correcto en Active Directory, de mayor a menor, es…",
       "opts": [
-        "Dominio, árbol, bosque, OU",
+        "Bosque, dominio, árbol, OU",
         "Árbol, bosque, dominio, OU",
-        "Bosque, árbol, dominio, OU",
-        "Bosque, dominio, árbol, OU"
+        "Dominio, árbol, bosque, OU",
+        "Bosque, árbol, dominio, OU"
       ],
-      "c": 2,
+      "c": 3,
       "exp": "Bosque → árbol → dominio → unidad organizativa."
     },
     {
       "id": "iv1-11",
       "tipico": false,
-      "q": "Para crear un dominio de Active Directory, el servidor debe tener…",
+      "q": "Para crear un dominio de Active Directory, el Windows Server debe tener…",
       "opts": [
-        "IP asignada por DHCP",
-        "Windows 10 Pro",
-        "Disco FAT32",
-        "IP fija y un servidor DNS"
+        "IP asignada por DHCP, servidor DNS y disco NTFS",
+        "IP fija, servidor WINS y disco FAT32",
+        "IP fija, servidor DNS y disco NTFS",
+        "IP fija, servidor DHCP y disco ReFS"
       ],
-      "c": 3,
-      "exp": "IP fija (no DHCP), DNS y NTFS."
+      "c": 2,
+      "exp": "IP fija (no por DHCP), un servidor DNS y disco NTFS con más de 250 MB."
     },
     {
       "id": "iv1-12",
       "tipico": true,
       "q": "Desde Windows Server 2008, Active Directory se denomina…",
       "opts": [
-        "AD LDS",
         "AD DS",
-        "ADFS",
-        "ADSI"
+        "AD LDS",
+        "AD FS",
+        "AD CS"
       ],
-      "c": 1,
-      "exp": "Active Directory Domain Services."
+      "c": 0,
+      "exp": "Active Directory Domain Services. LDS es el directorio ligero, FS la federación y CS los certificados."
     },
     {
       "id": "iv1-13",
       "tipico": false,
       "q": "En un DN de Active Directory, «DC» significa…",
       "opts": [
-        "Componente/clase de dominio",
-        "Domain Controller",
-        "Directory Container",
-        "Distinguished Class"
+        "Controlador de dominio",
+        "Contenedor de directorio",
+        "Componente de dominio",
+        "Clase distinguida"
       ],
-      "c": 0,
-      "exp": "CN nombre común, OU unidad organizativa, DC dominio."
+      "c": 2,
+      "exp": "CN nombre común, OU unidad organizativa, DC componente de dominio (no «Domain Controller»)."
     },
     {
       "id": "iv1-14",
       "tipico": true,
       "q": "El protocolo de autenticación principal de Active Directory es…",
       "opts": [
-        "NTLM",
-        "RADIUS",
-        "Kerberos V5",
-        "TACACS+"
+        "NTLMv2",
+        "Kerberos V4",
+        "LDAP simple bind",
+        "Kerberos V5"
       ],
-      "c": 2,
-      "exp": "Kerberos V5; también admite NTLM."
+      "c": 3,
+      "exp": "Kerberos V5; también admite NTLM y SSL/TLS para usuarios web."
     },
     {
       "id": "iv1-15",
       "tipico": false,
       "q": "Una confianza externa en Active Directory es…",
       "opts": [
-        "Transitiva",
-        "Siempre de dos vías y transitiva",
-        "Automática entre todos los bosques",
-        "No transitiva"
+        "Transitiva y de dos vías",
+        "Transitiva y de una vía",
+        "Automática y transitiva",
+        "No transitiva, de una o dos vías"
       ],
       "c": 3,
-      "exp": "La externa es no transitiva."
+      "exp": "La externa es no transitiva y puede ser de una o dos vías; las transitivas se crean automáticamente."
     },
     {
       "id": "iv1-16",
       "tipico": true,
       "q": "El servicio de Windows Server para distribuir actualizaciones de Microsoft a los equipos es…",
       "opts": [
-        "SCCM Update",
         "WSUS",
         "WDS",
+        "WSRM",
         "RSAT"
       ],
-      "c": 1,
-      "exp": "Windows Server Update Services."
+      "c": 0,
+      "exp": "Windows Server Update Services. WDS despliega sistemas operativos, WSRM gestiona recursos y RSAT son herramientas de administración remota."
     },
     {
       "id": "iv1-17",
       "tipico": false,
       "q": "En Ubuntu, el comando que instala las actualizaciones de la lista de paquetes es…",
       "opts": [
-        "apt-get upgrade",
         "apt-get update",
         "apt-get install",
-        "apt-get clean"
+        "apt-get upgrade",
+        "apt-get autoremove"
       ],
-      "c": 0,
-      "exp": "update obtiene la lista; upgrade instala."
+      "c": 2,
+      "exp": "update obtiene la lista de paquetes; upgrade instala las actualizaciones."
     },
     {
       "id": "iv1-18",
@@ -228,103 +228,246 @@
       "q": "El comando de Windows que muestra el conjunto resultante de directivas (RSoP) es…",
       "opts": [
         "gpupdate",
-        "netsh",
         "gpresult",
-        "nbtstat"
+        "secedit",
+        "gpedit.msc"
       ],
-      "c": 2,
-      "exp": "gpresult muestra las directivas aplicadas."
+      "c": 1,
+      "exp": "gpresult muestra las directivas aplicadas (RSoP); gpupdate las fuerza y gpedit.msc edita la directiva local."
     },
     {
       "id": "iv1-19",
       "tipico": true,
       "q": "tracert, por defecto, busca el destino con un máximo de…",
       "opts": [
+        "30 saltos",
         "15 saltos",
         "64 saltos",
-        "255 saltos",
-        "30 saltos"
+        "255 saltos"
       ],
-      "c": 3,
-      "exp": "/h permite cambiarlo; por defecto 30."
+      "c": 0,
+      "exp": "Por defecto 30; /h permite cambiarlo."
     },
     {
       "id": "iv1-20",
       "tipico": true,
       "q": "La herramienta conocida como «navaja suiza» de los hackers es…",
       "opts": [
-        "Netsh",
-        "Netcat",
         "Nmap",
-        "PuTTY"
+        "Netstat",
+        "Netcat",
+        "Netsh"
       ],
-      "c": 1,
-      "exp": "Netcat (nc), de Hobbit, 1996."
+      "c": 2,
+      "exp": "Netcat (nc), de Hobbit, 1996. Nmap es un escáner; netstat y netsh son comandos de Windows."
     },
     {
       "id": "iv1-21",
       "tipico": true,
       "q": "La política de ejecución de PowerShell que viene por defecto es…",
       "opts": [
-        "Restricted",
-        "Unrestricted",
         "RemoteSigned",
-        "AllSigned"
+        "AllSigned",
+        "Unrestricted",
+        "Restricted"
       ],
-      "c": 0,
-      "exp": "Restricted: no ejecuta scripts."
+      "c": 3,
+      "exp": "Restricted: no ejecuta scripts. RemoteSigned exige firma solo a los descargados."
     },
     {
       "id": "iv1-22",
       "tipico": false,
       "q": "La principal diferencia de PowerShell con otros intérpretes es que…",
       "opts": [
-        "Solo funciona en Windows",
-        "No admite alias",
-        "Su salida son objetos",
-        "No puede ejecutar comandos de Windows"
+        "Su salida son objetos .NET y no texto",
+        "Su salida es texto plano y no objetos",
+        "Solo admite cmdlets y no comandos nativos",
+        "Solo se ejecuta en Windows por su licencia"
       ],
-      "c": 2,
-      "exp": "Devuelve objetos .NET que se pueden canalizar."
+      "c": 0,
+      "exp": "Devuelve objetos .NET; ejecuta también comandos nativos y es multiplataforma con licencia MIT."
     },
     {
       "id": "iv1-23",
       "tipico": false,
       "q": "El comando que repara archivos de sistema dañados en Windows es…",
       "opts": [
-        "chkdsk /f",
-        "diskpart",
-        "msconfig",
-        "sfc /scannow"
+        "chkdsk /r",
+        "sfc /verifyonly",
+        "sfc /scannow",
+        "defrag /a"
       ],
-      "c": 3,
-      "exp": "System File Checker."
+      "c": 2,
+      "exp": "sfc /scannow repara; /verifyonly solo comprueba sin reparar. chkdsk revisa el disco."
     },
     {
       "id": "iv1-24",
       "tipico": false,
       "q": "Puppet es una herramienta de…",
       "opts": [
-        "Virtualización",
+        "Monitorización de red y servicios",
         "Gestión declarativa de la configuración",
-        "Copias de seguridad",
-        "Monitorización de red"
+        "Gestión imperativa de la configuración",
+        "Clonado de discos e imágenes"
       ],
       "c": 1,
-      "exp": "Usa manifiestos y Facter."
+      "exp": "Puppet es declarativo (manifiestos): se describe el estado deseado, no los pasos."
     },
     {
       "id": "iv1-25",
       "tipico": true,
       "q": "El software para asegurar y administrar móviles de forma remota se llama…",
       "opts": [
-        "MDM",
         "BYOD",
         "DEP",
-        "NAS"
+        "MDM",
+        "BYOT"
+      ],
+      "c": 2,
+      "exp": "Mobile Device Management. BYOD/BYOT son políticas de traer tu dispositivo; DEP es el enrolamiento de Apple."
+    },
+    {
+      "id": "iv1-26",
+      "tipico": false,
+      "q": "¿Cuál NO es uno de los cuatro tipos de comandos de PowerShell?",
+      "opts": [
+        "Cmdlets",
+        "Funciones",
+        "Scripts",
+        "Servicios"
+      ],
+      "c": 3,
+      "exp": "Los cuatro son cmdlets, funciones, scripts y comandos nativos de Windows."
+    },
+    {
+      "id": "iv1-27",
+      "tipico": true,
+      "q": "Bash fue escrito para el proyecto GNU por…",
+      "opts": [
+        "Stephen Bourne",
+        "Brian Fox",
+        "Richard Stallman",
+        "Bill Joy"
+      ],
+      "c": 1,
+      "exp": "Brian Fox, como reemplazo libre del shell Bourne (de Stephen Bourne). Bill Joy escribió csh."
+    },
+    {
+      "id": "iv1-28",
+      "tipico": true,
+      "q": "La vulnerabilidad Shellshock (Bashdoor) se divulgó en…",
+      "opts": [
+        "septiembre de 2014",
+        "abril de 2014",
+        "septiembre de 2016",
+        "diciembre de 2021"
       ],
       "c": 0,
-      "exp": "Mobile Device Management; BYOD es la política de traer tu dispositivo."
+      "exp": "24 de septiembre de 2014. Abril de 2014 es Heartbleed y diciembre de 2021, Log4Shell."
+    },
+    {
+      "id": "iv1-29",
+      "tipico": false,
+      "q": "En un script Bash, el número de argumentos recibidos se obtiene con…",
+      "opts": [
+        "$@",
+        "$0",
+        "$#",
+        "$?"
+      ],
+      "c": 2,
+      "exp": "$# es el número; $@ todos los argumentos; $0 el nombre del script; $? el código de salida."
+    },
+    {
+      "id": "iv1-30",
+      "tipico": false,
+      "q": "En Active Directory, el GUID es un identificador de…",
+      "opts": [
+        "64 bits",
+        "128 bits",
+        "160 bits",
+        "256 bits"
+      ],
+      "c": 1,
+      "exp": "El GUID es de 128 bits; el UPN es la forma objeto@dominio."
+    },
+    {
+      "id": "iv1-31",
+      "tipico": false,
+      "q": "En Windows 10 Pro, Enterprise y Education las actualizaciones se pueden aplazar hasta…",
+      "opts": [
+        "7 días",
+        "30 días",
+        "35 días",
+        "365 días"
+      ],
+      "c": 2,
+      "exp": "Hasta un máximo de 35 días."
+    },
+    {
+      "id": "iv1-32",
+      "tipico": false,
+      "q": "Las actualizaciones automáticas de Ubuntu (unattended-upgrades) se configuran en…",
+      "opts": [
+        "/etc/apt/apt.conf.d/50archive",
+        "/etc/apt/sources.list.d/20archive",
+        "/etc/apt/preferences.d/20archive",
+        "/etc/apt/apt.conf.d/20archive"
+      ],
+      "c": 3,
+      "exp": "Se edita el fichero 20archive de /etc/apt/apt.conf.d."
+    },
+    {
+      "id": "iv1-33",
+      "tipico": true,
+      "q": "El registro previo de dispositivos Android para configurarlos sin intervención manual se llama…",
+      "opts": [
+        "Device Enrollment Program (DEP)",
+        "Zero-Touch Enrollment",
+        "Enrolamiento basado en cuenta",
+        "Enrolamiento por QR o NFC"
+      ],
+      "c": 1,
+      "exp": "Zero-Touch es Android; su equivalente en Apple es DEP."
+    },
+    {
+      "id": "iv1-34",
+      "tipico": false,
+      "q": "La actualización automática del sistema en iOS está disponible desde…",
+      "opts": [
+        "iOS 10",
+        "iOS 11",
+        "iOS 13",
+        "iOS 12"
+      ],
+      "c": 3,
+      "exp": "Desde iOS 12 (Ajustes → General → Actualización de software)."
+    },
+    {
+      "id": "iv1-35",
+      "tipico": true,
+      "q": "En LDAP, la información se codifica con… y el servidor se denomina…",
+      "opts": [
+        "BER; el servidor es el DSA",
+        "DER; el servidor es el DUA",
+        "BER; el servidor es el DUA",
+        "XER; el servidor es el DSA"
+      ],
+      "c": 0,
+      "exp": "Reglas de codificación básicas (BER); el servidor es el DSA (Directory System Agent); el DUA es el cliente."
+    },
+    {
+      "id": "iv1-36",
+      "tipico": false,
+      "q": "En un servicio de directorio, repartir los datos entre varios servidores para ganar escalabilidad es…",
+      "opts": [
+        "La réplica",
+        "La federación",
+        "La sincronización",
+        "La distribución"
+      ],
+      "c": 3,
+      "exp": "La réplica copia los mismos objetos (redundancia); la distribución los reparte."
     }
   ]
 }

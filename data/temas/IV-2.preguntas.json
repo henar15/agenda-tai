@@ -6,65 +6,65 @@
       "tipico": true,
       "q": "Las reglas de Codd para el modelo relacional se numeran…",
       "opts": [
-        "Del 0 al 12",
         "Del 1 al 12",
-        "Del 1 al 10",
-        "Del 0 al 10"
+        "Del 0 al 12",
+        "Del 1 al 13",
+        "Del 0 al 11"
       ],
-      "c": 0,
-      "exp": "Son 13 reglas (0 a 12), las «12 reglas de Codd»."
+      "c": 1,
+      "exp": "Son 13 reglas (0 a 12), conocidas como las «12 reglas de Codd»."
     },
     {
       "id": "iv2-02",
       "tipico": true,
       "q": "La regla de Codd que exige localizar cada dato por tabla, columna y clave primaria es la de…",
       "opts": [
-        "Información",
-        "No subversión",
-        "Acceso garantizado",
-        "Independencia física"
+        "Regla 1, de información",
+        "Regla 4, de catálogo dinámico en línea",
+        "Regla 2, de acceso garantizado",
+        "Regla 3, de tratamiento de nulos"
       ],
       "c": 2,
-      "exp": "Regla 2, acceso garantizado."
+      "exp": "Regla 2, acceso garantizado: tabla + columna + clave primaria. La 1 dice que todo se representa con valores en tablas."
     },
     {
       "id": "iv2-03",
       "tipico": false,
       "q": "Según Codd, ¿qué independencia es más difícil de lograr?",
       "opts": [
-        "Física",
-        "De la distribución",
-        "De la integridad",
-        "Lógica"
+        "La independencia física",
+        "La independencia de la distribución",
+        "La independencia de la integridad",
+        "La independencia lógica"
       ],
       "c": 3,
-      "exp": "La independencia lógica es más difícil que la física."
+      "exp": "La independencia lógica (regla 9) es más difícil que la física (regla 8)."
     },
     {
       "id": "iv2-04",
       "tipico": true,
       "q": "Los tres niveles de la arquitectura ANSI/X3/SPARC son…",
       "opts": [
-        "Conceptual, lógico y físico",
         "Externo, conceptual e interno",
-        "Usuario, aplicación y datos",
-        "Externo, lógico y físico"
+        "Conceptual, lógico y físico",
+        "Externo, lógico e interno",
+        "Externo, conceptual y lógico"
       ],
-      "c": 1,
-      "exp": "Externo (vistas), conceptual e interno."
+      "c": 0,
+      "exp": "Externo (vistas), conceptual e interno (almacenamiento). Conceptual-lógico-físico son fases del diseño."
     },
     {
       "id": "iv2-05",
       "tipico": false,
       "q": "Quien decide qué datos se almacenan y con qué políticas, con alcance en toda la organización, es…",
       "opts": [
-        "El administrador de datos",
-        "El DBA",
+        "El administrador de la base de datos (DBA)",
         "El administrador de sistemas",
-        "El analista"
+        "El diseñador de la base de datos",
+        "El administrador de datos"
       ],
-      "c": 0,
-      "exp": "Es un gerente; el DBA ejecuta sus decisiones."
+      "c": 3,
+      "exp": "El administrador de datos es un gerente; el DBA es el técnico que ejecuta sus decisiones."
     },
     {
       "id": "iv2-06",
@@ -85,38 +85,38 @@
       "q": "El tiempo máximo permitido para recuperar los sistemas tras un incidente es el…",
       "opts": [
         "RPO",
+        "MTTR",
         "MTBF",
-        "SLA",
         "RTO"
       ],
       "c": 3,
-      "exp": "RTO; el RPO es el punto hasta el que se acepta perder datos."
+      "exp": "RTO; el RPO es el punto hasta el que se acepta perder datos. MTTR y MTBF son tiempos medios de reparación y entre fallos."
     },
     {
       "id": "iv2-08",
       "tipico": true,
       "q": "La copia que guarda lo modificado desde la última completa SIN borrar el archive bit es la…",
       "opts": [
-        "Completa",
-        "Diferencial",
         "Incremental",
-        "Espejo"
+        "Completa",
+        "Espejo",
+        "Diferencial"
       ],
-      "c": 1,
-      "exp": "La diferencial deja intacto el archive bit."
+      "c": 3,
+      "exp": "La diferencial deja intacto el archive bit; la incremental y la completa lo borran."
     },
     {
       "id": "iv2-09",
       "tipico": true,
       "q": "En la secuencia GFS, si se usan copias incrementales y el sistema falla el jueves, se necesita…",
       "opts": [
+        "La completa y solo la última incremental",
         "La completa y todas las incrementales desde entonces",
-        "Solo la completa",
-        "La completa y la última incremental",
-        "Solo la incremental del miércoles"
+        "Solo las incrementales desde el sábado",
+        "La completa y la diferencial del miércoles"
       ],
-      "c": 0,
-      "exp": "Con incrementales hacen falta todas; con diferenciales, solo la última."
+      "c": 1,
+      "exp": "Con incrementales hacen falta la completa y todas; con diferenciales, la completa y solo la última."
     },
     {
       "id": "iv2-10",
@@ -126,7 +126,7 @@
         "5 + 12 + 3",
         "7 + 10 + 3",
         "7 + 12 + 1",
-        "4 + 12 + 4"
+        "6 + 12 + 2"
       ],
       "c": 2,
       "exp": "7 diarios, 12 mensuales y 1 anual."
@@ -136,39 +136,39 @@
       "tipico": true,
       "q": "La red especializada de alta velocidad de discos y switches que el servidor ve como almacenamiento local es…",
       "opts": [
-        "DAS",
         "NAS",
+        "DAS",
         "RAID",
         "SAN"
       ],
       "c": 3,
-      "exp": "SAN; el NAS comparte archivos por la LAN."
+      "exp": "SAN; el NAS comparte archivos por la LAN y el DAS va conectado directamente."
     },
     {
       "id": "iv2-12",
       "tipico": false,
       "q": "La replicación entre CPDs que ofrece el RPO más bajo es la…",
       "opts": [
-        "Asíncrona",
         "Síncrona",
+        "Asíncrona",
         "Por snapshots",
-        "Diferida"
+        "Incremental"
       ],
-      "c": 1,
-      "exp": "Síncrona: copia casi instantánea, pero penaliza el rendimiento."
+      "c": 0,
+      "exp": "Síncrona: copia casi instantánea (RPO más bajo), pero penaliza el rendimiento."
     },
     {
       "id": "iv2-13",
       "tipico": true,
       "q": "La tecnología de VMware que migra una VM en ejecución sin parada es…",
       "opts": [
-        "vMotion",
         "DRS",
-        "DPM",
-        "VMHA"
+        "HA",
+        "vMotion",
+        "DPM"
       ],
-      "c": 0,
-      "exp": "vMotion; DRS la usa para equilibrar recursos."
+      "c": 2,
+      "exp": "vMotion; DRS la usa para equilibrar recursos, HA reinicia VM caídas y DPM apaga servidores."
     },
     {
       "id": "iv2-14",
@@ -176,50 +176,50 @@
       "q": "Un hipervisor que se ejecuta directamente sobre el hardware es de…",
       "opts": [
         "Tipo 2 (hosted)",
-        "Tipo contenedor",
         "Tipo 1 (bare metal)",
-        "Tipo paravirtual"
+        "Tipo 2 (bare metal)",
+        "Tipo 1 (hosted)"
       ],
-      "c": 2,
-      "exp": "Tipo 1 = nativo o bare metal."
+      "c": 1,
+      "exp": "Tipo 1 = nativo o bare metal; tipo 2 = hosted, sobre un SO."
     },
     {
       "id": "iv2-15",
       "tipico": false,
       "q": "En la arquitectura x86, el modo kernel corresponde al…",
       "opts": [
-        "Ring 3",
+        "Ring 0",
         "Ring 1",
-        "Ring 2",
-        "Ring 0"
+        "Ring 3",
+        "Ring 2"
       ],
-      "c": 3,
-      "exp": "Ring 0 máximo privilegio; ring 3 modo usuario."
+      "c": 0,
+      "exp": "Ring 0 máximo privilegio (kernel); ring 3 modo usuario; 1 y 2, drivers."
     },
     {
       "id": "iv2-16",
       "tipico": true,
       "q": "En la paravirtualización…",
       "opts": [
-        "El SO invitado no se modifica",
-        "El SO invitado se modifica y usa hypercalls",
-        "Todo lo gestiona el kernel del anfitrión",
-        "Se necesita Intel VT-x obligatoriamente"
+        "El SO invitado no se modifica y el hipervisor emula todo",
+        "El SO invitado se modifica y usa hypercalls al hipervisor",
+        "El SO invitado no se modifica gracias a Intel VT-x y AMD-V",
+        "Los invitados comparten el kernel del sistema anfitrión"
       ],
       "c": 1,
-      "exp": "Así se evita emular las operaciones privilegiadas."
+      "exp": "Así se evita emular las operaciones privilegiadas (ej. Xen). Sin modificar = completa o asistida por hardware; compartir kernel = contenedores."
     },
     {
       "id": "iv2-17",
       "tipico": true,
       "q": "En la virtualización basada en contenedores…",
       "opts": [
-        "Los contenedores comparten el kernel del anfitrión",
-        "Cada contenedor tiene su propio kernel",
-        "Se emula todo el hardware",
-        "Solo funciona en Windows"
+        "Cada contenedor arranca su propio kernel",
+        "Cada contenedor usa hypercalls al hipervisor",
+        "Los contenedores emulan todo el hardware",
+        "Los contenedores comparten el kernel del anfitrión"
       ],
-      "c": 0,
+      "c": 3,
       "exp": "Por eso son más ligeros que las VM."
     },
     {
@@ -240,52 +240,52 @@
       "tipico": false,
       "q": "El disco thick que se pone a cero al crearse y es más seguro es el…",
       "opts": [
-        "Lazy zeroed",
-        "Thin",
-        "Dinámico",
-        "Eager zeroed"
+        "Thick lazy zeroed",
+        "Thick eager zeroed",
+        "Thin provisioning",
+        "Thin lazy zeroed"
       ],
-      "c": 3,
-      "exp": "Eager zeroed tarda más en crearse."
+      "c": 1,
+      "exp": "Eager zeroed pone a cero al crearse (tarda más) y admite tolerancia a fallos; lazy pone a cero al escribir."
     },
     {
       "id": "iv2-20",
       "tipico": true,
       "q": "La diferencia entre VDI y SDI es que…",
       "opts": [
-        "VDI virtualiza solo aplicaciones",
+        "VDI virtualiza solo las aplicaciones y SDI el escritorio completo",
         "VDI virtualiza el escritorio completo y SDI solo las aplicaciones",
-        "SDI virtualiza todo el escritorio",
-        "Son lo mismo"
+        "VDI y SDI virtualizan el escritorio completo, SDI en local",
+        "VDI virtualiza el servidor y SDI la red de la organización"
       ],
       "c": 1,
-      "exp": "SDI virtualiza la capa de aplicación."
+      "exp": "SDI virtualiza la capa de aplicación; VDI todo el escritorio."
     },
     {
       "id": "iv2-21",
       "tipico": false,
       "q": "Un escritorio VDI que vuelve a su estado original al cerrar sesión es…",
       "opts": [
-        "No persistente",
         "Persistente",
-        "Híbrido",
-        "Dedicado"
+        "Dedicado",
+        "No persistente",
+        "Completo"
       ],
-      "c": 0,
-      "exp": "El persistente guarda la imagen de cada usuario."
+      "c": 2,
+      "exp": "El persistente guarda la imagen personalizada de cada usuario."
     },
     {
       "id": "iv2-22",
       "tipico": true,
       "q": "¿Cuál NO es una característica esencial del cloud según el NIST?",
       "opts": [
-        "Servicio bajo demanda",
-        "Elasticidad rápida",
-        "Licencia perpetua",
+        "Acceso amplio a la red",
+        "Agrupación de recursos",
+        "Alta disponibilidad garantizada",
         "Servicio medido"
       ],
       "c": 2,
-      "exp": "Las otras dos son acceso amplio a la red y agrupación de recursos."
+      "exp": "Las cinco son: bajo demanda, acceso amplio a la red, agrupación de recursos, elasticidad rápida y servicio medido."
     },
     {
       "id": "iv2-23",
@@ -294,7 +294,7 @@
       "opts": [
         "SaaS",
         "IaaS",
-        "FaaS",
+        "CaaS",
         "PaaS"
       ],
       "c": 3,
@@ -305,26 +305,156 @@
       "tipico": true,
       "q": "Amazon EC2 y S3 son ejemplos de…",
       "opts": [
-        "SaaS",
-        "IaaS",
         "PaaS",
-        "IDaaS"
+        "IaaS",
+        "FaaS",
+        "SaaS"
       ],
       "c": 1,
-      "exp": "Cómputo y almacenamiento como servicio."
+      "exp": "Cómputo (EC2) y almacenamiento (S3) como servicio."
     },
     {
       "id": "iv2-25",
       "tipico": false,
       "q": "Señala la afirmación correcta sobre multicloud:",
       "opts": [
-        "Toda nube híbrida es multicloud",
         "Toda multicloud es híbrida",
-        "Multicloud usa un único proveedor",
-        "Intercloud y multicloud son lo mismo"
+        "Toda nube híbrida es multicloud",
+        "Multicloud exige al menos tres proveedores",
+        "Intercloud y multicloud son sinónimos"
+      ],
+      "c": 1,
+      "exp": "Multicloud = al menos dos servicios de nube; no toda multicloud es híbrida. Intercloud es la «nube de nubes»."
+    },
+    {
+      "id": "iv2-26",
+      "tipico": true,
+      "q": "La copia incremental, respecto al archive bit…",
+      "opts": [
+        "Lo deja intacto",
+        "Lo borra en los archivos que copia",
+        "Lo activa en todos los archivos",
+        "Lo borra también en los no copiados"
+      ],
+      "c": 1,
+      "exp": "Copia lo modificado (archive bit activo) y lo borra. La diferencial lo deja intacto."
+    },
+    {
+      "id": "iv2-27",
+      "tipico": true,
+      "q": "El punto en el tiempo hasta el que se acepta perder datos tras un incidente es el…",
+      "opts": [
+        "RTO",
+        "MTTR",
+        "MTBF",
+        "RPO"
+      ],
+      "c": 3,
+      "exp": "RPO (Recovery Point Objective); la redundancia lo reduce. El RTO es el tiempo máximo de recuperación."
+    },
+    {
+      "id": "iv2-28",
+      "tipico": false,
+      "q": "La regla 12 de Codd es la de…",
+      "opts": [
+        "Independencia de la distribución",
+        "Independencia de la integridad",
+        "No subversión",
+        "Actualización de vistas"
+      ],
+      "c": 2,
+      "exp": "12 no subversión; 11 distribución; 10 integridad; 6 vistas."
+    },
+    {
+      "id": "iv2-29",
+      "tipico": false,
+      "q": "Las extensiones Intel VT-x y AMD-V aparecieron, respectivamente, en…",
+      "opts": [
+        "2005 y 2006",
+        "2006 y 2005",
+        "2003 y 2005",
+        "2007 y 2008"
       ],
       "c": 0,
-      "exp": "No todas las multicloud son híbridas."
+      "exp": "Intel VT-x en 2005 y AMD-V en 2006."
+    },
+    {
+      "id": "iv2-30",
+      "tipico": false,
+      "q": "VMware vSAN necesita como mínimo, para alta disponibilidad…",
+      "opts": [
+        "2 hosts",
+        "3 hosts",
+        "4 hosts",
+        "5 hosts"
+      ],
+      "c": 1,
+      "exp": "Al menos 3 hosts."
+    },
+    {
+      "id": "iv2-31",
+      "tipico": true,
+      "q": "La función de VMware que concentra las VM en menos servidores y apaga los sobrantes es…",
+      "opts": [
+        "DRS",
+        "HA",
+        "DPM",
+        "vMotion"
+      ],
+      "c": 2,
+      "exp": "Distributed Power Management. DRS equilibra recursos y HA reinicia VM en otro servidor."
+    },
+    {
+      "id": "iv2-32",
+      "tipico": false,
+      "q": "El término «cloud computing» se atribuye a Ramnath Chellappa, en…",
+      "opts": [
+        "1961",
+        "1997",
+        "1999",
+        "2006"
+      ],
+      "c": 1,
+      "exp": "1961 es la idea de McCarthy; 1999, SaaS; 2006-2008, uso comercial."
+    },
+    {
+      "id": "iv2-33",
+      "tipico": false,
+      "q": "CaaS (Container as a Service) se sitúa entre…",
+      "opts": [
+        "SaaS y PaaS",
+        "PaaS y FaaS",
+        "IaaS y PaaS",
+        "FaaS y SaaS"
+      ],
+      "c": 2,
+      "exp": "Está entre IaaS y PaaS."
+    },
+    {
+      "id": "iv2-34",
+      "tipico": true,
+      "q": "En la nube, la seguridad física corresponde al… y la de nivel de aplicación al…",
+      "opts": [
+        "proveedor / usuario",
+        "usuario / proveedor",
+        "proveedor / proveedor",
+        "usuario / usuario"
+      ],
+      "c": 0,
+      "exp": "El proveedor responde de la física; el usuario, de la de aplicación."
+    },
+    {
+      "id": "iv2-35",
+      "tipico": false,
+      "q": "En virtualización de almacenamiento, el acceso por fichero se hace con…",
+      "opts": [
+        "Canal de fibra y SAS",
+        "FICON y SAS",
+        "iSCSI y canal de fibra",
+        "NFS y CIFS"
+      ],
+      "c": 3,
+      "exp": "Por fichero: NFS y CIFS. Por bloque: canal de fibra, SAS, FICON."
     }
   ]
 }

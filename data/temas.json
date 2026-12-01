@@ -344,7 +344,8 @@
     "preguntas": true,
     "pags": 108,
     "pagIni": 3,
-    "esquema": true
+    "esquema": true,
+    "dificil": true
   },
   {
     "id": "IV-2",
@@ -357,7 +358,8 @@
     "preguntas": true,
     "pags": 86,
     "pagIni": 3,
-    "esquema": true
+    "esquema": true,
+    "dificil": true
   },
   {
     "id": "IV-3",
