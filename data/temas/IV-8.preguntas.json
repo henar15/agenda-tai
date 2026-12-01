@@ -6,36 +6,36 @@
       "tipico": true,
       "q": "En la jerarquía de Internet, una red Tier 1…",
       "opts": [
-        "Es un ISP para hogares sin red propia",
-        "Es de ámbito regional y paga a otras",
-        "Llega a cualquier punto de Internet y tiene fibra en al menos 2 continentes",
-        "Es lo mismo que un Tier 1 de un CPD: la de menor categoría"
+        "Es un ISP que da acceso a hogares y no tiene red propia",
+        "Es un operador regional que paga tránsito a otros",
+        "Tiene fibra en al menos 2 continentes y llega a todo Internet",
+        "Es la de menor categoría, como los Tier de los CPD"
       ],
       "c": 2,
-      "exp": "Tier 1: operadores globales. En Internet, a menor número, mayor categoría."
+      "exp": "Tier 1: operadores globales. En Internet, a menor número, mayor categoría (al revés que los Tier de los CPD)."
     },
     {
       "id": "iv8-02",
       "tipico": true,
       "q": "La conexión de intercambio de tráfico sin coste entre dos operadores se llama…",
       "opts": [
-        "Peering",
         "Tránsito",
-        "Roaming",
-        "Backbone"
+        "Peering",
+        "Multihoming",
+        "Roaming"
       ],
-      "c": 0,
-      "exp": "El tránsito se paga; el peering es sin coste."
+      "c": 1,
+      "exp": "El tránsito se paga (proveedor → cliente); el peering es sin coste y cada uno publica solo sus rutas."
     },
     {
       "id": "iv8-03",
       "tipico": true,
       "q": "Un IXP es…",
       "opts": [
-        "Un proveedor Tier 3",
-        "Un protocolo de enrutamiento",
-        "Un registro DNS",
-        "Un punto de intercambio de tráfico entre ISP"
+        "Un operador Tier 1 que vende tránsito a los ISP",
+        "Un protocolo de encaminamiento entre operadores",
+        "Un servidor raíz del sistema de nombres",
+        "Una infraestructura donde los ISP intercambian tráfico"
       ],
       "c": 3,
       "exp": "Internet eXchange Point: los ISP intercambian tráfico por peering."
@@ -45,65 +45,65 @@
       "tipico": true,
       "q": "El registro DNS que convierte un dominio en una dirección IPv6 es…",
       "opts": [
-        "A",
         "AAAA",
-        "CNAME",
-        "MX"
+        "A",
+        "PTR",
+        "SRV"
       ],
-      "c": 1,
-      "exp": "A es IPv4, AAAA es IPv6."
+      "c": 0,
+      "exp": "A es IPv4 (32 bits), AAAA es IPv6 (128 bits). PTR: resolución inversa."
     },
     {
       "id": "iv8-05",
       "tipico": true,
       "q": "El registro DNS que indica los servidores de correo de un dominio es…",
       "opts": [
-        "SOA",
         "NS",
         "MX",
-        "PTR"
+        "SRV",
+        "SOA"
       ],
-      "c": 2,
-      "exp": "MX (Mail Exchange), con prioridad."
+      "c": 1,
+      "exp": "MX (Mail Exchange), con prioridad. NS: servidor de nombres; SOA: autoridad de la zona."
     },
     {
       "id": "iv8-06",
       "tipico": false,
       "q": "El registro DNS que define un alias de otro dominio es…",
       "opts": [
-        "CNAME",
+        "PTR",
         "SRV",
-        "TXT",
-        "SOA"
+        "CNAME",
+        "NS"
       ],
-      "c": 0,
-      "exp": "CNAME = nombre canónico."
+      "c": 2,
+      "exp": "CNAME = nombre canónico (alias)."
     },
     {
       "id": "iv8-07",
       "tipico": true,
       "q": "¿En qué año se separó MILNET de ARPANET?",
       "opts": [
-        "1969",
-        "1972",
-        "1990",
-        "1983"
+        "1981",
+        "1982",
+        "1983",
+        "1985"
       ],
-      "c": 3,
-      "exp": "En 1983: ARPANET civil y MILNET militar."
+      "c": 2,
+      "exp": "En 1983: ARPANET civil y MILNET militar. 1981: NCP → TCP; 1982: TCP/IP base; 1985: primer dominio."
     },
     {
       "id": "iv8-08",
       "tipico": true,
       "q": "La World Wide Web la presentó Tim Berners-Lee en el CERN en…",
       "opts": [
-        "1989",
         "1991",
+        "1989",
         "1993",
-        "1995"
+        "1990"
       ],
-      "c": 1,
-      "exp": "En 1991. Mosaic, el primer navegador gráfico, es de 1993."
+      "c": 0,
+      "exp": "En 1991. Mosaic, el primer navegador gráfico, es de 1993; ARPANET desaparece en 1990."
     },
     {
       "id": "iv8-09",
@@ -111,24 +111,24 @@
       "q": "¿Quién creó el correo electrónico en 1972?",
       "opts": [
         "Leonard Kleinrock",
-        "Bob Metcalfe",
         "Ray Tomlinson",
-        "Tim Berners-Lee"
+        "Bob Kahn",
+        "Bob Metcalfe"
       ],
-      "c": 2,
-      "exp": "Ray Tomlinson (BBN). Metcalfe describió Ethernet."
+      "c": 1,
+      "exp": "Ray Tomlinson (BBN). Kleinrock: conmutación de paquetes; Kahn: TCP/IP; Metcalfe: Ethernet."
     },
     {
       "id": "iv8-10",
       "tipico": true,
       "q": "En un URI, ¿qué carácter indica el comienzo del fragmento?",
       "opts": [
-        "#",
         "?",
         "&",
-        "/"
+        "/",
+        "#"
       ],
-      "c": 0,
+      "c": 3,
       "exp": "? empieza la consulta y # el fragmento."
     },
     {
@@ -137,50 +137,50 @@
       "q": "Los motores de búsqueda, frente a los directorios, dan resultados…",
       "opts": [
         "Muy precisos y poco exhaustivos",
-        "Creados antes de la consulta",
-        "Ordenados a mano",
-        "Muy exhaustivos y poco precisos"
+        "Muy exhaustivos y poco precisos",
+        "Muy precisos y muy exhaustivos",
+        "Poco precisos y poco exhaustivos"
       ],
-      "c": 3,
-      "exp": "Usan crawlers: exhaustivos pero poco precisos."
+      "c": 1,
+      "exp": "Usan crawlers: exhaustivos pero poco precisos. Los directorios, ordenados por personas, son precisos pero poco exhaustivos."
     },
     {
       "id": "iv8-12",
       "tipico": true,
       "q": "NTP usa como transporte…",
       "opts": [
-        "TCP, puerto 123",
         "UDP, puerto 123",
-        "UDP, puerto 53",
-        "TCP, puerto 443"
+        "TCP, puerto 123",
+        "UDP, puerto 119",
+        "UDP, puerto 161"
       ],
-      "c": 1,
-      "exp": "NTP: UDP, puerto 123."
+      "c": 0,
+      "exp": "NTP: UDP, puerto 123. 161 es SNMP y 119 NNTP."
     },
     {
       "id": "iv8-13",
       "tipico": true,
       "q": "¿Qué versión de HTTP usa UDP en lugar de TCP?",
       "opts": [
-        "HTTP/1.1",
         "HTTP/2",
+        "HTTP/1.1",
         "HTTP/3",
-        "HTTP/1.0"
+        "HTTP/2 con TLS 1.3"
       ],
       "c": 2,
-      "exp": "HTTP/3 (2018)."
+      "exp": "HTTP/3 (2018) usa UDP; HTTP/2 sigue sobre TCP."
     },
     {
       "id": "iv8-14",
       "tipico": true,
       "q": "¿Qué característica NO es de HTTP/2?",
       "opts": [
-        "Usar UDP como transporte",
-        "Multiplexación",
+        "Multiplexación en una sola conexión",
+        "Uso de UDP como transporte",
         "Server push",
-        "Protocolo binario"
+        "Compresión de cabeceras HPACK"
       ],
-      "c": 0,
+      "c": 1,
       "exp": "HTTP/2 sigue sobre TCP; UDP llega con HTTP/3."
     },
     {
@@ -188,26 +188,26 @@
       "tipico": true,
       "q": "El algoritmo de compresión de cabeceras de HTTP/2 es…",
       "opts": [
+        "QPACK",
         "GZIP",
         "DEFLATE",
-        "LZ77",
         "HPACK"
       ],
       "c": 3,
-      "exp": "HPACK."
+      "exp": "HPACK en HTTP/2. QPACK es el de HTTP/3."
     },
     {
       "id": "iv8-16",
       "tipico": true,
       "q": "Las conexiones persistentes por defecto llegan con…",
       "opts": [
-        "HTTP/0.9",
         "HTTP/1.1",
         "HTTP/1.0",
-        "HTTP/3"
+        "HTTP/2",
+        "HTTP/0.9"
       ],
-      "c": 1,
-      "exp": "HTTP/1.1 (1999), con keep-alive y pipelining."
+      "c": 0,
+      "exp": "HTTP/1.1 (1999), con keep-alive y pipelining. HTTP/2 añade multiplexación."
     },
     {
       "id": "iv8-17",
@@ -217,23 +217,23 @@
         "PUT",
         "POST",
         "PATCH",
-        "HEAD"
+        "UPDATE"
       ],
       "c": 2,
-      "exp": "PATCH: parcial; PUT sustituye el recurso."
+      "exp": "PATCH: parcial; PUT sustituye el recurso; POST crea. UPDATE no es un método HTTP."
     },
     {
       "id": "iv8-18",
       "tipico": true,
       "q": "Un código de respuesta 404 pertenece a la familia de…",
       "opts": [
-        "Errores del cliente",
         "Errores del servidor",
         "Redirecciones",
-        "Respuestas informativas"
+        "Respuestas informativas",
+        "Errores del cliente"
       ],
-      "c": 0,
-      "exp": "4xx = errores del cliente; 5xx = del servidor."
+      "c": 3,
+      "exp": "4xx = errores del cliente; 5xx = del servidor; 3xx redirección; 1xx informativos."
     },
     {
       "id": "iv8-19",
@@ -242,89 +242,206 @@
       "opts": [
         "80",
         "8080",
-        "3128",
-        "443"
+        "443",
+        "8443"
       ],
-      "c": 3,
-      "exp": "443/tcp. HTTP usa el 80."
+      "c": 2,
+      "exp": "443/tcp. HTTP usa el 80 (alternativo 8080)."
     },
     {
       "id": "iv8-20",
       "tipico": false,
       "q": "HSTS sirve para…",
       "opts": [
-        "Comprimir cabeceras",
-        "Obligar a acceder solo por HTTPS",
-        "Sincronizar relojes",
-        "Resolver nombres"
+        "Redirigir del puerto 443 al 80 por compatibilidad",
+        "Obligar a acceder al sitio solo por HTTPS un tiempo",
+        "Comprobar en línea si el certificado está revocado",
+        "Fijar la clave pública del servidor en el navegador"
       ],
       "c": 1,
-      "exp": "HTTP Strict Transport Security."
+      "exp": "HTTP Strict Transport Security: cabecera que obliga a usar solo HTTPS durante un tiempo."
     },
     {
       "id": "iv8-21",
       "tipico": true,
       "q": "TLS 1.3 se definió en…",
       "opts": [
-        "RFC 2246 (1999)",
         "RFC 5246 (2008)",
         "RFC 8446 (2018)",
-        "RFC 4346 (2006)"
+        "RFC 4346 (2006)",
+        "RFC 2246 (1999)"
       ],
-      "c": 2,
-      "exp": "TLS 1.3: RFC 8446, agosto de 2018."
+      "c": 1,
+      "exp": "TLS 1.3: RFC 8446 (2018). 1.2: RFC 5246; 1.1: RFC 4346; 1.0: RFC 2246."
     },
     {
       "id": "iv8-22",
       "tipico": false,
       "q": "¿Qué métodos de intercambio de claves de TLS dan secreto perfecto hacia adelante?",
       "opts": [
-        "TLS_DHE y TLS_ECDHE",
         "TLS_RSA y TLS_DH",
-        "TLS_DH_anon",
-        "TLS_PSK"
+        "TLS_DH_anon y TLS_ECDH_anon",
+        "TLS_RSA y TLS_ECDHE",
+        "TLS_DHE y TLS_ECDHE"
       ],
-      "c": 0,
-      "exp": "Solo DHE y ECDHE."
+      "c": 3,
+      "exp": "Solo DHE y ECDHE (efímeros). DH_anon es vulnerable a suplantación."
     },
     {
       "id": "iv8-23",
       "tipico": true,
       "q": "OSPF calcula las rutas con el algoritmo de…",
       "opts": [
+        "Dijkstra",
         "Bellman-Ford",
-        "Spanning Tree",
-        "Vector distancia",
-        "Dijkstra"
+        "DUAL",
+        "Floyd-Warshall"
       ],
-      "c": 3,
-      "exp": "OSPF es de estado de enlace y usa Dijkstra."
+      "c": 0,
+      "exp": "OSPF es de estado de enlace y usa Dijkstra. Bellman-Ford es de vector distancia (RIP) y DUAL de EIGRP."
     },
     {
       "id": "iv8-24",
       "tipico": true,
       "q": "OSPF se encapsula…",
       "opts": [
-        "Sobre TCP",
-        "Directamente sobre IP (protocolo 89)",
-        "Sobre UDP",
-        "Sobre HTTP"
+        "Sobre TCP, puerto 179",
+        "Sobre UDP, puerto 520",
+        "Directamente sobre IP, protocolo 89",
+        "Directamente sobre IP, protocolo 88"
       ],
-      "c": 1,
-      "exp": "No usa TCP ni UDP: va sobre IP con el número 89."
+      "c": 2,
+      "exp": "No usa TCP ni UDP: va sobre IP con el número 89. TCP 179 es BGP y UDP 520 es RIP."
     },
     {
       "id": "iv8-25",
       "tipico": false,
       "q": "En SSL, ¿para qué se usa la criptografía asimétrica?",
       "opts": [
-        "Para cifrar todo el tráfico",
-        "Para comprimir los datos",
-        "Para intercambiar las claves",
-        "No se usa"
+        "Para cifrar todo el tráfico de la sesión",
+        "Para intercambiar la clave simétrica de sesión",
+        "Para comprimir los datos antes de cifrarlos",
+        "Para cifrar solo las cabeceras HTTP"
+      ],
+      "c": 1,
+      "exp": "La asimétrica intercambia la clave; el tráfico va con cifrado simétrico."
+    },
+    {
+      "id": "iv8-26",
+      "tipico": true,
+      "q": "Un operador regional o nacional que paga a una Tier 1 para llegar a todo Internet es una red…",
+      "opts": [
+        "Tier 1",
+        "Tier 2",
+        "Tier 3",
+        "IXP"
+      ],
+      "c": 1,
+      "exp": "Tier 2: regional o nacional, paga a una Tier 1 y da conectividad a las Tier 3."
+    },
+    {
+      "id": "iv8-27",
+      "tipico": false,
+      "q": "¿Cuál fue el primer dominio registrado de Internet (1985)?",
+      "opts": [
+        "bbn.com",
+        "cern.ch",
+        "symbolics.com",
+        "uunet.com"
       ],
       "c": 2,
-      "exp": "La asimétrica intercambia claves; el tráfico va con cifrado simétrico."
+      "exp": "symbolics.com, en 1985. UUNet fue el primer ISP privado (1987)."
+    },
+    {
+      "id": "iv8-28",
+      "tipico": false,
+      "q": "La hora oficial de España la difunde por NTP…",
+      "opts": [
+        "El IGN",
+        "El CSIC",
+        "RedIRIS",
+        "El ROA"
+      ],
+      "c": 3,
+      "exp": "El Real Instituto y Observatorio de la Armada (San Fernando, Cádiz)."
+    },
+    {
+      "id": "iv8-29",
+      "tipico": true,
+      "q": "¿Qué vulnerabilidad afectó a SSL 3.0 en 2014?",
+      "opts": [
+        "Heartbleed",
+        "POODLE",
+        "BEAST",
+        "FREAK"
+      ],
+      "c": 1,
+      "exp": "POODLE. Heartbleed (2014) era un fallo de la biblioteca OpenSSL, no del protocolo SSL 3.0."
+    },
+    {
+      "id": "iv8-30",
+      "tipico": true,
+      "q": "¿Qué elimina TLS 1.3?",
+      "opts": [
+        "La compresión y el intercambio RSA estático",
+        "El intercambio de claves ECDHE",
+        "Los cifrados AEAD",
+        "El handshake de 1-RTT"
+      ],
+      "c": 0,
+      "exp": "TLS 1.3 elimina la compresión, el RSA estático y los cifrados no AEAD; añade 1-RTT y 0-RTT."
+    },
+    {
+      "id": "iv8-31",
+      "tipico": false,
+      "q": "En OSPF, todas las áreas deben estar conectadas…",
+      "opts": [
+        "Al router designado (DR)",
+        "A un área stub",
+        "Al área backbone",
+        "Al router de respaldo (BDR)"
+      ],
+      "c": 2,
+      "exp": "Al área backbone (si no, con un enlace virtual). DR y BDR se eligen en redes Ethernet."
+    },
+    {
+      "id": "iv8-32",
+      "tipico": false,
+      "q": "Las direcciones multicast que usa OSPF son…",
+      "opts": [
+        "224.0.0.5 y 224.0.0.6",
+        "224.0.0.9 y 224.0.0.10",
+        "224.0.0.1 y 224.0.0.2",
+        "224.0.0.5 y 224.0.0.9"
+      ],
+      "c": 0,
+      "exp": "224.0.0.5 (todos los routers OSPF) y 224.0.0.6 (DR/BDR). 224.0.0.9 es RIPv2."
+    },
+    {
+      "id": "iv8-33",
+      "tipico": true,
+      "q": "El método HTTP que crea un túnel (por ejemplo, SSL a través de un proxy) es…",
+      "opts": [
+        "TRACE",
+        "OPTIONS",
+        "CONNECT",
+        "PATCH"
+      ],
+      "c": 2,
+      "exp": "CONNECT. TRACE devuelve lo recibido; OPTIONS dice los métodos admitidos."
+    },
+    {
+      "id": "iv8-34",
+      "tipico": true,
+      "q": "Un URN…",
+      "opts": [
+        "Indica dónde está el recurso y cómo acceder",
+        "Nombra el recurso sin indicar dónde está",
+        "Es un URL que incluye la consulta",
+        "Solo identifica recursos de la WWW"
+      ],
+      "c": 1,
+      "exp": "URN: nombra sin decir dónde. URL: dice dónde está. Ambos son URI."
     }
   ]
 }
