@@ -6,13 +6,13 @@
       "tipico": true,
       "q": "¿Cuál NO es uno de los 5 componentes de un sistema de transmisión de datos?",
       "opts": [
-        "Mensaje",
         "Protocolo",
-        "Medio",
-        "Multiplexor"
+        "Interfaz",
+        "Emisor",
+        "Medio"
       ],
-      "c": 3,
-      "exp": "Son mensaje, emisor, receptor, medio y protocolo."
+      "c": 1,
+      "exp": "Son mensaje, emisor, receptor, medio y protocolo. La interfaz comunica capas adyacentes de un mismo equipo."
     },
     {
       "id": "iv6-02",
@@ -20,12 +20,12 @@
       "q": "La multiplexación por división en longitud de onda que se usa en fibra óptica es…",
       "opts": [
         "FDM",
+        "TDM síncrona",
         "WDM",
-        "TDM",
-        "PCM"
+        "TDM estadística"
       ],
-      "c": 1,
-      "exp": "WDM es como FDM pero con señales luminosas."
+      "c": 2,
+      "exp": "WDM es como FDM pero con señales luminosas (longitudes de onda) en fibra; TDM divide en el tiempo."
     },
     {
       "id": "iv6-03",
@@ -38,7 +38,7 @@
         "Portadora y moduladora digitales"
       ],
       "c": 0,
-      "exp": "AM, FM y PM son analógica-analógica."
+      "exp": "ASK, FSK y PSK: portadora analógica y moduladora digital. AM, FM y PM son analógica-analógica; PAM, PCM… portadora digital y moduladora analógica."
     },
     {
       "id": "iv6-04",
@@ -48,23 +48,23 @@
         "Simplex",
         "Dúplex",
         "Semidúplex",
-        "Anycast"
+        "Multicast"
       ],
       "c": 2,
-      "exp": "Ambos sentidos, pero no a la vez."
+      "exp": "Semidúplex: ambos sentidos pero no a la vez. Simplex: un solo sentido (TV). Dúplex: a la vez (teléfono)."
     },
     {
       "id": "iv6-05",
       "tipico": true,
       "q": "En anycast el paquete se entrega…",
       "opts": [
+        "Al nodo más cercano según la topología",
         "A todos los nodos de la subred",
-        "Al nodo más cercano",
-        "A un grupo interesado",
-        "Siempre al router por defecto"
+        "A todos los miembros de un grupo",
+        "A un único nodo concreto y fijo"
       ],
-      "c": 1,
-      "exp": "Anycast: al mejor destino según la topología."
+      "c": 0,
+      "exp": "Anycast: al destino más cercano. Broadcast: a todos; multicast: a un grupo; unicast: uno a uno."
     },
     {
       "id": "iv6-06",
@@ -72,12 +72,12 @@
       "q": "La transmisión que añade un bit de inicio y bits de parada a cada byte es la…",
       "opts": [
         "Síncrona",
+        "Asíncrona",
         "Isócrona",
-        "Paralela",
-        "Asíncrona"
+        "Plesiócrona"
       ],
-      "c": 3,
-      "exp": "Asíncrona: más lenta y barata, ej. el teclado."
+      "c": 1,
+      "exp": "Asíncrona: bit de inicio (0) y bits de parada (1) por byte; más lenta y barata (teclado). La síncrona no los lleva."
     },
     {
       "id": "iv6-07",
@@ -85,11 +85,11 @@
       "q": "¿Qué ancho de banda tiene el cable de categoría 6?",
       "opts": [
         "100 MHz",
-        "250 MHz",
         "500 MHz",
-        "600 MHz"
+        "600 MHz",
+        "250 MHz"
       ],
-      "c": 1,
+      "c": 3,
       "exp": "Cat 5/5e 100, Cat 6 250, Cat 6a 500, Cat 7 600 MHz."
     },
     {
@@ -99,11 +99,11 @@
       "opts": [
         "Blanco/naranja",
         "Blanco/verde",
-        "Azul",
-        "Naranja"
+        "Naranja",
+        "Blanco/azul"
       ],
       "c": 0,
-      "exp": "T568A empieza por blanco/verde."
+      "exp": "T568B empieza por blanco/naranja; T568A empieza por blanco/verde."
     },
     {
       "id": "iv6-09",
@@ -111,64 +111,64 @@
       "q": "El cable coaxial grueso (10Base5) admite segmentos de hasta…",
       "opts": [
         "185 m",
+        "200 m",
         "100 m",
-        "500 m",
-        "2 km"
+        "500 m"
       ],
-      "c": 2,
-      "exp": "El fino (10Base2) llega a 185 m con BNC."
+      "c": 3,
+      "exp": "Grueso (10Base5): 500 m y conector tipo N. Fino (10Base2): 185 m y BNC."
     },
     {
       "id": "iv6-10",
       "tipico": true,
       "q": "La fibra monomodo se caracteriza por…",
       "opts": [
-        "Tener el núcleo mayor que la multimodo",
-        "Evitar la dispersión modal",
-        "Usar solo emisores LED",
-        "Usarse solo a menos de 2 km"
+        "Tener un núcleo mayor que la multimodo",
+        "No sufrir dispersión modal",
+        "Usar emisores LED de 850 nm",
+        "Tener índice de refracción gradual"
       ],
       "c": 1,
-      "exp": "Un solo modo, sin dispersión modal."
+      "exp": "Monomodo: un solo modo, sin dispersión modal, largas distancias a 1310/1550 nm. Núcleo mayor, LED e índice gradual son de la multimodo."
     },
     {
       "id": "iv6-11",
       "tipico": false,
       "q": "La fibra OM1 tiene un diámetro de…",
       "opts": [
+        "62,5/125",
         "50/125",
         "9/125",
-        "62,5/125",
-        "100/140"
+        "10/125"
       ],
-      "c": 2,
-      "exp": "OM1 es 62,5/125; OM2, OM3 y OM4 son 50/125."
+      "c": 0,
+      "exp": "OM1 es 62,5/125; OM2, OM3 y OM4 son 50/125. 9/125 es monomodo."
     },
     {
       "id": "iv6-12",
       "tipico": false,
       "q": "La pérdida de potencia de una señal en el medio se llama…",
       "opts": [
+        "Atenuación",
         "Diafonía",
-        "Latencia",
-        "Jitter",
-        "Atenuación"
+        "Ruido",
+        "Dispersión"
       ],
-      "c": 3,
-      "exp": "Se mide en decibelios y se corrige con repetidores."
+      "c": 0,
+      "exp": "Atenuación: pérdida de potencia (dB), se corrige con repetidores. Diafonía: la señal de un circuito aparece en otro."
     },
     {
       "id": "iv6-13",
       "tipico": true,
       "q": "WiMAX se define en el estándar…",
       "opts": [
-        "IEEE 802.16",
         "IEEE 802.11",
+        "IEEE 802.16",
         "IEEE 802.15",
-        "IEEE 802.3"
+        "IEEE 802.20"
       ],
-      "c": 0,
-      "exp": "802.11 es Wi-Fi y 802.15 las WPAN."
+      "c": 1,
+      "exp": "WiMAX es 802.16; 802.11 es Wi-Fi y 802.15 las WPAN (Bluetooth)."
     },
     {
       "id": "iv6-14",
@@ -176,11 +176,11 @@
       "q": "¿Cuántos bytes ocupa una celda ATM?",
       "opts": [
         "48",
-        "53",
         "64",
-        "128"
+        "56",
+        "53"
       ],
-      "c": 1,
+      "c": 3,
       "exp": "53 bytes: 5 de cabecera y 48 de datos. Trampa: 48 es solo la carga."
     },
     {
@@ -188,39 +188,39 @@
       "tipico": false,
       "q": "En Frame Relay los circuitos virtuales se identifican con el…",
       "opts": [
-        "DLCI",
-        "FEC",
-        "VPI",
-        "SSID"
+        "VPI/VCI",
+        "LSP",
+        "BSSID",
+        "DLCI"
       ],
-      "c": 0,
-      "exp": "DLCI = Data Link Connection Identifier."
+      "c": 3,
+      "exp": "Frame Relay: DLCI (Data Link Connection Identifier). VPI/VCI es de ATM y LSP de MPLS."
     },
     {
       "id": "iv6-16",
       "tipico": true,
       "q": "MPLS trabaja…",
       "opts": [
-        "Solo en la capa física",
-        "En la capa de aplicación",
-        "Entre la capa de enlace y la de red",
-        "Solo en la capa de transporte"
+        "Entre la capa de red y la de transporte",
+        "Entre la capa física y la de enlace",
+        "Únicamente en la capa de red",
+        "Entre la capa de enlace y la de red"
       ],
-      "c": 2,
-      "exp": "Conmuta etiquetas entre capa 2 y capa 3 (RFC 3031)."
+      "c": 3,
+      "exp": "MPLS conmuta etiquetas entre la capa 2 y la 3 (IETF, RFC 3031)."
     },
     {
       "id": "iv6-17",
       "tipico": true,
       "q": "¿Qué dispositivo divide el dominio de broadcast?",
       "opts": [
-        "Hub",
         "Switch",
+        "Router",
         "Puente",
-        "Router"
+        "Hub"
       ],
-      "c": 3,
-      "exp": "Switch y puente solo dividen el de colisión."
+      "c": 1,
+      "exp": "El router divide colisión y broadcast; switch y puente solo el de colisión; el hub ninguno."
     },
     {
       "id": "iv6-18",
@@ -228,38 +228,38 @@
       "q": "El módem es un ejemplo de…",
       "opts": [
         "DTE",
+        "ETD",
         "DCE",
-        "Gateway",
-        "Hub pasivo"
+        "Pasarela"
       ],
-      "c": 1,
-      "exp": "El DCE adapta la señal del DTE al canal."
+      "c": 2,
+      "exp": "El módem es un DCE: adapta la señal del DTE (ETD, el ordenador) al canal."
     },
     {
       "id": "iv6-19",
       "tipico": true,
       "q": "¿Qué velocidad mínima exige la UIT al 4G en movimiento?",
       "opts": [
-        "100 Mbit/s",
         "1 Gbit/s",
-        "14,4 Mbit/s",
-        "20 Gbit/s"
+        "42 Mbit/s",
+        "100 Mbit/s",
+        "14,4 Mbit/s"
       ],
-      "c": 0,
-      "exp": "100 Mbit/s en movimiento y 1 Gbit/s en reposo."
+      "c": 2,
+      "exp": "UIT para 4G: 100 Mbit/s en movimiento y 1 Gbit/s en reposo."
     },
     {
       "id": "iv6-20",
       "tipico": false,
       "q": "El estándar 3G usado en Europa y Japón es…",
       "opts": [
-        "GSM",
         "UMTS",
+        "CDMA2000",
         "EDGE",
-        "LTE"
+        "GPRS"
       ],
-      "c": 1,
-      "exp": "UMTS, basado en W-CDMA."
+      "c": 0,
+      "exp": "UMTS, basado en W-CDMA. GPRS (2.5G) y EDGE (2.75G) son mejoras de GSM."
     },
     {
       "id": "iv6-21",
@@ -267,25 +267,25 @@
       "q": "El estándar 802.11b funciona en la banda de…",
       "opts": [
         "5 GHz",
-        "900 MHz",
-        "2,4 GHz",
-        "60 GHz"
+        "2,4 y 5 GHz",
+        "5,8 GHz",
+        "2,4 GHz"
       ],
-      "c": 2,
-      "exp": "b y g usan 2,4 GHz; a usa 5 GHz."
+      "c": 3,
+      "exp": "802.11b y g: 2,4 GHz; 802.11a: 5 GHz."
     },
     {
       "id": "iv6-22",
       "tipico": true,
       "q": "WPA2 cifra con…",
       "opts": [
-        "RC4 y WEP",
-        "TKIP sobre RC4",
-        "DES",
-        "CCMP basado en AES"
+        "TKIP basado en RC4",
+        "WEP basado en RC4",
+        "CCMP basado en AES",
+        "CCMP basado en 3DES"
       ],
-      "c": 3,
-      "exp": "WPA usa TKIP; WPA2 usa CCMP con AES."
+      "c": 2,
+      "exp": "WEP: RC4; WPA: TKIP sobre RC4; WPA2 (802.11i): CCMP con AES."
     },
     {
       "id": "iv6-23",
@@ -294,11 +294,11 @@
       "opts": [
         "SSID",
         "BSSID",
-        "DLCI",
+        "ESSID",
         "SAP"
       ],
       "c": 1,
-      "exp": "Un SSID por red; un BSSID por punto de acceso."
+      "exp": "SSID (o ESSID) identifica la red, uno por red; BSSID identifica cada punto de acceso."
     },
     {
       "id": "iv6-24",
@@ -307,11 +307,141 @@
       "opts": [
         "El ETSI",
         "El IEEE",
-        "La Wi-Fi Alliance",
+        "La ITU-T",
         "El 3GPP"
       ],
       "c": 0,
-      "exp": "ETSI, para comunicaciones críticas."
+      "exp": "TETRA es del ETSI, para comunicaciones críticas, con acceso TDMA."
+    },
+    {
+      "id": "iv6-25",
+      "tipico": "¿Qué categoría de cable hace falta como mínimo para 10GBASE-T?",
+      "q": true,
+      "opts": [
+        "Cat 6",
+        "Cat 6a",
+        "Cat 5e",
+        "Cat 7"
+      ],
+      "c": 1,
+      "exp": "10GBASE-T (10.000 Mbps) requiere Cat 6a (500 MHz)."
+    },
+    {
+      "id": "iv6-26",
+      "tipico": "En la ISO/IEC 11801, la clase que corresponde a 250 MHz es la…",
+      "q": null,
+      "opts": [
+        "Clase D",
+        "Clase EA",
+        "Clase E",
+        "Clase F"
+      ],
+      "c": 2,
+      "exp": "D 100 MHz, E 250 MHz, EA 500 MHz, F 600 MHz y FA 1.000 MHz."
+    },
+    {
+      "id": "iv6-27",
+      "tipico": "1000BASE-SX utiliza…",
+      "q": true,
+      "opts": [
+        "Fibra monomodo y láser de 1310 nm",
+        "Fibra multimodo y láser de 850 nm",
+        "Fibra multimodo y láser de 1310 nm",
+        "Fibra monomodo y láser de 1550 nm"
+      ],
+      "c": 1,
+      "exp": "SX: multimodo, 850 nm, menos de 550 m. LX: multimodo y monomodo, 1310 nm, hasta 10 km."
+    },
+    {
+      "id": "iv6-28",
+      "tipico": "Una piconet Bluetooth tiene un maestro y hasta…",
+      "q": true,
+      "opts": [
+        "8 esclavos",
+        "7 esclavos",
+        "3 esclavos",
+        "255 esclavos"
+      ],
+      "c": 1,
+      "exp": "Maestro + hasta 7 esclavos activos; varias piconets forman una scatternet."
+    },
+    {
+      "id": "iv6-29",
+      "tipico": "El estándar IEEE de Fast Ethernet (100 Mbps) es el…",
+      "q": true,
+      "opts": [
+        "802.3u",
+        "802.3ab",
+        "802.3z",
+        "802.3ae"
+      ],
+      "c": 0,
+      "exp": "802.3u Fast Ethernet; 802.3ab y 802.3z Gigabit (cobre/fibra); 802.3ae 10 Gigabit."
+    },
+    {
+      "id": "iv6-30",
+      "tipico": "La enmienda de Wi-Fi que introduce la calidad de servicio (QoS) es la…",
+      "q": null,
+      "opts": [
+        "802.11e",
+        "802.11i",
+        "802.11s",
+        "802.11n"
+      ],
+      "c": 0,
+      "exp": "e: QoS; i: seguridad (WPA2); s: redes malladas; n: MIMO."
+    },
+    {
+      "id": "iv6-31",
+      "tipico": "Respecto a los dominios, un switch…",
+      "q": true,
+      "opts": [
+        "Divide el de broadcast, pero no el de colisión",
+        "Divide tanto el de colisión como el de broadcast",
+        "No divide el de colisión ni el de broadcast",
+        "Divide el de colisión, pero no el de broadcast"
+      ],
+      "c": 3,
+      "exp": "Switch: un dominio de colisión por puerto, pero un solo dominio de broadcast. El router divide ambos y el hub ninguno."
+    },
+    {
+      "id": "iv6-32",
+      "tipico": "En MPLS, el router frontera que pone y quita las etiquetas es el…",
+      "q": null,
+      "opts": [
+        "LSR",
+        "LSP",
+        "LDP",
+        "LER"
+      ],
+      "c": 3,
+      "exp": "LER: router frontera; LSR: conmuta etiquetas; LSP: camino unidireccional; LDP: distribuye etiquetas."
+    },
+    {
+      "id": "iv6-33",
+      "tipico": "HSDPA (3.5G) alcanza una velocidad de bajada de hasta…",
+      "q": null,
+      "opts": [
+        "42 Mbps",
+        "100 Mbps",
+        "14,4 Mbps",
+        "7,2 Mbps"
+      ],
+      "c": 2,
+      "exp": "HSDPA: hasta 14,4 Mbps de bajada. HSPA+: hasta 42 Mbps."
+    },
+    {
+      "id": "iv6-34",
+      "tipico": "La TDM en la que las ranuras se asignan bajo demanda es la…",
+      "q": null,
+      "opts": [
+        "Síncrona o determinista",
+        "Isócrona o de tasa fija",
+        "Asíncrona o estadística",
+        "Plesiócrona o casi síncrona"
+      ],
+      "c": 2,
+      "exp": "TDM síncrona: cada equipo siempre tiene su ranura. Asíncrona (estadística): bajo demanda."
     }
   ]
 }

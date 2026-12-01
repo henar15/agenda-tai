@@ -6,156 +6,156 @@
       "tipico": true,
       "q": "¿Cuáles son las tres dimensiones básicas de la seguridad de la información?",
       "opts": [
-        "Disponibilidad, integridad y confidencialidad",
-        "Autenticación, autorización y auditoría",
-        "Integridad, trazabilidad y no repudio",
-        "Confidencialidad, cifrado y copia de seguridad"
+        "Disponibilidad, integridad y autenticidad",
+        "Confidencialidad, integridad y no repudio",
+        "Confidencialidad, autenticidad y trazabilidad",
+        "Disponibilidad, integridad y confidencialidad"
       ],
-      "c": 0,
-      "exp": "Son los 3 pilares (ISO/IEC 27002)."
+      "c": 3,
+      "exp": "Según ISO/IEC 27002 son disponibilidad, integridad y confidencialidad (CIA). Autenticidad, trazabilidad y no repudio son dimensiones adicionales, no las tres básicas."
     },
     {
       "id": "iv5-02",
       "tipico": true,
       "q": "El nivel de riesgo se calcula como…",
       "opts": [
-        "Amenaza + Vulnerabilidad",
+        "Amenaza × Vulnerabilidad",
         "Probabilidad × Impacto",
-        "Impacto / Vulnerabilidad",
-        "Activo × Criticidad"
+        "Impacto × Vulnerabilidad",
+        "Probabilidad × Vulnerabilidad"
       ],
       "c": 1,
-      "exp": "Riesgo = Amenaza × Vulnerabilidad × Impacto = Probabilidad × Impacto."
+      "exp": "Riesgo = Amenaza × Vulnerabilidad × Impacto = Probabilidad × Impacto. Amenaza × Vulnerabilidad es solo la probabilidad: falta el impacto."
     },
     {
       "id": "iv5-03",
       "tipico": false,
       "q": "Un sistema de detección de intrusos (IDS) es una medida…",
       "opts": [
+        "Detectiva",
         "Preventiva",
         "Correctiva",
-        "Detectiva",
-        "Disuasoria"
+        "Compensatoria"
       ],
-      "c": 2,
-      "exp": "Las detectivas actúan durante el ataque: logs, auditoría, IDS."
+      "c": 0,
+      "exp": "Por el momento en que actúan: preventivas (antes), detectivas (durante: logs, auditoría, IDS) y correctivas (después: copias, plan de contingencias)."
     },
     {
       "id": "iv5-04",
       "tipico": true,
       "q": "Contratar una póliza de seguros frente a un riesgo es…",
       "opts": [
+        "Transferir el riesgo",
         "Asumir el riesgo",
-        "Eliminar el riesgo",
         "Disminuir el riesgo",
-        "Transferir el riesgo"
+        "Eliminar el riesgo"
       ],
-      "c": 3,
-      "exp": "Transferir: a una empresa especializada o a un seguro."
+      "c": 0,
+      "exp": "Ante un riesgo se puede disminuir, asumir o transferir (a una empresa especializada o a un seguro). Trampa: el riesgo nunca se elimina del todo."
     },
     {
       "id": "iv5-05",
       "tipico": false,
       "q": "En un pentest de caja gris el evaluador…",
       "opts": [
-        "No tiene ninguna información",
-        "Tiene información limitada, como un empleado",
-        "Conoce todo el sistema",
-        "Solo analiza la seguridad física"
+        "No dispone de ninguna información previa del sistema",
+        "Dispone de conocimiento total, como un administrador",
+        "Dispone de información limitada, como un empleado",
+        "Dispone de información limitada, como un atacante externo"
       ],
-      "c": 1,
-      "exp": "Caja gris simula a un empleado con datos limitados."
+      "c": 2,
+      "exp": "Caja negra: sin información; caja blanca: conocimiento total; caja gris: información limitada, simulando a un empleado (no a un atacante externo)."
     },
     {
       "id": "iv5-06",
       "tipico": true,
       "q": "¿Qué malware NO necesita un archivo anfitrión para reproducirse?",
       "opts": [
-        "Gusano",
         "Virus",
-        "Troyano",
-        "Rootkit"
+        "Gusano",
+        "Virus de macro",
+        "Troyano"
       ],
-      "c": 0,
-      "exp": "El gusano se propaga solo; el virus necesita anfitrión y el troyano no se replica."
+      "c": 1,
+      "exp": "El gusano se reproduce sin anfitrión y se propaga por la red. Los virus (también los de macro) necesitan un archivo anfitrión y el troyano ni siquiera se replica."
     },
     {
       "id": "iv5-07",
       "tipico": true,
       "q": "El phishing realizado mediante llamadas telefónicas se llama…",
       "opts": [
+        "Vishing",
         "Smishing",
         "Whaling",
-        "Vishing",
-        "Pharming"
+        "Spear phishing"
       ],
-      "c": 2,
-      "exp": "Vishing = voice + phishing."
+      "c": 0,
+      "exp": "Vishing = voice + phishing. Smishing es por SMS y whaling va contra altos cargos."
     },
     {
       "id": "iv5-08",
       "tipico": false,
       "q": "El pharming redirige a webs falsas manipulando…",
       "opts": [
-        "Las cookies",
-        "El DNS o el archivo hosts",
-        "La tabla ARP",
-        "El certificado SSL"
+        "La tabla ARP o la caché del switch",
+        "Las cookies de sesión del navegador",
+        "La tabla de rutas del router",
+        "El DNS o el archivo hosts"
       ],
-      "c": 1,
-      "exp": "Pharming explota la resolución de nombres."
+      "c": 3,
+      "exp": "El pharming explota la resolución de nombres (DNS o hosts). Manipular la tabla ARP es ARP spoofing, típico del Man-in-the-Middle."
     },
     {
       "id": "iv5-09",
       "tipico": true,
       "q": "Para evitar CSRF se usan…",
       "opts": [
+        "Consultas parametrizadas y validación",
+        "Escapado de salida y política CSP",
         "Tokens CSRF y el atributo SameSite",
-        "Cifrado RC4",
-        "Contraseñas más largas",
-        "El puerto 23"
+        "Cifrado TLS y certificados EV"
       ],
-      "c": 0,
-      "exp": "Tokens únicos por petición y cookies SameSite."
+      "c": 2,
+      "exp": "CSRF se evita con tokens únicos por petición y cookies SameSite. Las consultas parametrizadas evitan la inyección SQL y el escapado/CSP el XSS."
     },
     {
       "id": "iv5-10",
       "tipico": true,
       "q": "¿Cuál de estos algoritmos es ASIMÉTRICO?",
       "opts": [
-        "AES",
-        "Blowfish",
-        "3DES",
-        "RSA"
+        "RSA",
+        "IDEA",
+        "Twofish",
+        "RC5"
       ],
-      "c": 3,
-      "exp": "AES, Blowfish y 3DES son simétricos."
+      "c": 0,
+      "exp": "IDEA, Twofish y RC5 son simétricos. Asimétricos: Diffie-Hellman, RSA, ElGamal, DSA y ECC."
     },
     {
       "id": "iv5-11",
       "tipico": true,
       "q": "AES trabaja con claves de…",
       "opts": [
-        "56 bits",
-        "64 o 112 bits",
+        "64, 128 o 256 bits",
+        "56, 112 o 168 bits",
         "128, 192 o 256 bits",
-        "Solo 512 bits"
+        "128, 160 o 256 bits"
       ],
       "c": 2,
-      "exp": "Bloques de 128 bits y claves de 128, 192 o 256."
+      "exp": "AES (Rijndael) cifra bloques de 128 bits con claves de 128, 192 o 256 bits. 56/112/168 son cifras de DES y 3DES."
     },
     {
       "id": "iv5-12",
       "tipico": false,
       "q": "La longitud efectiva de la clave de 3DES es de…",
       "opts": [
-        "56 bits",
-        "112 bits",
         "168 bits",
-        "256 bits"
+        "64 bits",
+        "56 bits",
+        "112 bits"
       ],
-      "c": 1,
-      "exp": "Usa 168 bits (3×56), pero su eficacia es de 112. Trampa: 168."
+      "c": 3,
+      "exp": "3DES usa una clave de 168 bits (3×56) pero su eficacia es de 112 bits. Trampas: 168 (longitud nominal) y 64 (tamaño de bloque)."
     },
     {
       "id": "iv5-13",
@@ -168,7 +168,7 @@
         "La clave privada del destinatario"
       ],
       "c": 0,
-      "exp": "Cifrar con la pública del destinatario da confidencialidad."
+      "exp": "Confidencialidad: se cifra con la pública del destinatario. Cifrar con la privada propia es firmar (autenticación), no da confidencialidad."
     },
     {
       "id": "iv5-14",
@@ -176,12 +176,12 @@
       "q": "PGP y GnuPG son ejemplos de criptografía…",
       "opts": [
         "Simétrica",
-        "Asimétrica pura",
-        "Híbrida",
-        "Hash"
+        "Asimétrica",
+        "De curva elíptica",
+        "Híbrida"
       ],
-      "c": 2,
-      "exp": "Combinan asimétrica (clave) y simétrica (mensaje)."
+      "c": 3,
+      "exp": "Usan la asimétrica para compartir la clave y la simétrica para cifrar el mensaje."
     },
     {
       "id": "iv5-15",
@@ -189,25 +189,25 @@
       "q": "¿Cuántos bits produce SHA-1?",
       "opts": [
         "128",
-        "160",
         "256",
-        "384"
+        "224",
+        "160"
       ],
-      "c": 1,
-      "exp": "MD5: 128; SHA-1: 160."
+      "c": 3,
+      "exp": "MD5: 128 bits; SHA-1: 160 bits; SHA-384: 384 bits."
     },
     {
       "id": "iv5-16",
       "tipico": false,
       "q": "DSA es un algoritmo que sirve para…",
       "opts": [
-        "Cifrar y firmar",
-        "Solo cifrar",
-        "Generar hashes",
-        "Solo firmar"
+        "Firmar y también cifrar",
+        "Acordar claves de sesión",
+        "Solo firmar",
+        "Solo cifrar"
       ],
-      "c": 3,
-      "exp": "DSA firma pero no cifra."
+      "c": 2,
+      "exp": "DSA (FIPS 186) firma pero no cifra. El acuerdo de claves es Diffie-Hellman; RSA sí cifra y firma."
     },
     {
       "id": "iv5-17",
@@ -215,51 +215,51 @@
       "q": "El formato de firma avanzada para documentos PDF es…",
       "opts": [
         "XAdES",
-        "PAdES",
         "CAdES",
-        "ASiC"
+        "ASiC",
+        "PAdES"
       ],
-      "c": 1,
-      "exp": "PAdES = PDF Advanced Electronic Signature."
+      "c": 3,
+      "exp": "PAdES = PDF; XAdES = XML; CAdES = basado en CMS; ASiC = contenedor de varios documentos."
     },
     {
       "id": "iv5-18",
       "tipico": true,
-      "q": "El Centro Criptológico Nacional está adscrito al…",
+      "q": "¿A qué organismo está adscrito el Centro Criptológico Nacional?",
       "opts": [
-        "Ministerio del Interior",
-        "INCIBE",
-        "CNI",
-        "Ministerio de Defensa directamente"
+        "Al INCIBE",
+        "Al Mando Conjunto del Ciberespacio",
+        "Al CNI",
+        "A la Secretaría de Estado de Digitalización"
       ],
       "c": 2,
-      "exp": "El CCN forma parte del CNI (RD 421/2004)."
+      "exp": "El CCN está adscrito al CNI y lo regula el RD 421/2004; incluye el CCN-CERT."
     },
     {
       "id": "iv5-19",
       "tipico": true,
       "q": "¿Qué disponibilidad tiene un CPD Tier III?",
       "opts": [
-        "99,671 %",
         "99,741 %",
         "99,995 %",
-        "99,982 %"
+        "99,982 %",
+        "99,671 %"
       ],
-      "c": 3,
-      "exp": "Tier III: 99,982 %, mantenimiento concurrente."
+      "c": 2,
+      "exp": "Tier I 99,671 %; Tier II 99,741 %; Tier III 99,982 % (mantenimiento concurrente); Tier IV 99,995 %."
     },
     {
       "id": "iv5-20",
       "tipico": false,
       "q": "Un CPD con todos los subsistemas Tier IV salvo el eléctrico, que es Tier II, se clasifica como…",
       "opts": [
-        "Tier II",
-        "Tier III",
         "Tier IV",
-        "No se clasifica"
+        "Tier III",
+        "Tier II",
+        "Tier I"
       ],
-      "c": 0,
-      "exp": "La clasificación global es la del subsistema más bajo."
+      "c": 2,
+      "exp": "La clasificación global es la del subsistema con el Tier más bajo, aquí el eléctrico (Tier II)."
     },
     {
       "id": "iv5-21",
@@ -267,64 +267,181 @@
       "q": "¿Qué tipo de SAI ofrece la mayor protección mediante doble conversión?",
       "opts": [
         "Offline",
-        "Línea interactiva",
         "Online",
+        "Línea interactiva",
         "Standby"
       ],
-      "c": 2,
-      "exp": "El online convierte a continua y otra vez a alterna."
+      "c": 1,
+      "exp": "El online hace doble conversión (alterna-continua-alterna). El offline/standby solo protege de cortes y el de línea interactiva añade subidas y bajadas de tensión."
     },
     {
       "id": "iv5-22",
       "tipico": true,
       "q": "Según ITIL, la causa de uno o varios incidentes es…",
       "opts": [
+        "Un incidente",
         "Un problema",
-        "Un cambio",
-        "Un evento",
-        "Una petición de servicio"
+        "Un error conocido",
+        "Un evento"
       ],
-      "c": 0,
-      "exp": "Problema = causa (o posible causa) de varios incidentes."
+      "c": 1,
+      "exp": "Problema = causa de uno o varios incidentes. Un error conocido es un problema cuya causa raíz o solución alternativa ya se conoce."
     },
     {
       "id": "iv5-23",
       "tipico": false,
       "q": "¿Cuál NO es una fase del ciclo de vida de ITIL?",
       "opts": [
-        "Estrategia",
-        "Transición",
-        "Mejora continua",
-        "Auditoría"
+        "Diseño",
+        "Implantación",
+        "Operación",
+        "Transición"
       ],
-      "c": 3,
-      "exp": "Son estrategia, diseño, transición, operación y mejora continua."
+      "c": 1,
+      "exp": "Las 5 fases son estrategia, diseño, transición, operación y mejora continua. «Implantación» no es una de ellas."
     },
     {
       "id": "iv5-24",
       "tipico": true,
       "q": "El paquete mágico de Wake on LAN contiene 6 bytes FF seguidos de…",
       "opts": [
-        "La IP del equipo 4 veces",
         "16 repeticiones de la MAC",
-        "El nombre del equipo",
-        "Un token cifrado"
+        "6 repeticiones de la MAC",
+        "16 repeticiones de la IP",
+        "8 repeticiones de la MAC"
       ],
-      "c": 1,
-      "exp": "102 bytes: 6×FF + 16×MAC."
+      "c": 0,
+      "exp": "102 bytes: 6 bytes FF + 16 × MAC (6 bytes); suele ir por UDP, puerto 7 o 9."
     },
     {
       "id": "iv5-25",
       "tipico": false,
       "q": "PXE utiliza para localizar el servidor y descargar el arranque…",
       "opts": [
-        "DNS y FTP",
         "DHCP y TFTP",
-        "ARP y HTTP",
-        "SNMP y SSH"
+        "BOOTP y FTP",
+        "DHCP y FTP",
+        "DNS y TFTP"
+      ],
+      "c": 0,
+      "exp": "DHCP localiza el servidor y TFTP (no FTP) descarga el programa de arranque."
+    },
+    {
+      "id": "iv5-26",
+      "tipico": "¿Qué estándar regula el diseño de los CPD?",
+      "q": true,
+      "opts": [
+        "ANSI/TIA-942",
+        "ANSI/TIA-568",
+        "ISO/IEC 27001",
+        "ISO/IEC 11801"
+      ],
+      "c": 0,
+      "exp": "La TIA-942 (2005) regula los CPD. TIA-568 e ISO/IEC 11801 son de cableado estructurado e ISO/IEC 27001 de SGSI."
+    },
+    {
+      "id": "iv5-27",
+      "tipico": "El PUE de un CPD se calcula como…",
+      "q": true,
+      "opts": [
+        "Consumo de los equipos IT / consumo total del CPD",
+        "Consumo de climatización / consumo de los equipos IT",
+        "Consumo total del CPD / consumo de climatización",
+        "Consumo total del CPD / consumo de los equipos IT"
+      ],
+      "c": 3,
+      "exp": "PUE = consumo eléctrico total / consumo de los equipos IT. Cuanto más cerca de 1, más eficiente."
+    },
+    {
+      "id": "iv5-28",
+      "tipico": "La potencia de un SAI debe ser…",
+      "q": null,
+      "opts": [
+        "Igual o superior al 120 % de la que consume la carga",
+        "Igual o superior al 150 % de la que consume la carga",
+        "Igual o superior al 200 % de la que consume la carga",
+        "Igual o superior al 100 % de la que consume la carga"
       ],
       "c": 1,
-      "exp": "DHCP localiza el servidor; TFTP descarga el programa de arranque."
+      "exp": "La regla es dimensionar el SAI al 150 % o más de la potencia de la carga."
+    },
+    {
+      "id": "iv5-29",
+      "tipico": "Las condiciones ambientales recomendadas en la sala de un CPD son…",
+      "q": null,
+      "opts": [
+        "18-24 °C y humedad relativa del 20-40 %",
+        "15-21 °C y humedad relativa del 40-60 %",
+        "21-27 °C y humedad relativa del 50-70 %",
+        "18-24 °C y humedad relativa del 40-60 %"
+      ],
+      "c": 3,
+      "exp": "Temperatura de 18 a 24 °C (nominal 21 °C) y humedad relativa del 40 al 60 % (nominal 50 %)."
+    },
+    {
+      "id": "iv5-30",
+      "tipico": "La seguridad del algoritmo RSA se basa en la dificultad de…",
+      "q": true,
+      "opts": [
+        "El logaritmo discreto",
+        "La factorización de números enteros",
+        "El logaritmo discreto en curvas elípticas",
+        "El acuerdo de claves de Diffie-Hellman"
+      ],
+      "c": 1,
+      "exp": "RSA: factorización. ElGamal y Diffie-Hellman: logaritmo discreto. ECC: logaritmo discreto sobre curvas elípticas."
+    },
+    {
+      "id": "iv5-31",
+      "tipico": "¿Qué puerto usa por defecto el Escritorio remoto de Windows?",
+      "q": true,
+      "opts": [
+        "3389",
+        "22",
+        "23",
+        "5900"
+      ],
+      "c": 0,
+      "exp": "Telnet 23 (sin cifrar), SSH 22 (cifrado) y Escritorio remoto 3389. El 5900 es el de VNC."
+    },
+    {
+      "id": "iv5-32",
+      "tipico": "Un CPD Tier III se denomina…",
+      "q": null,
+      "opts": [
+        "Tolerante a fallos (2(N+1))",
+        "De mantenimiento concurrente (N+1)",
+        "De componentes redundantes (N)",
+        "Básico, sin redundancia (N)"
+      ],
+      "c": 1,
+      "exp": "I básico; II componentes redundantes; III mantenimiento concurrente (N+1); IV tolerante a fallos (2(N+1))."
+    },
+    {
+      "id": "iv5-33",
+      "tipico": "Según ITIL, el punto único de contacto (SPOC) entre usuarios y TI es…",
+      "q": true,
+      "opts": [
+        "La gestión de problemas",
+        "El Service Desk",
+        "La gestión de incidencias",
+        "La gestión de cambios"
+      ],
+      "c": 1,
+      "exp": "El Service Desk es una función de ITIL y el SPOC; es la evolución del help desk."
+    },
+    {
+      "id": "iv5-34",
+      "tipico": "En ITIL, la KEDB es la base de datos de…",
+      "q": null,
+      "opts": [
+        "Elementos de configuración",
+        "Incidentes abiertos",
+        "Errores conocidos",
+        "Peticiones de cambio"
+      ],
+      "c": 2,
+      "exp": "KEDB = Known Error Database. La de elementos de configuración es la CMDB."
     }
   ]
 }
