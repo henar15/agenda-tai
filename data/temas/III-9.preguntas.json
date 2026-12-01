@@ -3,328 +3,445 @@
   "preguntas": [
     {
       "id": "iii9-01",
-      "tipico": 1,
+      "tipico": true,
       "q": "El proceso que extrae, transforma y carga datos en un Data Warehouse se llama…",
       "opts": [
-        "ETL",
-        "OLTP",
+        "SCM",
         "KDD",
-        "SCM"
+        "ELT",
+        "ETL"
       ],
-      "c": 0,
-      "exp": "ETL: Extract, Transform and Load."
+      "c": 3,
+      "exp": "ETL: Extract, Transform and Load, en ese orden. KDD es descubrimiento de conocimiento y SCM gestión de la configuración."
     },
     {
       "id": "iii9-02",
-      "tipico": 1,
+      "tipico": true,
       "q": "Un sistema OLTP está orientado a…",
       "opts": [
-        "Análisis histórico con SELECT complejos",
-        "Minería de datos",
-        "Cubos multidimensionales",
-        "Transacciones diarias (INSERT, UPDATE, DELETE)"
+        "Consultas multidimensionales sobre cubos",
+        "Análisis histórico con consultas SELECT complejas",
+        "Transacciones diarias cortas (INSERT, UPDATE, DELETE)",
+        "Descubrir relaciones insospechadas en los datos"
       ],
-      "c": 3,
-      "exp": "OLTP = transacciones del día a día; OLAP = análisis."
+      "c": 2,
+      "exp": "OLTP = transacciones del día a día; OLAP = análisis histórico; Data Mining = relaciones insospechadas."
     },
     {
       "id": "iii9-03",
-      "tipico": 0,
+      "tipico": false,
       "q": "El término «cubo OLAP» lo acuñó…",
       "opts": [
-        "Bill Inmon",
         "Barry Boehm",
         "Edgar F. Codd",
-        "Linus Torvalds"
+        "Barry Devlin",
+        "Bill Inmon"
       ],
-      "c": 2,
-      "exp": "Codd, propulsor del modelo relacional."
+      "c": 1,
+      "exp": "Codd, propulsor del modelo relacional. Inmon es el padre del Data Warehouse y Devlin creó el concepto en IBM (1988)."
     },
     {
       "id": "iii9-04",
-      "tipico": 1,
+      "tipico": true,
       "q": "¿Qué operación OLAP selecciona un subconjunto de UNA sola dimensión?",
       "opts": [
-        "Dice",
         "Roll-up",
-        "Swap",
-        "Slice"
+        "Slice",
+        "Pivot",
+        "Dice"
       ],
-      "c": 3,
-      "exp": "Slice: una dimensión. Dice: una o varias."
+      "c": 1,
+      "exp": "Slice: una sola dimensión. Dice: una o varias."
     },
     {
       "id": "iii9-05",
-      "tipico": 0,
+      "tipico": false,
       "q": "La operación que profundiza en el detalle SIN perder la vista inicial es…",
       "opts": [
-        "Drill-down",
         "Expand",
-        "Pivot",
-        "Collapse"
+        "Collapse",
+        "Roll-up",
+        "Drill-down"
       ],
-      "c": 1,
-      "exp": "Expand conserva la vista; drill-down la cambia."
+      "c": 0,
+      "exp": "Expand conserva la vista; drill-down la cambia; roll-up agrupa y collapse contrae."
     },
     {
       "id": "iii9-06",
-      "tipico": 1,
+      "tipico": true,
       "q": "ROLAP se construye sobre…",
       "opts": [
-        "Una BD multidimensional propietaria",
-        "Un Data Lake",
-        "Una BD relacional",
-        "Ficheros planos"
+        "Una BD relacional, con arquitectura de 3 niveles",
+        "Una BD multidimensional, con arquitectura de 2 niveles",
+        "Una BD relacional, con arquitectura de 2 niveles",
+        "Una BD multidimensional, con arquitectura de 3 niveles"
       ],
-      "c": 2,
-      "exp": "ROLAP: relacional, 3 niveles. MOLAP: multidimensional, 2 niveles."
+      "c": 0,
+      "exp": "ROLAP: relacional, 3 niveles. MOLAP: multidimensional propietaria, 2 niveles."
     },
     {
       "id": "iii9-07",
-      "tipico": 0,
+      "tipico": false,
       "q": "En HOLAP con partición horizontal, los datos más recientes se guardan en…",
       "opts": [
         "MOLAP",
         "ROLAP",
-        "Un Data Lake",
-        "El área de ensayo"
+        "El área de ensayo",
+        "El Data Mart"
       ],
       "c": 0,
-      "exp": "Recientes en MOLAP (más rápido) y antiguos en ROLAP."
+      "exp": "Horizontal: recientes en MOLAP y antiguos en ROLAP. Vertical: agregados en MOLAP y detalle en ROLAP."
     },
     {
       "id": "iii9-08",
-      "tipico": 1,
+      "tipico": true,
       "q": "Según Inmon, un Data Warehouse es una colección de datos orientada a un tema, integrada, variante en el tiempo y…",
       "opts": [
-        "Volátil",
-        "Desnormalizada",
-        "No estructurada",
-        "No volátil"
+        "Invariante",
+        "Normalizada",
+        "No volátil",
+        "Volátil"
       ],
-      "c": 3,
-      "exp": "«No volátil»."
+      "c": 2,
+      "exp": "«No volátil». Ojo: es «variante en el tiempo», no invariante."
     },
     {
       "id": "iii9-09",
-      "tipico": 1,
+      "tipico": true,
       "q": "Un Data Lake trabaja con…",
       "opts": [
         "schema-on-write",
+        "schema-on-load",
         "schema-on-read",
-        "Solo datos estructurados",
-        "Solo cubos OLAP"
+        "schema-on-query"
       ],
-      "c": 1,
-      "exp": "Data Lake: schema-on-read. Data Warehouse: schema-on-write."
+      "c": 2,
+      "exp": "Data Lake: schema-on-read (estructura al usar los datos). Data Warehouse: schema-on-write."
     },
     {
       "id": "iii9-10",
-      "tipico": 0,
+      "tipico": false,
       "q": "En el esquema en estrella, la clave de la tabla de hechos es…",
       "opts": [
         "Compuesta por las claves de las dimensiones",
-        "Simple",
-        "Siempre de texto",
-        "Inexistente"
+        "Simple, y la de las dimensiones compuesta",
+        "Simple, como la de las dimensiones",
+        "Compuesta, igual que la de las dimensiones"
       ],
       "c": 0,
-      "exp": "Las dimensiones tienen clave simple; la de hechos es compuesta."
+      "exp": "Las dimensiones tienen clave primaria simple; la tabla de hechos, compuesta por las claves de las dimensiones."
     },
     {
       "id": "iii9-11",
-      "tipico": 0,
+      "tipico": false,
       "q": "¿Qué esquema normaliza las dimensiones usando varias tablas?",
       "opts": [
-        "Estrella",
-        "Copo de nieve",
         "Constelación de hechos",
-        "Plano"
+        "Tabla única",
+        "Copo de nieve",
+        "Estrella"
       ],
-      "c": 1,
-      "exp": "Copo de nieve: menos redundancia, más JOIN."
+      "c": 2,
+      "exp": "Copo de nieve: menos redundancia y espacio, pero más JOIN y peor rendimiento."
     },
     {
       "id": "iii9-12",
-      "tipico": 1,
+      "tipico": true,
       "q": "El componente más importante de una herramienta CASE es…",
       "opts": [
+        "El repositorio",
         "El metamodelo",
-        "El generador de diagramas",
-        "El compilador",
-        "El depósito central (repositorio)"
+        "El comprobador de errores",
+        "El generador de diagramas"
       ],
-      "c": 3,
-      "exp": "El repositorio, que también actúa como diccionario de datos."
+      "c": 0,
+      "exp": "El depósito central (repositorio), que también actúa como diccionario de datos."
     },
     {
       "id": "iii9-13",
-      "tipico": 1,
+      "tipico": true,
       "q": "Las herramientas CASE que cubren generación de código, depuración y pruebas son…",
       "opts": [
-        "U-CASE",
-        "M-CASE",
+        "I-CASE",
         "L-CASE",
-        "MetaCASE"
+        "M-CASE",
+        "U-CASE"
       ],
-      "c": 2,
-      "exp": "Lower CASE (ej. NetBeans)."
+      "c": 1,
+      "exp": "Lower CASE (ej. NetBeans). U-CASE: fases iniciales; M-CASE: análisis y diseño; I-CASE: todo el proceso."
     },
     {
       "id": "iii9-14",
-      "tipico": 0,
+      "tipico": false,
       "q": "Microsoft Project y Redmine son herramientas…",
       "opts": [
-        "U-CASE",
         "M-CASE",
         "L-CASE",
-        "CAST"
+        "I-CASE",
+        "U-CASE"
       ],
-      "c": 0,
-      "exp": "Upper CASE: planificación y gestión de proyectos."
+      "c": 3,
+      "exp": "Upper CASE: planificación, requisitos y gestión de proyectos."
     },
     {
       "id": "iii9-15",
-      "tipico": 1,
+      "tipico": true,
       "q": "El análisis de código que se hace sin ejecutar el programa es el…",
       "opts": [
-        "Dinámico",
-        "De caja negra",
         "Estático",
-        "De regresión"
+        "Dinámico",
+        "De regresión",
+        "De caja negra"
       ],
-      "c": 2,
-      "exp": "Estático (ej. SonarQube)."
+      "c": 0,
+      "exp": "Estático (ej. SonarQube). El dinámico ejecuta el programa (ej. fuzzers)."
     },
     {
       "id": "iii9-16",
-      "tipico": 0,
+      "tipico": false,
       "q": "OWASP ZAP y Burp Suite son herramientas de tipo…",
       "opts": [
+        "DAST",
         "SAST",
         "SCA",
-        "DAST",
-        "CASE"
+        "CAST"
       ],
-      "c": 2,
-      "exp": "DAST: análisis en tiempo de ejecución."
+      "c": 0,
+      "exp": "DAST: análisis en ejecución. SAST (Fortify, Checkmarx) analiza el código sin ejecutar; SCA, componentes de terceros."
     },
     {
       "id": "iii9-17",
-      "tipico": 1,
+      "tipico": true,
       "q": "El modelo en espiral fue definido por…",
       "opts": [
         "Winston Royce en 1970",
+        "Barry Boehm en 1970",
         "Barry Boehm en 1986",
-        "Ken Schwaber en 1995",
-        "Bill Inmon en 1988"
+        "Winston Royce en 1986"
       ],
-      "c": 1,
+      "c": 2,
       "exp": "Boehm, 1986. Royce propuso la cascada en 1970."
     },
     {
       "id": "iii9-18",
-      "tipico": 1,
+      "tipico": true,
       "q": "En Scrum, el Product Backlog solo puede modificarlo…",
       "opts": [
         "El Scrum Master",
-        "El equipo de desarrollo",
-        "Los stakeholders",
-        "El Product Owner"
+        "El Product Owner",
+        "El Product Owner y el Scrum Master",
+        "El equipo de desarrolladores"
       ],
-      "c": 3,
+      "c": 1,
       "exp": "Solo el Product Owner."
     },
     {
       "id": "iii9-19",
-      "tipico": 1,
+      "tipico": true,
       "q": "La duración habitual de un sprint es…",
       "opts": [
-        "1 a 4 semanas",
-        "1 a 3 días",
-        "3 a 6 meses",
-        "Exactamente 1 año"
+        "De 2 a 6 semanas",
+        "De 1 a 4 días",
+        "De 1 a 4 semanas",
+        "De 1 a 3 meses"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "Entre 1 y 4 semanas."
     },
     {
       "id": "iii9-20",
-      "tipico": 0,
+      "tipico": false,
       "q": "¿Cuánto dura como máximo el Daily Scrum?",
       "opts": [
         "5 minutos",
-        "15 minutos",
-        "1 hora",
-        "4 horas"
+        "45 minutos",
+        "30 minutos",
+        "15 minutos"
       ],
-      "c": 1,
-      "exp": "Entre 5 y 15 minutos, de pie."
+      "c": 3,
+      "exp": "Entre 5 y 15 minutos, de pie. 5 minutos es el mínimo."
     },
     {
       "id": "iii9-21",
-      "tipico": 1,
+      "tipico": true,
       "q": "¿Cuál NO es una interfaz de Métrica v3?",
       "opts": [
-        "Gestión de Proyectos",
         "Seguridad",
-        "Aseguramiento de la Calidad",
-        "Estudio de Viabilidad"
+        "Estudio de Viabilidad",
+        "Gestión de Proyectos",
+        "Gestión de la Configuración"
       ],
-      "c": 3,
-      "exp": "El Estudio de Viabilidad (EVS) es un proceso principal, no una interfaz."
+      "c": 1,
+      "exp": "El Estudio de Viabilidad (EVS) es un proceso principal. Las interfaces son Gestión de Proyectos, Seguridad, Aseguramiento de la Calidad y Gestión de la Configuración."
     },
     {
       "id": "iii9-22",
-      "tipico": 0,
+      "tipico": false,
       "q": "Una métrica que solo puede aumentar es un…",
       "opts": [
-        "Calibrador",
         "Histograma",
         "Contador",
-        "Resumen"
+        "Resumen",
+        "Calibrador"
       ],
-      "c": 2,
-      "exp": "Contador; el calibrador sube y baja."
+      "c": 1,
+      "exp": "Contador; el calibrador sube y baja, el histograma cuenta por tipos y el resumen calcula cuantiles."
     },
     {
       "id": "iii9-23",
-      "tipico": 1,
+      "tipico": true,
       "q": "Git y Mercurial son sistemas de control de versiones…",
       "opts": [
         "Locales",
-        "Centralizados",
         "Distribuidos",
-        "Por lotes"
+        "Híbridos",
+        "Centralizados"
       ],
-      "c": 2,
-      "exp": "Distribuidos: cada usuario tiene su repositorio. Subversion es centralizado."
+      "c": 1,
+      "exp": "Distribuidos: cada usuario tiene su repositorio. Subversion es centralizado y RCS local."
     },
     {
       "id": "iii9-24",
-      "tipico": 1,
+      "tipico": true,
       "q": "git pull equivale a…",
       "opts": [
+        "git fetch + git push",
+        "git merge + git commit",
         "git fetch + git merge",
-        "git add + git commit",
-        "git clone + git push",
-        "git revert + git reset"
+        "git clone + git merge"
       ],
-      "c": 0,
-      "exp": "pull = fetch + merge."
+      "c": 2,
+      "exp": "pull = fetch + merge. fetch solo descarga sin fusionar."
     },
     {
       "id": "iii9-25",
-      "tipico": 0,
+      "tipico": false,
       "q": "¿Qué comando de Git crea un commit nuevo que deshace otro?",
       "opts": [
-        "git reset --hard",
-        "git revert",
-        "git fetch",
-        "git rebase -i"
+        "git reset --hard HEAD",
+        "git rebase -i",
+        "git checkout",
+        "git revert"
+      ],
+      "c": 3,
+      "exp": "git revert <hash>. reset --hard HEAD descarta los cambios locales y rebase -i reescribe el historial."
+    },
+    {
+      "id": "iii9-26",
+      "tipico": false,
+      "q": "¿Dónde y cuándo nació el concepto de almacén de datos?",
+      "opts": [
+        "En Oracle, en 1988",
+        "En IBM, en 1970",
+        "En Carnegie Mellon, en 1986",
+        "En IBM, en 1988"
+      ],
+      "c": 3,
+      "exp": "En 1988, con Barry Devlin y Paul Murphy (IBM)."
+    },
+    {
+      "id": "iii9-27",
+      "tipico": false,
+      "q": "Los puntos de anclaje del modelo en espiral Win-Win son…",
+      "opts": [
+        "LCA, IOC y UAT",
+        "LCO, LCA e IOC",
+        "LCO, LCA y SLA",
+        "LCO, IOC y SCM"
       ],
       "c": 1,
-      "exp": "git revert <hash>."
+      "exp": "LCO (objetivos), LCA (arquitectura) e IOC (capacidad operativa inicial)."
+    },
+    {
+      "id": "iii9-28",
+      "tipico": false,
+      "q": "En Scrum, ninguna tarea del Sprint Backlog debe durar más de…",
+      "opts": [
+        "8 horas",
+        "24 horas",
+        "40 horas",
+        "16 horas"
+      ],
+      "c": 3,
+      "exp": "16 horas; si es mayor, se divide."
+    },
+    {
+      "id": "iii9-29",
+      "tipico": true,
+      "q": "El equipo de desarrolladores de Scrum recomendado es de…",
+      "opts": [
+        "3 a 9 personas",
+        "5 a 15 personas",
+        "3 a 12 personas",
+        "2 a 7 personas"
+      ],
+      "c": 0,
+      "exp": "De 3 a 9 personas."
+    },
+    {
+      "id": "iii9-30",
+      "tipico": false,
+      "q": "En el modelo en espiral, la dimensión radial representa…",
+      "opts": [
+        "El aumento del coste del proyecto",
+        "El avance dentro de cada ciclo",
+        "El nivel de riesgo residual",
+        "El número de ciclos completados"
+      ],
+      "c": 0,
+      "exp": "Radial: aumento del coste. Angular: avance dentro de un ciclo."
+    },
+    {
+      "id": "iii9-31",
+      "tipico": true,
+      "q": "Los niveles de madurez de CMMI, en orden, son…",
+      "opts": [
+        "Inicial, Repetible, Gestionado, Definido y Optimizado",
+        "Inicial, Gestionado, Definido, Repetible y Optimizado",
+        "Inicial, Definido, Repetible, Gestionado y Optimizado",
+        "Inicial, Repetible, Definido, Gestionado y Optimizado"
+      ],
+      "c": 3,
+      "exp": "Inicial, Repetible, Definido, Gestionado y Optimizado."
+    },
+    {
+      "id": "iii9-32",
+      "tipico": false,
+      "q": "En el método SCAMPI, ¿qué evaluación permite otorgar un nivel de CMMI?",
+      "opts": [
+        "Solo la de clase C",
+        "Solo la de clase A",
+        "Cualquiera de las tres",
+        "Las de clase A y B"
+      ],
+      "c": 1,
+      "exp": "Solo la evaluación de clase A da un nivel."
+    },
+    {
+      "id": "iii9-33",
+      "tipico": false,
+      "q": "Visual SourceSafe puede corromper datos porque usa el protocolo…",
+      "opts": [
+        "FTP",
+        "SSH",
+        "NFS",
+        "SMB"
+      ],
+      "c": 3,
+      "exp": "SMB (archivos compartidos), que permite manipular el repositorio desde fuera."
+    },
+    {
+      "id": "iii9-34",
+      "tipico": false,
+      "q": "Git, creado por Linus Torvalds, se distribuye con licencia…",
+      "opts": [
+        "MIT",
+        "LGPL",
+        "GPL v2",
+        "GPL v3"
+      ],
+      "c": 2,
+      "exp": "GNU GPL versión 2. LGPL es la de SonarQube."
     }
   ]
 }
