@@ -6,130 +6,130 @@
       "tipico": true,
       "q": "¿Qué agente almacena el correo entrante hasta que el usuario lo recoge?",
       "opts": [
-        "MUA",
-        "MDA",
-        "MTA",
-        "DNS"
+        "MTA (Mail Transfer Agent)",
+        "MDA (Mail Delivery Agent)",
+        "MUA (Mail User Agent)",
+        "MSA (Mail Submission Agent)"
       ],
       "c": 1,
-      "exp": "El MDA (Mail Delivery Agent) es el buzón; el MTA transporta y el MUA es el cliente."
+      "exp": "El MDA (Mail Delivery Agent) es el servidor de correo entrante que almacena el correo; el MTA lo transporta por SMTP y el MUA es el cliente."
     },
     {
       "id": "iv3-02",
       "tipico": true,
       "q": "Los MTA se comunican entre sí mediante el protocolo…",
       "opts": [
-        "POP3",
         "IMAP",
-        "MIME",
-        "SMTP"
+        "POP3",
+        "SMTP",
+        "MIME"
       ],
-      "c": 3,
-      "exp": "SMTP transporta el correo entre servidores; POP3 e IMAP sirven para recogerlo."
+      "c": 2,
+      "exp": "SMTP transporta el correo entre servidores; POP3 e IMAP sirven para recogerlo y MIME es un formato de contenido, no un protocolo de transporte."
     },
     {
       "id": "iv3-03",
       "tipico": true,
       "q": "¿Qué registro DNS indica los servidores de correo de un dominio y su prioridad?",
       "opts": [
-        "A",
-        "SOA",
-        "CNAME",
-        "MX"
+        "NS",
+        "PTR",
+        "MX",
+        "SOA"
       ],
-      "c": 3,
-      "exp": "El registro MX (Mail Exchange)."
+      "c": 2,
+      "exp": "El registro MX (Mail Exchange). NS indica los servidores de nombres, PTR la resolución inversa y SOA la autoridad de la zona."
     },
     {
       "id": "iv3-04",
       "tipico": true,
       "q": "¿Cuál de estos puertos de SMTP es cifrado por defecto?",
       "opts": [
-        "465",
         "587",
+        "465",
         "2525",
         "25"
       ],
-      "c": 0,
-      "exp": "465 y 25025 van cifrados; 25, 587 y 2525 no (587 puede usar STARTTLS)."
+      "c": 1,
+      "exp": "465 y 25025 van cifrados; 25, 587 y 2525 no (587 puede pasar a cifrado con STARTTLS)."
     },
     {
       "id": "iv3-05",
       "tipico": false,
       "q": "Con STARTTLS en el puerto 587, ¿qué viaja en texto plano?",
       "opts": [
-        "HELO/EHLO, MAIL FROM y RCPT TO antes de negociar TLS",
-        "Nada, todo va cifrado desde el principio",
-        "Solo el cuerpo del mensaje",
-        "Las credenciales de inicio de sesión"
+        "Solo el cuerpo del mensaje enviado tras el comando DATA",
+        "Las credenciales enviadas con AUTH una vez negociado TLS",
+        "Los comandos HELO/EHLO, MAIL FROM y RCPT TO previos a negociar TLS",
+        "Las cabeceras From, To y Subject del mensaje tras negociar TLS"
       ],
-      "c": 0,
-      "exp": "Hasta que se negocia TLS, los comandos iniciales son visibles."
+      "c": 2,
+      "exp": "Hasta que se negocia TLS, los comandos iniciales (HELO, MAIL FROM, RCPT TO) son visibles; lo que va después (AUTH, DATA, cabeceras) ya viaja cifrado."
     },
     {
       "id": "iv3-06",
       "tipico": true,
       "q": "Un código de respuesta SMTP que empieza por 4 indica…",
       "opts": [
-        "Respuesta positiva intermedia",
-        "Respuesta positiva preliminar",
         "Finalización negativa permanente",
-        "Finalización negativa temporal"
+        "Finalización negativa temporal",
+        "Respuesta positiva intermedia",
+        "Respuesta positiva preliminar"
       ],
-      "c": 3,
-      "exp": "4xx: rechazado pero se puede reintentar; 5xx: rechazo permanente."
+      "c": 1,
+      "exp": "4xx: negativa temporal (se puede reintentar); 5xx: negativa permanente; 3xx: positiva intermedia; 1xx: positiva preliminar."
     },
     {
       "id": "iv3-07",
       "tipico": false,
       "q": "Tras enviar el comando DATA, el servidor SMTP responde con el código…",
       "opts": [
-        "220",
         "250",
         "354",
-        "221"
+        "220",
+        "421"
       ],
-      "c": 2,
-      "exp": "354: empieza a escribir el correo y termina con <CRLF>.<CRLF>."
+      "c": 1,
+      "exp": "354: empieza a escribir el correo y termina con <CRLF>.<CRLF>. 250 = acción completada, 220 = servicio disponible, 421 = servicio no disponible."
     },
     {
       "id": "iv3-08",
       "tipico": true,
       "q": "El comando que, además de saludar, pide al servidor la lista de extensiones es…",
       "opts": [
+        "ETRN",
         "HELO",
-        "VRFY",
-        "EHLO",
-        "EXPN"
+        "EXPN",
+        "EHLO"
       ],
-      "c": 2,
-      "exp": "EHLO (RFC 1651) sustituye a HELO y devuelve las extensiones."
+      "c": 3,
+      "exp": "EHLO (RFC 1651) sustituye a HELO y devuelve las extensiones. ETRN invierte papeles de forma segura y EXPN expande listas."
     },
     {
       "id": "iv3-09",
       "tipico": false,
       "q": "La norma SMTP actualmente en vigor es el…",
       "opts": [
-        "RFC 5321",
-        "RFC 822",
+        "RFC 5322",
         "RFC 2821",
+        "RFC 5321",
         "RFC 821"
       ],
-      "c": 0,
-      "exp": "821 → 2821 → 5321. El RFC 5322 regula el formato del mensaje."
+      "c": 2,
+      "exp": "821 → 2821 → 5321. El RFC 5322 regula el formato del mensaje, no el protocolo de transferencia."
     },
     {
       "id": "iv3-10",
       "tipico": true,
       "q": "¿Qué mecanismo publica en el DNS los servidores autorizados a enviar correo de un dominio?",
       "opts": [
-        "IMAP",
-        "MIME",
+        "S/MIME",
         "SPF",
-        "ODMR"
+        "STARTTLS",
+        "APOP"
       ],
-      "c": 2,
-      "exp": "SPF (Sender Policy Framework) protege contra la falsificación del remitente."
+      "c": 1,
+      "exp": "SPF (Sender Policy Framework) se publica en el DNS y protege contra la falsificación del remitente. S/MIME cifra y firma, STARTTLS cifra la conexión y APOP protege la contraseña en POP3."
     },
     {
       "id": "iv3-11",
@@ -137,116 +137,116 @@
       "q": "Puerto de POP3 sin cifrar:",
       "opts": [
         "143",
-        "110",
         "995",
+        "110",
         "993"
       ],
-      "c": 1,
-      "exp": "POP3: 110 y 995 cifrado. IMAP: 143 y 993."
+      "c": 2,
+      "exp": "POP3: 110 y 995 cifrado. IMAP: 143 y 993 cifrado."
     },
     {
       "id": "iv3-12",
       "tipico": true,
       "q": "Orden correcta de los estados de una sesión POP3:",
       "opts": [
-        "Transacción, autorización, actualización",
-        "Autorización, transacción, actualización",
         "Autorización, actualización, transacción",
-        "Actualización, autorización, transacción"
+        "Transacción, autorización, actualización",
+        "Autenticación, transacción, cierre",
+        "Autorización, transacción, actualización"
       ],
-      "c": 1,
-      "exp": "Los mensajes marcados con DELE se borran en la fase de Actualización."
+      "c": 3,
+      "exp": "Autorización → Transacción → Actualización. Los mensajes marcados con DELE se borran en la fase de Actualización."
     },
     {
       "id": "iv3-13",
       "tipico": false,
-      "q": "En POP3, el comando que descarga un mensaje concreto es…",
+      "q": "En POP3, el comando que descarga un mensaje concreto completo es…",
       "opts": [
+        "TOP",
         "RETR",
-        "STAT",
         "LIST",
-        "TOP"
+        "UIDL"
       ],
-      "c": 0,
-      "exp": "RETR descarga; LIST lista; STAT da número y tamaño; TOP da cabecera y n líneas."
+      "c": 1,
+      "exp": "RETR descarga el mensaje; TOP solo da la cabecera y n líneas; LIST lista; UIDL da el identificador único."
     },
     {
       "id": "iv3-14",
       "tipico": false,
       "q": "Si una sesión POP3 termina sin enviar QUIT…",
       "opts": [
-        "No se borra ningún mensaje",
-        "Se borran los mensajes marcados con DELE",
-        "Se borran todos los mensajes",
-        "Se reenvían los mensajes al MTA"
+        "Se borran igualmente los mensajes marcados con DELE",
+        "Se borran todos los mensajes ya descargados con RETR",
+        "Se borran los marcados con DELE salvo si se envió RSET",
+        "No se borra ningún mensaje, aunque estuviera marcado con DELE"
       ],
-      "c": 0,
-      "exp": "Sin QUIT no se entra en Actualización y no se borra nada."
+      "c": 3,
+      "exp": "Sin QUIT no se entra en el estado de Actualización y no se borra nada."
     },
     {
       "id": "iv3-15",
       "tipico": true,
       "q": "Una ventaja de IMAP sobre POP3 es que…",
       "opts": [
+        "Permite enviar correo además de recibirlo, sin usar SMTP",
         "Permite carpetas en el servidor y ver mensajes sin descargarlos",
-        "Sirve también para enviar correo",
-        "Borra siempre los mensajes del servidor",
-        "No necesita autenticación"
+        "Descarga los mensajes y los borra del servidor por defecto",
+        "Envía la contraseña como un digest MD5 en lugar de en claro"
       ],
-      "c": 0,
-      "exp": "IMAP mantiene el correo en el servidor y sincroniza varios clientes."
+      "c": 1,
+      "exp": "IMAP mantiene el correo en el servidor y sincroniza varios clientes. No envía correo; borrar por defecto es propio de POP3 y el digest MD5 es APOP (POP3)."
     },
     {
       "id": "iv3-16",
       "tipico": true,
       "q": "¿Qué permite cifrar y firmar digitalmente los correos con criptografía asimétrica?",
       "opts": [
+        "S/MIME",
+        "STARTTLS",
         "MIME",
-        "POP3",
-        "SMTP",
-        "S/MIME"
+        "SPF"
       ],
-      "c": 3,
-      "exp": "S/MIME es la versión segura de MIME."
+      "c": 0,
+      "exp": "S/MIME es la versión segura de MIME (clave pública y privada). STARTTLS solo cifra la conexión, MIME no cifra y SPF autoriza servidores en el DNS."
     },
     {
       "id": "iv3-17",
       "tipico": false,
       "q": "MIME sirve para…",
       "opts": [
-        "Cifrar el correo",
-        "Enviar adjuntos no textuales y caracteres no ASCII",
-        "Recibir correo",
-        "Resolver nombres de dominio"
+        "Cifrar y firmar los mensajes con criptografía asimétrica",
+        "Indicar en el DNS los servidores autorizados a enviar",
+        "Sincronizar el estado de los mensajes entre varios clientes",
+        "Enviar adjuntos no textuales y caracteres no ASCII"
       ],
-      "c": 1,
-      "exp": "Multipurpose Internet Mail Extensions, de 1991."
+      "c": 3,
+      "exp": "Multipurpose Internet Mail Extensions (1991). Cifrar y firmar es S/MIME, el DNS es SPF y sincronizar es IMAP."
     },
     {
       "id": "iv3-18",
       "tipico": true,
       "q": "Usar un MTA como puente para mandar spam desde IP bloqueadas es un ataque de…",
       "opts": [
-        "DNS Sinkhole",
-        "Denegación de servicio",
         "Phishing",
-        "Open Relay"
+        "Mail bombing",
+        "Open Relay",
+        "DNS spoofing"
       ],
-      "c": 3,
-      "exp": "Se evita permitiendo enviar solo a clientes autenticados."
+      "c": 2,
+      "exp": "Open Relay; se evita permitiendo enviar solo a clientes autenticados."
     },
     {
       "id": "iv3-19",
       "tipico": false,
       "q": "Según el CCN-CERT, los servidores de correo expuestos a Internet deben ubicarse en…",
       "opts": [
-        "La red de usuarios",
-        "La nube pública",
-        "La DMZ",
-        "El mismo segmento que las bases de datos"
+        "En la DMZ, aislados con cortafuegos",
+        "En la red interna, tras el cortafuegos perimetral",
+        "En la misma subred que los controladores de dominio",
+        "Fuera del cortafuegos, directamente en Internet"
       ],
-      "c": 2,
-      "exp": "La DMZ, aislada con cortafuegos."
+      "c": 0,
+      "exp": "En la DMZ (zona desmilitarizada), aislada con cortafuegos."
     },
     {
       "id": "iv3-20",
@@ -254,38 +254,38 @@
       "q": "¿Cuál NO es una herramienta de monitorización citada en el tema?",
       "opts": [
         "Nagios",
-        "Postfix",
+        "Check_MK",
         "Pandora FMS",
-        "Check_MK"
+        "Exim"
       ],
-      "c": 1,
-      "exp": "Postfix es un MTA (servidor de correo)."
+      "c": 3,
+      "exp": "Exim es un MTA (servidor de correo); Nagios, Check_MK y Pandora FMS son de monitorización."
     },
     {
       "id": "iv3-21",
       "tipico": true,
       "q": "¿Qué diferencia a Docker de Kubernetes?",
       "opts": [
-        "Docker orquesta clústeres y Kubernetes ejecuta contenedores en un nodo",
-        "Kubernetes solo funciona en Windows",
-        "Son el mismo producto con dos nombres",
-        "Docker es un runtime de contenedores y Kubernetes un orquestador de clúster"
+        "Docker es un orquestador de clúster y Kubernetes un runtime de contenedores en un nodo",
+        "Docker es un runtime de contenedores en un nodo y Kubernetes un orquestador de clúster",
+        "Docker virtualiza con hipervisor y Kubernetes comparte el kernel del anfitrión",
+        "Docker es software propietario y Kubernetes es de código abierto"
       ],
-      "c": 3,
-      "exp": "Docker se ejecuta en un nodo; Kubernetes coordina contenedores en un clúster."
+      "c": 1,
+      "exp": "Docker (Apache 2.0, código abierto) ejecuta contenedores en un nodo; Kubernetes los orquesta en un clúster."
     },
     {
       "id": "iv3-22",
       "tipico": false,
       "q": "Un contenedor, frente a una máquina virtual…",
       "opts": [
-        "Necesita su propio sistema operativo completo",
-        "Es siempre más pesado",
+        "Incluye su propia copia completa del kernel",
+        "Necesita un hipervisor de tipo 1 para ejecutarse",
         "Comparte el kernel del sistema operativo anfitrión",
-        "No se puede mover a otra máquina"
+        "Emula el hardware completo del equipo anfitrión"
       ],
       "c": 2,
-      "exp": "Por eso es una virtualización muy ligera."
+      "exp": "Por eso es una virtualización muy ligera. Tener copia propia del kernel es lo que hacen los Hyper-V Containers, a modo de máquina virtual."
     },
     {
       "id": "iv3-23",
@@ -293,38 +293,168 @@
       "q": "En Kubernetes, la unidad más pequeña que agrupa uno o varios contenedores es el…",
       "opts": [
         "Namespace",
-        "Pod",
         "Deployment",
-        "ReplicaSet"
+        "Service",
+        "Pod"
       ],
-      "c": 1,
-      "exp": "El pod es la unidad básica."
+      "c": 3,
+      "exp": "El pod es la unidad básica; Deployment define el estado deseado, Service expone pods y Namespace separa recursos."
     },
     {
       "id": "iv3-24",
       "tipico": false,
       "q": "¿Qué objeto de Kubernetes garantiza que haya un pod en cada nodo del clúster?",
       "opts": [
-        "StatefulSet",
-        "CronJob",
         "DaemonSet",
-        "ConfigMap"
+        "ReplicaSet",
+        "StatefulSet",
+        "Deployment"
       ],
-      "c": 2,
-      "exp": "DaemonSet; útil para logs o monitorización."
+      "c": 0,
+      "exp": "DaemonSet (un pod en cada nodo, útil para logs o monitorización). ReplicaSet fija el número de réplicas, no su reparto por nodos."
     },
     {
       "id": "iv3-25",
       "tipico": true,
       "q": "Lanzar la nueva versión primero a un pequeño porcentaje de servidores se llama despliegue…",
       "opts": [
-        "Canary",
         "Azul-verde",
-        "Monolítico",
-        "Rolling back"
+        "Canary",
+        "Rolling back",
+        "Inyección de fallos"
+      ],
+      "c": 1,
+      "exp": "Canary (el canario de las minas): si falla, se revierte. En azul-verde se pasa todo el tráfico de la versión azul a la verde."
+    },
+    {
+      "id": "iv3-26",
+      "tipico": true,
+      "q": "Los puertos de IMAP sin cifrar y cifrado con TLS son, respectivamente…",
+      "opts": [
+        "143 y 993",
+        "110 y 995",
+        "143 y 995",
+        "110 y 993"
       ],
       "c": 0,
-      "exp": "El canario de las minas: si falla, se revierte."
+      "exp": "IMAP: 143 y 993. POP3: 110 y 995."
+    },
+    {
+      "id": "iv3-27",
+      "tipico": false,
+      "q": "En un código de respuesta SMTP, un segundo dígito 2 indica que la respuesta se refiere a…",
+      "opts": [
+        "La sintaxis",
+        "La información",
+        "Las conexiones",
+        "El sistema de correo"
+      ],
+      "c": 2,
+      "exp": "Segundo dígito: 0 sintaxis, 1 información, 2 conexiones, 5 sistema de correo."
+    },
+    {
+      "id": "iv3-28",
+      "tipico": false,
+      "q": "¿Qué comando SMTP invierte los papeles de cliente y servidor de forma segura (RFC 1985)?",
+      "opts": [
+        "ETRN",
+        "TURN",
+        "EXPN",
+        "RSET"
+      ],
+      "c": 0,
+      "exp": "TURN invierte los papeles pero es inseguro; ETRN lo hace de forma segura."
+    },
+    {
+      "id": "iv3-29",
+      "tipico": true,
+      "q": "Docker aísla los recursos (CPU, memoria, E/S, red) de los contenedores mediante…",
+      "opts": [
+        "Namespaces",
+        "cgroups",
+        "Un hipervisor",
+        "Pods"
+      ],
+      "c": 1,
+      "exp": "Los cgroups aíslan recursos; los namespaces aíslan la vista del entorno."
+    },
+    {
+      "id": "iv3-30",
+      "tipico": false,
+      "q": "El comando que crea un contenedor Docker sin arrancarlo es…",
+      "opts": [
+        "docker run",
+        "docker build",
+        "docker create",
+        "docker pull"
+      ],
+      "c": 2,
+      "exp": "docker create lo crea sin arrancarlo; docker run lo crea y arranca; docker build construye una imagen y docker pull la descarga."
+    },
+    {
+      "id": "iv3-31",
+      "tipico": true,
+      "q": "En una malla de servicios, el componente que da políticas y configuración a los proxies es…",
+      "opts": [
+        "El plano de control",
+        "El plano de datos",
+        "El proxy sidecar",
+        "El bus de servicio (ESB)"
+      ],
+      "c": 0,
+      "exp": "El plano de control es la autoridad; el plano de datos son los proxies que mueven el tráfico."
+    },
+    {
+      "id": "iv3-32",
+      "tipico": false,
+      "q": "Las cuatro señales de oro de las métricas de servicio son…",
+      "opts": [
+        "Latencia, tráfico, errores y saturación",
+        "Latencia, disponibilidad, errores y saturación",
+        "Latencia, tráfico, reintentos y saturación",
+        "Rendimiento, tráfico, errores y disponibilidad"
+      ],
+      "c": 0,
+      "exp": "Latencia, tráfico, errores y saturación."
+    },
+    {
+      "id": "iv3-33",
+      "tipico": false,
+      "q": "La arquitectura de microservicios es una evolución de SOA, que depende de…",
+      "opts": [
+        "Una malla de servicios con proxies sidecar",
+        "Un orquestador de contenedores",
+        "Un API Gateway centralizado",
+        "Un ESB (bus de servicio empresarial)"
+      ],
+      "c": 3,
+      "exp": "SOA depende de un ESB (Enterprise Service Bus)."
+    },
+    {
+      "id": "iv3-34",
+      "tipico": true,
+      "q": "Según el RFC 5321, todo host con servidor SMTP debe tener el buzón…",
+      "opts": [
+        "postmaster@dominio",
+        "abuse@dominio",
+        "webmaster@dominio",
+        "hostmaster@dominio"
+      ],
+      "c": 0,
+      "exp": "POSTMASTER es obligatorio; abuse, webmaster y hostmaster son nombres estándar del RFC 2142."
+    },
+    {
+      "id": "iv3-35",
+      "tipico": false,
+      "q": "En Istio, los proxies que forman el plano de datos son…",
+      "opts": [
+        "Envoy",
+        "istiod",
+        "Linkerd",
+        "Conductor"
+      ],
+      "c": 0,
+      "exp": "Istio usa proxies Envoy; istiod es su plano de control, Linkerd otra malla y Conductor la herramienta de Netflix."
     }
   ]
 }

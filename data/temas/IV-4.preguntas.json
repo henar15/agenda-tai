@@ -6,39 +6,39 @@
       "tipico": true,
       "q": "¿Qué esquema de red es el más inseguro?",
       "opts": [
+        "Zona neutra con un enrutador de tres interfaces",
         "Red interna y un solo enrutador, sin zona neutra",
         "Zona neutra con dos enrutadores",
-        "Varias zonas neutras",
         "Zona neutra y varias redes internas"
       ],
-      "c": 0,
-      "exp": "En el esquema básico toda la seguridad reside en el enrutador."
+      "c": 1,
+      "exp": "En el esquema básico toda la seguridad reside en el enrutador. El de un enrutador con tres interfaces es peor que con dos, pero mejor que el básico."
     },
     {
       "id": "iv4-02",
       "tipico": true,
       "q": "En una DMZ, en general, NO se permiten las conexiones…",
       "opts": [
-        "De la red externa a la DMZ",
-        "De la DMZ a la red interna",
-        "De la red interna a la DMZ",
-        "De la red interna a Internet"
+        "Desde la red externa hacia la DMZ",
+        "Desde la red interna hacia la DMZ",
+        "Desde la DMZ hacia la red interna",
+        "Desde la red interna hacia Internet"
       ],
-      "c": 1,
-      "exp": "Así la DMZ es un callejón sin salida para un intruso."
+      "c": 2,
+      "exp": "Se permiten conexiones de la red interna y de la externa hacia la DMZ, pero no de la DMZ hacia la red interna: así es un callejón sin salida para un intruso."
     },
     {
       "id": "iv4-03",
       "tipico": false,
       "q": "¿Qué servidores se suelen ubicar en la DMZ?",
       "opts": [
-        "Controladores de dominio",
-        "Correo, web y DNS",
-        "Bases de datos internas",
-        "Equipos de usuario"
+        "Controlador de dominio, web y DNS",
+        "Correo, web y bases de datos internas",
+        "DHCP, correo y controlador de dominio",
+        "Correo, web y DNS"
       ],
-      "c": 1,
-      "exp": "Son los que deben ser accesibles desde fuera."
+      "c": 3,
+      "exp": "Son los que deben ser accesibles desde fuera; controladores de dominio y bases de datos internas van en la red interna."
     },
     {
       "id": "iv4-04",
@@ -46,24 +46,24 @@
       "q": "La técnica que traduce IP y puerto y permite que una sola IP sirva a varias máquinas es…",
       "opts": [
         "ARP",
-        "PAT",
-        "DHCP",
-        "RARP"
+        "NAT estático",
+        "Proxy ARP",
+        "PAT"
       ],
-      "c": 1,
-      "exp": "PAT (Port Address Translation) es una variante de NAT."
+      "c": 3,
+      "exp": "PAT (Port Address Translation) es una variante de NAT que traduce IP y puerto. El NAT estático asocia una IP privada a una pública (1:1)."
     },
     {
       "id": "iv4-05",
       "tipico": false,
       "q": "Un esquema con DMZ y un solo enrutador necesita que este tenga…",
       "opts": [
-        "Una interfaz",
         "Tres interfaces",
         "Dos interfaces",
-        "Cuatro interfaces"
+        "Cuatro interfaces",
+        "Una interfaz por cada servidor"
       ],
-      "c": 1,
+      "c": 0,
       "exp": "Red interna, zona neutra e Internet."
     },
     {
@@ -72,11 +72,11 @@
       "q": "¿Cuál NO es uno de los tres niveles de integración de sistemas?",
       "opts": [
         "Red",
-        "Hardware",
+        "Datos",
         "Servicios",
-        "Datos"
+        "Aplicaciones"
       ],
-      "c": 1,
+      "c": 3,
       "exp": "Los tres niveles son red, datos y servicios."
     },
     {
@@ -84,12 +84,12 @@
       "tipico": true,
       "q": "Una dirección MAC tiene…",
       "opts": [
-        "32 bits",
-        "48 bits",
-        "64 bits",
-        "128 bits"
+        "32 bits, en 4 bloques",
+        "64 bits, en 8 bloques",
+        "48 bits, en 6 bloques",
+        "48 bits, en 8 bloques"
       ],
-      "c": 1,
+      "c": 2,
       "exp": "48 bits, en 6 bloques de dos caracteres hexadecimales."
     },
     {
@@ -97,38 +97,38 @@
       "tipico": true,
       "q": "El protocolo que obtiene la IP a partir de la MAC es…",
       "opts": [
-        "ARP",
-        "DNS",
-        "RARP",
-        "SNMP"
+        "RARP (RFC 903)",
+        "ARP (RFC 826)",
+        "ARP (RFC 903)",
+        "RARP (RFC 826)"
       ],
-      "c": 2,
-      "exp": "RARP (RFC 903) es el inverso de ARP (RFC 826)."
+      "c": 0,
+      "exp": "RARP (RFC 903) obtiene la IP a partir de la MAC; ARP (RFC 826) hace lo contrario."
     },
     {
       "id": "iv4-09",
       "tipico": false,
       "q": "Para vaciar la caché de resolución DNS en Windows se usa…",
       "opts": [
-        "ipconfig /release",
-        "ipconfig /renew",
+        "ipconfig /flushdns",
+        "ipconfig /registerdns",
         "ipconfig /displaydns",
-        "ipconfig /flushdns"
+        "ipconfig /release"
       ],
-      "c": 3,
-      "exp": "/displaydns solo la muestra."
+      "c": 0,
+      "exp": "/flushdns la vacía; /displaydns solo la muestra; /registerdns registra en DNS; /release libera la IP de DHCP."
     },
     {
       "id": "iv4-10",
       "tipico": true,
       "q": "El valor por defecto de la MTU en Ethernet es…",
       "opts": [
-        "296",
-        "576",
         "1500",
+        "576",
+        "296",
         "9000"
       ],
-      "c": 2,
+      "c": 0,
       "exp": "1500 bytes; 296 es el de SLIP."
     },
     {
@@ -136,12 +136,12 @@
       "tipico": false,
       "q": "El modo en el que la interfaz recibe todos los paquetes, vayan o no dirigidos a ella, es el…",
       "opts": [
+        "Modo monitor",
         "Modo promiscuo",
         "Modo multicast",
-        "Modo broadcast",
-        "Modo punto a punto"
+        "Modo broadcast"
       ],
-      "c": 0,
+      "c": 1,
       "exp": "Se activa con ifconfig promisc; lo usa tcpdump."
     },
     {
@@ -149,25 +149,25 @@
       "tipico": true,
       "q": "Para compartir archivos e impresoras entre Windows y Linux se usa…",
       "opts": [
-        "Samba",
         "NFS",
         "NAS",
-        "WSUS"
+        "Samba",
+        "LDAP"
       ],
-      "c": 0,
-      "exp": "NFS está pensado sobre todo para Linux."
+      "c": 2,
+      "exp": "Samba comparte archivos e impresoras entre Windows y Linux; NFS está pensado sobre todo para Linux y un NAS es un dispositivo de almacenamiento."
     },
     {
       "id": "iv4-13",
       "tipico": false,
       "q": "¿Qué servicio permite decidir qué actualizaciones de Microsoft se instalan en los equipos?",
       "opts": [
-        "VNC",
-        "Active Directory",
         "WSUS",
-        "Samba"
+        "Active Directory",
+        "LDAP",
+        "Kerberos"
       ],
-      "c": 2,
+      "c": 0,
       "exp": "Windows Server Update Services."
     },
     {
@@ -175,25 +175,25 @@
       "tipico": true,
       "q": "En Linux, las contraseñas cifradas de los usuarios están en…",
       "opts": [
+        "/etc/gshadow",
         "/etc/passwd",
         "/etc/group",
-        "/etc/users",
         "/etc/shadow"
       ],
       "c": 3,
-      "exp": "/etc/passwd tiene las cuentas y /etc/group los grupos."
+      "exp": "/etc/shadow guarda las contraseñas cifradas y su vigencia; /etc/passwd tiene las cuentas y /etc/group los grupos."
     },
     {
       "id": "iv4-15",
       "tipico": false,
       "q": "En Linux, el usuario root tiene UID y GID…",
       "opts": [
-        "1:1",
+        "0:0",
         "1000:1000",
-        "100:100",
-        "0:0"
+        "1:1",
+        "0:1"
       ],
-      "c": 3,
+      "c": 0,
       "exp": "root es 0:0."
     },
     {
@@ -201,25 +201,25 @@
       "tipico": true,
       "q": "El algoritmo que envía la petición al servidor con menos conexiones activas es…",
       "opts": [
+        "Round Robin con peso",
+        "Least Outstanding Requests",
         "Least Connections",
-        "IP Hash",
-        "Round Robin",
-        "Least Outstanding Requests"
+        "IP Hash"
       ],
-      "c": 0,
-      "exp": "Útil con conexiones persistentes."
+      "c": 2,
+      "exp": "Least Connections, útil con conexiones persistentes. LOR mira las solicitudes HTTP pendientes, no las conexiones."
     },
     {
       "id": "iv4-17",
       "tipico": false,
       "q": "El balanceo de carga por paquete…",
       "opts": [
-        "Mantiene siempre el orden de los paquetes",
-        "Envía siempre por la misma ruta a cada destino",
-        "Reparte la carga por igual, pero los paquetes pueden llegar desordenados",
-        "Solo funciona en la capa 7"
+        "Mantiene el orden porque cada destino va siempre por la misma ruta",
+        "Reparte la carga por igual, aunque los paquetes pueden llegar desordenados",
+        "Elige la ruta con menos ancho de banda usado en los últimos 14 minutos",
+        "Envía todos los paquetes de un mismo usuario siempre al mismo servidor"
       ],
-      "c": 2,
+      "c": 1,
       "exp": "El balanceo por destino es el que mantiene el orden."
     },
     {
@@ -227,13 +227,13 @@
       "tipico": true,
       "q": "Enviar todas las peticiones de un usuario al mismo servidor durante su sesión se llama…",
       "opts": [
-        "Alta disponibilidad",
-        "Round Robin dinámico",
+        "Least Connections",
         "Passive polling",
-        "Persistencia de sesión"
+        "Persistencia de sesión",
+        "Balanceo por destino"
       ],
-      "c": 3,
-      "exp": "Ejemplo típico: el carrito de la compra."
+      "c": 2,
+      "exp": "Ejemplo típico: el carrito de la compra. El balanceo por destino se refiere a rutas, no a sesiones de usuario."
     },
     {
       "id": "iv4-19",
@@ -242,75 +242,75 @@
       "opts": [
         "Alto rendimiento (HPC)",
         "Alta disponibilidad (HA)",
-        "Alta eficiencia (HT)",
-        "Balanceo de carga"
+        "Balanceo de carga",
+        "Alta eficiencia (HT)"
       ],
-      "c": 2,
-      "exp": "High Throughput."
+      "c": 3,
+      "exp": "High Throughput: el máximo de tareas en el menor tiempo."
     },
     {
       "id": "iv4-20",
       "tipico": true,
       "q": "El agente SNMP recibe las solicitudes en el puerto…",
       "opts": [
-        "UDP 161",
         "UDP 162",
         "TCP 161",
-        "TCP 389"
+        "UDP 161",
+        "UDP 10162"
       ],
-      "c": 0,
-      "exp": "Las traps llegan al gestor por el 162."
+      "c": 2,
+      "exp": "Las traps llegan al gestor por el UDP 162; con TLS, 10161 y 10162."
     },
     {
       "id": "iv4-21",
       "tipico": true,
       "q": "¿Qué comando SNMP usa el agente para avisar por su cuenta de un evento?",
       "opts": [
-        "GET",
+        "TRAP",
+        "GETBULK",
         "SET",
-        "GETNEXT",
-        "TRAP"
+        "GETNEXT"
       ],
-      "c": 3,
-      "exp": "Es una comunicación asíncrona."
+      "c": 0,
+      "exp": "Es una comunicación asíncrona; GET, GETNEXT y GETBULK son consultas del gestor y SET escribe."
     },
     {
       "id": "iv4-22",
       "tipico": false,
       "q": "La MIB se describe con la notación…",
       "opts": [
+        "GDMO",
+        "XDR",
         "ASN.1",
-        "XML",
-        "JSON",
-        "GDMO"
+        "XML Schema"
       ],
-      "c": 0,
-      "exp": "Abstract Syntax Notation One."
+      "c": 2,
+      "exp": "Abstract Syntax Notation One; los objetos se identifican con un OID."
     },
     {
       "id": "iv4-23",
       "tipico": true,
-      "q": "La versión de SNMP que añade autenticación y cifrado es…",
+      "q": "La versión de SNMP que añade autenticación y cifrado, y el modelo de seguridad que los proporciona, son…",
       "opts": [
-        "SNMPv1",
-        "SNMPv2c",
-        "SNMPv3",
-        "SNMPv2u"
+        "SNMPv2c, con el modelo USM",
+        "SNMPv3, con el modelo USM",
+        "SNMPv3, con el modelo VACM",
+        "SNMPv2c, con el modelo VACM"
       ],
-      "c": 2,
-      "exp": "v1 y v2c usan la cadena de comunidad en texto plano."
+      "c": 1,
+      "exp": "SNMPv3 con USM (basado en usuario). VACM es el control de acceso por vistas; v1 y v2c usan la cadena de comunidad en texto plano."
     },
     {
       "id": "iv4-24",
       "tipico": false,
       "q": "El protocolo de gestión de red basado en el modelo OSI (ITU-T X.700) es…",
       "opts": [
-        "CMIP",
-        "LDAP",
         "SNMP",
+        "LDAP",
+        "CMIP",
         "ICMP"
       ],
-      "c": 0,
+      "c": 2,
       "exp": "Common Management Information Protocol."
     },
     {
@@ -318,13 +318,143 @@
       "tipico": true,
       "q": "tracert descubre los nodos del camino jugando con el campo…",
       "opts": [
-        "Checksum TCP",
-        "Puerto de destino",
-        "Dirección MAC",
+        "Opciones de la cabecera IP",
+        "Tamaño de la MTU",
+        "Número de secuencia TCP",
         "TTL de la cabecera IP"
       ],
       "c": 3,
-      "exp": "Envía ICMP con TTL 1, 2, 3…; donde llega a 0, el nodo responde."
+      "exp": "Envía ICMP con TTL 1, 2, 3…; donde llega a 0, el nodo descarta el paquete y responde."
+    },
+    {
+      "id": "iv4-26",
+      "tipico": true,
+      "q": "Los servicios mínimos para que funcione una red son…",
+      "opts": [
+        "Enrutamiento, DHCP y LDAP",
+        "Enrutamiento, DHCP y DNS",
+        "DNS, DHCP y servidor de archivos",
+        "Enrutamiento, DNS y Active Directory"
+      ],
+      "c": 1,
+      "exp": "Enrutamiento, servidor DHCP y servidor DNS."
+    },
+    {
+      "id": "iv4-27",
+      "tipico": false,
+      "q": "¿Qué protocolo dejó obsoleto a RARP por usar UDP y dar más información que solo la IP?",
+      "opts": [
+        "BOOTP",
+        "Proxy ARP",
+        "InARP",
+        "ICMP"
+      ],
+      "c": 0,
+      "exp": "BOOTP usa UDP, así que atraviesa routers."
+    },
+    {
+      "id": "iv4-28",
+      "tipico": true,
+      "q": "Las comunidades SNMP por defecto para lectura y para escritura son, respectivamente…",
+      "opts": [
+        "private y public",
+        "read y write",
+        "public y private",
+        "public y admin"
+      ],
+      "c": 2,
+      "exp": "public para lectura y private para escritura."
+    },
+    {
+      "id": "iv4-29",
+      "tipico": false,
+      "q": "El trap genérico SNMP número 2 corresponde a…",
+      "opts": [
+        "Link down",
+        "Warm start",
+        "Link up",
+        "Authentication failure"
+      ],
+      "c": 0,
+      "exp": "0 cold start, 1 warm start, 2 link down, 3 link up, 4 authentication failure."
+    },
+    {
+      "id": "iv4-30",
+      "tipico": false,
+      "q": "¿Qué método de redirección del balanceador cambia la dirección MAC de destino?",
+      "opts": [
+        "NAT",
+        "PAT",
+        "Puerta de enlace TCP",
+        "MAT"
+      ],
+      "c": 3,
+      "exp": "MAT cambia la MAC; NAT cambia la IP de destino; la puerta de enlace TCP abre dos conexiones."
+    },
+    {
+      "id": "iv4-31",
+      "tipico": false,
+      "q": "El algoritmo de menor ancho de banda elige el servidor con menos consumo en los últimos…",
+      "opts": [
+        "5 minutos",
+        "10 minutos",
+        "14 minutos",
+        "15 minutos"
+      ],
+      "c": 2,
+      "exp": "14 minutos."
+    },
+    {
+      "id": "iv4-32",
+      "tipico": true,
+      "q": "¿Cuál NO es un nivel de seguridad de USM en SNMPv3?",
+      "opts": [
+        "noAuthNoPriv",
+        "authNoPriv",
+        "authPriv",
+        "noAuthPriv"
+      ],
+      "c": 3,
+      "exp": "Los niveles son noAuthNoPriv, authNoPriv y authPriv: no hay cifrado sin autenticación."
+    },
+    {
+      "id": "iv4-33",
+      "tipico": false,
+      "q": "Con SNMP sobre TLS, el agente recibe las solicitudes en el puerto…",
+      "opts": [
+        "10161",
+        "10162",
+        "161",
+        "162"
+      ],
+      "c": 0,
+      "exp": "Con TLS: 10161 (solicitudes) y 10162 (traps)."
+    },
+    {
+      "id": "iv4-34",
+      "tipico": false,
+      "q": "En Linux, el comando que borra un grupo, pero no a sus usuarios, es…",
+      "opts": [
+        "userdel",
+        "groupmod",
+        "groupdel",
+        "gpasswd -d"
+      ],
+      "c": 2,
+      "exp": "groupdel borra el grupo; userdel borra usuarios y gpasswd -d quita un usuario de un grupo."
+    },
+    {
+      "id": "iv4-35",
+      "tipico": false,
+      "q": "La interfaz gráfica oficial de Nmap es…",
+      "opts": [
+        "Ethereal",
+        "Zenmap",
+        "Zabbix",
+        "Wireshark"
+      ],
+      "c": 1,
+      "exp": "Zenmap. Ethereal es el antiguo nombre de Wireshark, un analizador de paquetes."
     }
   ]
 }
