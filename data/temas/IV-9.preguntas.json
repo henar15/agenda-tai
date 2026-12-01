@@ -6,65 +6,65 @@
       "tipico": true,
       "q": "¿Qué dimensión de la seguridad se ve afectada por un ataque de intercepción?",
       "opts": [
-        "Disponibilidad",
         "Integridad",
-        "No repudio",
-        "Confidencialidad"
+        "Confidencialidad",
+        "Disponibilidad",
+        "Autenticidad"
       ],
-      "c": 3,
-      "exp": "La intercepción afecta a la confidencialidad; la interrupción a la disponibilidad y la modificación a la integridad."
+      "c": 1,
+      "exp": "La intercepción afecta a la confidencialidad; la interrupción, a la disponibilidad, y la modificación, a la integridad."
     },
     {
       "id": "iv9-02",
       "tipico": true,
       "q": "El riesgo que queda una vez aplicadas las medidas de reducción se denomina…",
       "opts": [
-        "Riesgo inherente",
+        "Riesgo intrínseco",
         "Riesgo potencial",
-        "Riesgo residual",
-        "Impacto"
+        "Riesgo acumulado",
+        "Riesgo residual"
       ],
-      "c": 2,
-      "exp": "Riesgo residual."
+      "c": 3,
+      "exp": "Riesgo residual: el que queda tras aplicar las salvaguardas. El potencial/intrínseco es el que existe antes de aplicarlas."
     },
     {
       "id": "iv9-03",
       "tipico": false,
       "q": "Las medidas que protegen los canales de transmisión frente a interceptación y análisis de señales son…",
       "opts": [
-        "COMPUSEC",
-        "TRANSEC",
         "EMSEC",
+        "NETSEC",
+        "TRANSEC",
         "CRYPTOSEC"
       ],
-      "c": 1,
-      "exp": "TRANSEC = seguridad de las transmisiones. EMSEC protege frente a emisiones."
+      "c": 2,
+      "exp": "TRANSEC protege los canales de transmisión. EMSEC, frente a emisiones; NETSEC, los elementos de red; CRYPTOSEC, mediante criptografía."
     },
     {
       "id": "iv9-04",
       "tipico": true,
       "q": "El Centro Criptológico Nacional (CCN) está integrado en…",
       "opts": [
-        "El CNI",
-        "La SGAD",
-        "El INCIBE",
-        "El Ministerio de Defensa como agencia independiente"
+        "El Centro Nacional de Inteligencia (CNI)",
+        "El Instituto Nacional de Ciberseguridad (INCIBE)",
+        "La Secretaría General de Administración Digital (SGAD)",
+        "El Mando Conjunto del Ciberespacio (MCCE)"
       ],
       "c": 0,
-      "exp": "El CCN forma parte del CNI y lo regula el RD 421/2004."
+      "exp": "El CCN está integrado en el CNI y lo regula el RD 421/2004, de 12 de marzo."
     },
     {
       "id": "iv9-05",
       "tipico": true,
       "q": "Herramienta del CCN-CERT para el análisis y gestión de riesgos:",
       "opts": [
-        "CLARA",
-        "GLORIA",
         "LUCIA",
+        "CLARA",
+        "MARTA",
         "PILAR"
       ],
       "c": 3,
-      "exp": "PILAR: análisis y gestión de riesgos. CLARA audita ENS en Windows; LUCIA gestiona ciberincidentes; GLORIA es tipo SIEM."
+      "exp": "PILAR: análisis y gestión de riesgos. LUCIA gestiona ciberincidentes, CLARA audita el ENS en Windows y MARTA analiza ficheros con multi-sandboxing."
     },
     {
       "id": "iv9-06",
@@ -72,51 +72,51 @@
       "q": "El Esquema Nacional de Seguridad vigente está regulado por el…",
       "opts": [
         "RD 3/2010",
-        "RD 951/2015",
         "RD 311/2022",
-        "RD 421/2004"
+        "RD 951/2015",
+        "RD 4/2010"
       ],
-      "c": 2,
-      "exp": "RD 311/2022, de 3 de mayo. El RD 3/2010 fue el primero y lo modificó el RD 951/2015."
+      "c": 1,
+      "exp": "RD 311/2022, de 3 de mayo. El RD 3/2010 fue el primer ENS (modificado por el RD 951/2015); el RD 4/2010 regula el Esquema Nacional de Interoperabilidad."
     },
     {
       "id": "iv9-07",
       "tipico": false,
       "q": "En el contexto del ENS, el plan de seguridad recibe el nombre de…",
       "opts": [
-        "Plan Director",
+        "Plan de Seguridad",
+        "Plan Director de Seguridad",
         "Plan de Adecuación",
-        "Plan de Contingencia",
-        "Plan Estratégico"
+        "Plan de Mejora de la Seguridad"
       ],
-      "c": 1,
-      "exp": "Plan de Adecuación."
+      "c": 2,
+      "exp": "En el ENS se llama Plan de Adecuación. «Plan de Seguridad» (PS) es el documento final de MAGERIT."
     },
     {
       "id": "iv9-08",
       "tipico": false,
       "q": "MAGERIT es…",
       "opts": [
-        "Una metodología de análisis y gestión de riesgos",
-        "Un cortafuegos de nueva generación",
-        "Un protocolo VPN",
-        "Una guía CCN-STIC de contraseñas"
+        "Una metodología de análisis y gestión de riesgos de los SI",
+        "Una herramienta del CCN-CERT de análisis y gestión de riesgos",
+        "Una guía CCN-STIC de adecuación al Esquema Nacional de Seguridad",
+        "Una norma ISO de requisitos de un sistema de gestión de seguridad"
       ],
       "c": 0,
-      "exp": "Metodología de Análisis y Gestión de Riesgos de los SI, versión 3."
+      "exp": "MAGERIT es la metodología (versión 3) que mantienen la SGAD y el CCN. La herramienta que la implementa es PILAR."
     },
     {
       "id": "iv9-09",
       "tipico": true,
       "q": "¿Qué generación de cortafuegos mantiene una tabla de estado de los flujos de tráfico?",
       "opts": [
-        "Packet Filter",
-        "Application Layer Gateway",
-        "Proxy caché",
-        "Stateful Inspection"
+        "1.ª generación, Packet Filter",
+        "2.ª generación, Application Layer Gateway",
+        "2.ª generación, Stateful Inspection",
+        "3.ª generación, Stateful Inspection"
       ],
       "c": 3,
-      "exp": "La 3.ª generación, Stateful Inspection."
+      "exp": "1.ª Packet Filter (IP y puertos), 2.ª Application Layer Gateway (nivel de aplicación), 3.ª Stateful Inspection (tabla de estado)."
     },
     {
       "id": "iv9-10",
@@ -124,64 +124,64 @@
       "q": "Un dispositivo que integra cortafuegos, VPN, antivirus, antispam e IDS/IPS es un…",
       "opts": [
         "WAF",
-        "NIDS",
+        "SIEM",
         "UTM",
-        "SIEM"
+        "NIPS"
       ],
       "c": 2,
-      "exp": "UTM: gestión unificada de amenazas."
+      "exp": "UTM (Unified Threat Management) integra cortafuegos, VPN, antivirus, antispam, filtro de contenidos e IDS/IPS. WAF solo protege tráfico web; SIEM correla logs; NIPS es solo prevención de intrusiones."
     },
     {
       "id": "iv9-11",
       "tipico": true,
       "q": "En una DMZ…",
       "opts": [
-        "Se sitúan los equipos de los usuarios internos",
-        "Se sitúan los servidores que deben comunicarse con Internet",
-        "Se permite la comunicación desde la DMZ hacia la red interna",
-        "No puede haber servidores web"
+        "Se permite el tráfico iniciado desde la DMZ hacia la red interna",
+        "Se sitúan los servidores que deben ser accesibles desde Internet",
+        "Se sitúan los equipos de usuarios internos que necesitan Internet",
+        "Se sitúan los servidores internos que no deben ser accesibles"
       ],
       "c": 1,
-      "exp": "La DMZ aloja los servidores públicos y no se admite tráfico desde ella hacia la red interna."
+      "exp": "La DMZ aloja los servidores públicos; desde la DMZ no se permite entrar en la red interna."
     },
     {
       "id": "iv9-12",
       "tipico": true,
       "q": "Un IDS, al detectar actividad sospechosa…",
       "opts": [
-        "Emite una alerta, pero no mitiga la intrusión",
-        "Bloquea siempre la conexión",
-        "Cifra el tráfico",
-        "Reinicia el sistema"
+        "Emite una alerta, pero no bloquea la intrusión",
+        "Bloquea la conexión y además emite una alerta",
+        "Descarta los paquetes, pero no emite alerta",
+        "Corta la conexión en tiempo real de forma preventiva"
       ],
       "c": 0,
-      "exp": "El IDS es reactivo: detecta y alerta. Bloquear es propio del IPS."
+      "exp": "El IDS es reactivo: detecta y alerta. Descartar paquetes o cortar conexiones es propio del IPS."
     },
     {
       "id": "iv9-13",
       "tipico": false,
       "q": "Un honeypot es…",
       "opts": [
-        "Un verificador de integridad de archivos",
-        "Un tipo de VPN",
-        "Un monitor de ficheros de log",
+        "Un sistema que compara la actividad con un perfil de comportamiento normal",
+        "Un sistema que centraliza y correla los registros de varios equipos",
+        "Un sistema que verifica la integridad de los ficheros para detectar cambios",
         "Un sistema de engaño que atrae al atacante para registrar su actividad"
       ],
       "c": 3,
-      "exp": "Tarro de miel o sistema de engaño."
+      "exp": "Honeypot = tarro de miel: simula fallos para atraer al atacante. Las otras describen detección de anomalías, un SIEM y un verificador de integridad."
     },
     {
       "id": "iv9-14",
       "tipico": false,
       "q": "La detección basada en usos indebidos (misuse detection)…",
       "opts": [
-        "Crea un perfil de comportamiento normal",
-        "Solo funciona en redes WiFi",
-        "Busca patrones de ataques conocidos",
-        "No necesita firmas"
+        "Crea un perfil del comportamiento normal del sistema",
+        "Aplica métodos estadísticos sobre el tráfico habitual",
+        "Busca patrones (firmas) de ataques conocidos",
+        "Detecta ataques nuevos sin necesidad de firmas"
       ],
       "c": 2,
-      "exp": "Usa patrones de ataques conocidos; la de anomalías se basa en el perfil de lo normal."
+      "exp": "Usos indebidos = firmas de ataques conocidos (hay que actualizarlas). Perfil de lo normal y estadística = detección de anomalías."
     },
     {
       "id": "iv9-15",
@@ -190,11 +190,11 @@
       "opts": [
         "Rogue AP",
         "Evil Twin",
-        "Cliente puente",
-        "Jammer"
+        "MAC spoofing",
+        "AP mal configurado"
       ],
       "c": 1,
-      "exp": "Evil Twin. El Rogue AP usa un nombre parecido."
+      "exp": "Evil Twin: mismo nombre y señal más potente. Rogue AP: nombre parecido al real."
     },
     {
       "id": "iv9-16",
@@ -203,24 +203,24 @@
       "opts": [
         "WIPS",
         "NIPS",
-        "NBA",
-        "HIPS"
+        "HIPS",
+        "NBA"
       ],
       "c": 0,
-      "exp": "WIPS, el IPS inalámbrico."
+      "exp": "El WIPS (IPS inalámbrico) es imprescindible para BYOD; detecta Rogue AP, Evil Twins, MAC spoofing y DoS en la wifi."
     },
     {
       "id": "iv9-17",
       "tipico": false,
       "q": "El sistema que centraliza y correla los logs de distintos sistemas para detectar incidentes es el…",
       "opts": [
-        "HIDS",
-        "WAF",
         "UTM",
+        "NBA",
+        "HIDS",
         "SIEM"
       ],
       "c": 3,
-      "exp": "SIEM: Security Information and Event Management."
+      "exp": "SIEM: Security Information and Event Management; centraliza y correla logs de muchos sistemas en tiempo real. Un HIDS vigila un solo host."
     },
     {
       "id": "iv9-18",
@@ -233,7 +233,7 @@
         "Principal"
       ],
       "c": 2,
-      "exp": "Túnel cifra todo el paquete; transporte solo la carga."
+      "exp": "Túnel cifra cabecera y carga; transporte, solo la carga. «Principal» y «agresivo» son modos de la fase 1 de IKE, no de IPsec."
     },
     {
       "id": "iv9-19",
@@ -242,11 +242,11 @@
       "opts": [
         "CHAP",
         "PAP",
-        "EAP-TLS",
-        "Kerberos"
+        "MS-CHAPv2",
+        "EAP-TLS"
       ],
       "c": 1,
-      "exp": "PAP transmite la contraseña en claro; por eso es inseguro."
+      "exp": "PAP transmite la contraseña en claro (ASCII); CHAP usa desafío-respuesta y EAP-TLS, certificados."
     },
     {
       "id": "iv9-20",
@@ -254,25 +254,25 @@
       "q": "IKE trabaja sobre…",
       "opts": [
         "UDP 500 y/o 4500",
-        "TCP 443",
-        "UDP 1812",
-        "TCP 22"
+        "TCP 500 y/o 4500",
+        "UDP 1812 y/o 1813",
+        "UDP 1701"
       ],
       "c": 0,
-      "exp": "UDP 500/4500. UDP 1812 es RADIUS."
+      "exp": "IKE va sobre UDP 500/4500. UDP 1812/1813 es RADIUS y UDP 1701 es L2TP."
     },
     {
       "id": "iv9-21",
       "tipico": false,
       "q": "¿Qué protocolo VPN de código abierto usa SSL/TLS y puede ir sobre UDP o TCP?",
       "opts": [
-        "PPTP",
         "WireGuard",
-        "L2TP",
+        "L2TP/IPsec",
+        "SSTP",
         "OpenVPN"
       ],
       "c": 3,
-      "exp": "OpenVPN usa SSL/TLS (OpenSSL). WireGuard solo usa UDP."
+      "exp": "OpenVPN usa SSL/TLS (OpenSSL) sobre UDP o TCP. WireGuard solo usa UDP; SSTP es de Microsoft y solo va sobre TCP."
     },
     {
       "id": "iv9-22",
@@ -282,23 +282,23 @@
         "De acceso remoto (Road Warrior)",
         "Sitio a sitio basada en extranet",
         "Sitio a sitio basada en intranet",
-        "SSL de navegador"
+        "SSL/TLS basada en navegador"
       ],
       "c": 2,
-      "exp": "Sitio a sitio entre sedes propias = intranet; con otras empresas = extranet."
+      "exp": "Entre sedes propias: sitio a sitio intranet; con otras empresas: extranet. Road Warrior = usuario remoto."
     },
     {
       "id": "iv9-23",
       "tipico": true,
       "q": "RADIUS usa por defecto el puerto…",
       "opts": [
-        "TCP 389",
+        "TCP 1812",
         "UDP 1812",
         "UDP 500",
-        "TCP 88"
+        "TCP 49"
       ],
       "c": 1,
-      "exp": "UDP 1812. Sus RFC actuales son la 2865 y la 2866."
+      "exp": "RADIUS usa UDP 1812 (RFC 2865 y 2866). UDP 500 es IKE y TCP 49 es TACACS+."
     },
     {
       "id": "iv9-24",
@@ -306,12 +306,12 @@
       "q": "Kerberos es un protocolo de autenticación creado por…",
       "opts": [
         "El MIT",
-        "El IETF como sucesor de RADIUS",
         "Microsoft",
-        "El CCN"
+        "La Universidad de Berkeley",
+        "Sun Microsystems"
       ],
       "c": 0,
-      "exp": "Lo creó el MIT y ofrece autenticación mutua con tiques."
+      "exp": "Kerberos lo creó el MIT; ofrece autenticación mutua mediante tiques (Microsoft lo adoptó después en Active Directory)."
     },
     {
       "id": "iv9-25",
@@ -319,12 +319,129 @@
       "q": "La copia que guarda lo modificado desde la última copia COMPLETA es la…",
       "opts": [
         "Incremental",
-        "Espejo",
         "Completa",
+        "Espejo",
         "Diferencial"
       ],
       "c": 3,
-      "exp": "Diferencial. La incremental copia lo cambiado desde la última copia, sea completa o incremental."
+      "exp": "Diferencial: desde la última COMPLETA. Incremental: desde la última copia, sea completa o incremental."
+    },
+    {
+      "id": "iv9-26",
+      "tipico": true,
+      "q": "¿Qué protocolo, sucesor de PPTP y L2F y estándar IETF (RFC 2661), no cifra por sí mismo y suele combinarse con IPsec?",
+      "opts": [
+        "PPTP",
+        "L2TP",
+        "SSTP",
+        "GRE"
+      ],
+      "c": 1,
+      "exp": "L2TP (Layer 2 Tunneling Protocol), RFC 2661; no cifra, por eso se usa L2TP/IPsec."
+    },
+    {
+      "id": "iv9-27",
+      "tipico": false,
+      "q": "¿Qué protocolo de autenticación de PPP se basa en un mecanismo de desafío-respuesta (RFC 1994)?",
+      "opts": [
+        "PAP",
+        "EAP",
+        "CHAP",
+        "SPAP"
+      ],
+      "c": 2,
+      "exp": "CHAP: desafío-respuesta (RFC 1994). PAP envía la contraseña en claro; EAP es un marco de autenticación."
+    },
+    {
+      "id": "iv9-28",
+      "tipico": true,
+      "q": "En la primera fase de IKE…",
+      "opts": [
+        "Se crea un canal seguro mediante Diffie-Hellman (IKE_SA)",
+        "Se establecen las SA de IPsec mediante Diffie-Hellman (CHILD_SA)",
+        "Se crea un canal seguro mediante RSA (CHILD_SA)",
+        "Se establecen las SA de IPsec mediante IKE_SA"
+      ],
+      "c": 0,
+      "exp": "Fase 1: canal seguro con Diffie-Hellman (IKE_SA). Fase 2: SA de IPsec (CHILD_SA)."
+    },
+    {
+      "id": "iv9-29",
+      "tipico": false,
+      "q": "Las RFC que definen actualmente RADIUS son…",
+      "opts": [
+        "RFC 2661 y RFC 2866",
+        "RFC 2865 y RFC 1994",
+        "RFC 1994 y RFC 2661",
+        "RFC 2865 y RFC 2866"
+      ],
+      "c": 3,
+      "exp": "RFC 2865 (autenticación y autorización) y RFC 2866 (accounting). RFC 2661 es L2TP y RFC 1994 es CHAP."
+    },
+    {
+      "id": "iv9-30",
+      "tipico": false,
+      "q": "COMPUSEC es el conjunto de medidas que protege…",
+      "opts": [
+        "Los elementos de la red",
+        "Los ordenadores (proceso de datos)",
+        "Los canales de transmisión",
+        "Las emisiones no deseadas"
+      ],
+      "c": 1,
+      "exp": "COMPUSEC: ordenadores. NETSEC: elementos de red. TRANSEC: canales de transmisión. EMSEC: emisiones."
+    },
+    {
+      "id": "iv9-31",
+      "tipico": false,
+      "q": "El CCN-CERT se creó en el año…",
+      "opts": [
+        "2004",
+        "2007",
+        "2006",
+        "2010"
+      ],
+      "c": 2,
+      "exp": "CCN-CERT: 2006. 2004 es el RD 421/2004 del CCN; 2007, la Ley 11/2007; 2010, el RD 3/2010 del ENS."
+    },
+    {
+      "id": "iv9-32",
+      "tipico": true,
+      "q": "Según el momento en que actúan, los controles de seguridad se clasifican en…",
+      "opts": [
+        "Prevención, detección y respuesta",
+        "Técnicos, organizativos y normativos",
+        "Prevención, protección y recuperación",
+        "Identificación, detección y respuesta"
+      ],
+      "c": 0,
+      "exp": "Por el momento: prevención, detección y respuesta. Por su carácter: técnicos, organizativos y normativos."
+    },
+    {
+      "id": "iv9-33",
+      "tipico": false,
+      "q": "El ataque que consiste en introducir tráfico no autorizado de una VLAN en otra se denomina…",
+      "opts": [
+        "MAC flooding",
+        "ARP spoofing",
+        "MAC spoofing",
+        "VLAN Hopping"
+      ],
+      "c": 3,
+      "exp": "VLAN Hopping (salto de VLAN). Ojo: las VLAN no se crearon como medida de seguridad."
+    },
+    {
+      "id": "iv9-34",
+      "tipico": true,
+      "q": "¿Cuál de estas combinaciones NO constituye un doble factor de autenticación?",
+      "opts": [
+        "Contraseña y token",
+        "Tarjeta y huella dactilar",
+        "Contraseña y PIN",
+        "PIN y código por SMS"
+      ],
+      "c": 2,
+      "exp": "Contraseña y PIN son ambos de conocimiento: un solo factor. El 2FA combina dos categorías distintas (conocimiento, posesión, identidad)."
     }
   ]
 }
