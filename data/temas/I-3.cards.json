@@ -30,5 +30,6 @@
 {"id":"g29","n":"29","e":"🔎","q":"¿Quién puede crear comisiones de investigación? (art. 76)","a":"El **Congreso**, el **Senado** o **ambos**","h":"Sobre cualquier asunto de interés público"},
 {"id":"g30","n":"30","e":"📅","t":true,"q":"Límites para disolver las Cortes (art. 115)","a":"**No** si hay una **moción de censura** en trámite, ni antes de **1 año** desde la anterior disolución","h":"La propone el Presidente, la decreta el Rey"},
 {"id":"g31","n":"31","e":"🚫","q":"¿Se puede disolver el Congreso durante un estado de alarma, excepción o sitio?","a":"**No**","h":"Las Cámaras quedan convocadas automáticamente"},
-{"id":"g32","n":"32","e":"⚖️","q":"Responsabilidad criminal del Presidente y los Ministros (art. 102)","a":"La juzga la **Sala de lo Penal del Tribunal Supremo**. Por traición: acusación de **1/4** del Congreso y aprobación por **mayoría absoluta**"}
+{"id":"g32","n":"32","e":"⚖️","q":"Responsabilidad criminal del Presidente y los Ministros (art. 102)","a":"La juzga la **Sala de lo Penal del Tribunal Supremo**. Por traición: acusación de **1/4** del Congreso y aprobación por **mayoría absoluta**"},
+{"id":"g33","n":"33","e":"🏛️","t":true,"q":"Principios de la Administración Pública (art. 103.1)","a":"Sirve con **objetividad** los intereses generales y actúa con **eficacia**, **jerarquía**, **descentralización**, **desconcentración** y **coordinación**, con sometimiento pleno a la **ley y al Derecho**","h":"Jerarquía, no cooperación. Sometimiento a la ley Y al Derecho, no solo al ordenamiento"}
 ]}
