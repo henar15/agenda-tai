@@ -144,7 +144,8 @@ function startExam(cfg) {
       cfg.fuente === 'grupo'
         ? (S.grupo || []).map((q) => Object.assign({}, q, { id: 'grupo:' + q.id, grupo: true }))
         : (cfg.fuente === 'ofi' ? [] : ownQs()).concat(ofiQs(true));
-    if (cfg.tema) pool = pool.filter((q) => q.tema === cfg.tema);
+    if (cfg.temas && cfg.temas.length) pool = pool.filter((q) => cfg.temas.includes(q.tema));
+    else if (cfg.tema) pool = pool.filter((q) => q.tema === cfg.tema);
     else if (cfg.bloque) pool = pool.filter((q) => q.bloque === cfg.bloque);
     const seen = new Set();
     pool = shuffle(pool)
@@ -404,6 +405,18 @@ function vExCfg() {
     c.kind === 'sim'
       ? `<div class="fld"><label for="xb">Bloque</label><select id="xb" name="bloque"><option value="">Todos los bloques</option>${['I', 'II', 'III', 'IV'].map((b) => `<option value="${b}"${c.bloque === b ? ' selected' : ''}>Bloque ${b} · ${esc(BL[b].n)}</option>`).join('')}</select></div>
   <div class="fld"><label for="xtm">Tema (opcional)</label><select id="xtm" name="tema"><option value="">Todos los temas del bloque</option>${ts.map((t) => `<option value="${t.id}"${c.tema === t.id ? ' selected' : ''}>${esc(t.codigo + ' · ' + t.titulo)}</option>`).join('')}</select></div>
+  <details class="mes nocap"${(c.temas || []).length ? ' open' : ''}><summary>O marca varios temas sueltos (ignora el bloque y el tema de arriba)</summary><div class="xmulti">${['I', 'II', 'III', 'IV']
+    .map(
+      (b) =>
+        `<p class="fine" style="margin:8px 0 4px">Bloque ${b}</p><div class="chips wrap">${ts
+          .filter((t) => t.bloque === b)
+          .map(
+            (t) =>
+              `<label class="chipbox"><input type="checkbox" name="temas" value="${t.id}"${(c.temas || []).includes(t.id) ? ' checked' : ''}><span>${esc(t.codigo)}</span></label>`,
+          )
+          .join('')}</div>`,
+    )
+    .join('')}</div></details>
   <div class="fld"><span class="lbl">Número de preguntas</span>${seg(
     'n',
     [

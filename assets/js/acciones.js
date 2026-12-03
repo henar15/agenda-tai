@@ -1003,17 +1003,21 @@ document.addEventListener('submit', (e) => {
     const el = f.querySelector(`[name="${n}"]:checked`) || f.querySelector(`[name="${n}"]`);
     return el ? el.value : '';
   };
+  const temas = [...f.querySelectorAll('[name="temas"]:checked')].map((el) => el.value);
   const c = Object.assign({}, ui.xcfg, {
     sup: v('sup'),
     modo: v('modo'),
     tiempo: v('tiempo'),
     pistas: v('pistas'),
-    bloque: v('bloque'),
-    tema: v('tema'),
+    bloque: temas.length ? '' : v('bloque'),
+    tema: temas.length ? '' : v('tema'),
+    temas,
     n: +v('n') || 20,
     fuente: v('fuente'),
   });
-  if (c.kind === 'sim' && c.tema) c.titulo = 'Simulacro · Tema ' + temaName(c.tema);
+  if (c.kind === 'sim' && temas.length)
+    c.titulo = 'Simulacro · Temas ' + temas.map((id) => (S.temas.find((t) => t.id === id) || {}).codigo || id).join(', ');
+  else if (c.kind === 'sim' && c.tema) c.titulo = 'Simulacro · Tema ' + temaName(c.tema);
   else if (c.kind === 'sim' && c.bloque) c.titulo = 'Simulacro · Bloque ' + c.bloque;
   startExam(c);
 });

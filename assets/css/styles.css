@@ -2151,6 +2151,35 @@ body.out #acct {
 .seg-s span b {
   font-size: 15px;
 }
+.xmulti {
+  padding: 4px 12px 10px;
+}
+.chipbox {
+  cursor: pointer;
+}
+.chipbox input {
+  position: absolute;
+  opacity: 0;
+}
+.chipbox span {
+  display: inline-block;
+  flex: none;
+  border: 2px solid var(--line);
+  background: var(--panel);
+  color: var(--ink);
+  border-radius: 99px;
+  padding: 7px 13px;
+  font-weight: 800;
+  font-size: 13px;
+}
+.chipbox input:checked + span {
+  border-color: var(--acc);
+  background: var(--accbg);
+}
+.chipbox input:focus-visible + span {
+  outline: 3px solid var(--acc);
+  outline-offset: 2px;
+}
 .days {
   display: flex;
   gap: 6px;
